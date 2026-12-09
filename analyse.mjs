@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Estime l'état EN PRODUCTION des remarques d'après le code de ../domifa (git + déploiements GitHub, lecture seule)
+// Estime l'état EN PRODUCTION des remarques d'après le code de ../domifa-pic (git + mises en prod GitHub puis GitLab, lecture seule)
 // → data/estimations.json, et archive chaque passage dans data/historique/.
 //   node analyse.mjs [--label "texte"]                 signal git sur le dernier tag déployé en prod
 //   node analyse.mjs --verdicts a.json b.json [--humain] [--label "texte"]   fusionne des verdicts de revue

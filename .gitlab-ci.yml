@@ -1,10 +1,11 @@
 # Publie l'outil de suivi RGAA sur GitLab Pages à chaque push sur main.
-# Aucune dépendance : Node suffit (node build.mjs écrit public/index.html et copie les captures Ara).
+# Aucune dépendance : Node suffit (node build.mjs écrit public/index.html, data.json, suivi.json et copie les captures Ara).
+# Si les variables CI GRIST_DOC_ID et GRIST_API_KEY (masquée) sont définies, le suivi est d'abord relu depuis Grist.
 pages:
   image: node:22-alpine
   stage: deploy
   script:
-    - node build.mjs --out public
+    - node build.mjs --out public $([ -n "$GRIST_API_KEY" ] && [ -n "$GRIST_DOC_ID" ] && echo --grist)
   artifacts:
     paths:
       - public

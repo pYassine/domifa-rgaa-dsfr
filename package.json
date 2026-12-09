@@ -9,9 +9,13 @@
   "scripts": {
     "start": "node serve.mjs",
     "build": "node build.mjs",
+    "publier": "./publier-github.sh",
     "refresh": "node build.mjs --refresh",
     "analyse": "node analyse.mjs",
     "md": "node lib/md.mjs",
+    "grist": "node lib/grist.mjs sync",
+    "grist:pull": "node lib/grist.mjs pull",
+    "grist:push": "node lib/grist.mjs push",
     "sync:ultra11y": "cp ../../domifa/docs/audits/a11y-portail-usagers/audit-latest.json ../../domifa/docs/audits/a11y-portail-usagers/pages.json ../../domifa/docs/audits/a11y-portail-usagers/rgaa-2026-11-04.md sources/ultra11y/",
     "notion:csv": "node lib/notion.mjs csv",
     "notion:push": "node lib/notion.mjs push",
