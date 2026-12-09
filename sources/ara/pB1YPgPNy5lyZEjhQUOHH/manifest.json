@@ -1,0 +1,16 @@
+{
+ "id": "pB1YPgPNy5lyZEjhQUOHH",
+ "procedure": "[DomiFa] Domiciliation des personnes sans domicile stable (audit initial)",
+ "importe": "2026-11-05T16:12:13.703Z",
+ "tailles": {
+  "rapport": 1100019,
+  "csv": 8816,
+  "declaration": 4994
+ },
+ "captures": {
+  "total": 293,
+  "telechargees": 293,
+  "dejaPresentes": 0,
+  "echecs": []
+ }
+}

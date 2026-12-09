@@ -1,0 +1,12 @@
+# Publie l'outil de suivi RGAA sur GitLab Pages à chaque push sur main.
+# Aucune dépendance : Node suffit (node build.mjs écrit public/index.html et copie les captures Ara).
+pages:
+  image: node:22-alpine
+  stage: deploy
+  script:
+    - node build.mjs --out public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

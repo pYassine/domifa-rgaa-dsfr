@@ -1,0 +1,22 @@
+{
+  "name": "rgaa-suivi-domifa",
+  "private": true,
+  "type": "module",
+  "description": "Pilotage de la mise en conformité RGAA de DomiFa et Mon DomiFa (sans dépendance ; site statique pour GitLab Pages)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "build": "node build.mjs",
+    "refresh": "node build.mjs --refresh",
+    "analyse": "node analyse.mjs",
+    "md": "node lib/md.mjs",
+    "sync:ultra11y": "cp ../../domifa/docs/audits/a11y-portail-usagers/audit-latest.json ../../domifa/docs/audits/a11y-portail-usagers/pages.json ../../domifa/docs/audits/a11y-portail-usagers/rgaa-2026-11-04.md sources/ultra11y/",
+    "notion:csv": "node lib/notion.mjs csv",
+    "notion:push": "node lib/notion.mjs push",
+    "notion:zip": "node lib/notion.mjs zip",
+    "notion:mon": "NOTION_DB=412ffbda-d0e6-814f-996c-fc7345a68d95 node lib/notion.mjs push mon --envoyer --remplacer",
+    "notion:domifa": "NOTION_DB=412ffbda-d0e6-81e3-b9fd-cb4eb34af6a0 node lib/notion.mjs push domifa --envoyer --remplacer"
+  }
+}

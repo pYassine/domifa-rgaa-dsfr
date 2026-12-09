@@ -1,0 +1,1030 @@
+{
+ "P": [
+  {
+   "id": "header",
+   "name": "En-tête et navigation",
+   "n": 95,
+   "score": 261,
+   "b": 71,
+   "M": 24,
+   "m": 0,
+   "pages": 27,
+   "crits": "9.2 · 10.7 · 12.1 · 7.1",
+   "effort": "Faible",
+   "lever": "1 composant → 27 pages",
+   "what": [
+    "En connecté, le menu disparaît mais la <nav> vide reste : la retirer et garder un vrai menu de navigation (12.1).",
+    "Entourer le menu de connexion (desktop et burger mobile) d'une <nav aria-label> (9.2).",
+    "Focus invisible sur « Se connecter » et « Mon espace » dans le menu burger (10.7).",
+    "Supprimer l'aria-label « Se connecter undefined undefined » (7.1)."
+   ],
+   "code": [
+    "modules/general/components/navbar"
+   ],
+   "flip": "Bascule 9.2 et 12.1 en entier. 10.7 attend aussi le focus des faux onglets."
+  },
+  {
+   "id": "status",
+   "name": "Messages et toasts",
+   "n": 66,
+   "score": 170,
+   "b": 50,
+   "M": 4,
+   "m": 12,
+   "pages": 18,
+   "crits": "7.5 · 8.9",
+   "effort": "Moyen",
+   "lever": "1 service → 177 appels",
+   "what": [
+    "Le toast se ferme seul après 10 s : le laisser jusqu'à fermeture par l'utilisateur.",
+    "Conteneurs présents dès le chargement : role=\"status\" pour les succès, role=\"alert\" pour les erreurs.",
+    "Remplacer aria-live=\"polite\" par role=\"alert\" sur les erreurs de champ.",
+    "Supprimer les <p> vides dans les alertes (titre vide)."
+   ],
+   "code": [
+    "modules/shared/services/custom-toast.service.ts",
+    "modules/shared/components/custom-toastr"
+   ],
+   "flip": "Avec les messages des notes, bascule 7.5 en entier (56 remarques)."
+  },
+  {
+   "id": "forms",
+   "name": "Champs obligatoires et aides à la saisie",
+   "n": 64,
+   "score": 170,
+   "b": 42,
+   "M": 22,
+   "m": 0,
+   "pages": 16,
+   "crits": "11.10 · 10.2",
+   "effort": "Très fort",
+   "lever": "30 formulaires, 232 labels",
+   "what": [
+    "Mesuré dans le code : 30 formulaires, 232 labels, 112 messages d'erreur, et seulement 144 aria-describedby. Chaque champ est à reprendre un par un.",
+    "Ajouter la légende « * champs obligatoires » en tête de chaque formulaire et de chaque modale.",
+    "Doubler l'astérisque d'un <span class=\"fr-sr-only\">(obligatoire)</span> (visible sans CSS).",
+    "Relier chaque aide et chaque erreur au champ par aria-describedby (e-mail, BP/TSA, nom, SIRET…).",
+    "Préfixer les erreurs par « Erreur : » (icône sans alternative)."
+   ],
+   "code": [
+    "tous les formulaires : profil, étapes du dossier, structure, SMS, contact, login, CGU"
+   ],
+   "flip": "Ne bascule rien seul : 11.10 dépend aussi des patates téléphone, date et notes."
+  },
+  {
+   "id": "phone",
+   "name": "Champ téléphone",
+   "n": 51,
+   "score": 133,
+   "b": 32,
+   "M": 18,
+   "m": 1,
+   "pages": 8,
+   "crits": "7.1 · 7.3 · 10.11 · 11.1 · 11.5 · 11.10 · 11.11 · 11.13",
+   "effort": "Fort",
+   "lever": "1 composant → 6 formulaires",
+   "what": [
+    "Le sélecteur actuel est une listbox maison dans un menu déroulant DSFR, branchée sur intl-tel-input et libphonenumber (310 lignes de TS) : c'est une réécriture, pas un correctif.",
+    "Sélecteur d'indicatif inutilisable au clavier et au lecteur d'écran : passer au motif ARIA « Editable Combobox With List Autocomplete », ou à un simple <select>.",
+    "Regrouper indicatif et numéro dans un <fieldset> avec <legend> (ou role=\"group\").",
+    "Label visible sur « Rechercher un pays ».",
+    "Mettre à jour l'aide du label selon le pays choisi et donner un exemple dans l'erreur.",
+    "Ascenseur horizontal à 320 px.",
+    "autocomplete=\"tel\" → \"tel-national\" (une ligne)."
+   ],
+   "code": [
+    "modules/usager-shared/components/input-phone-international (app-phone-input, intl-tel-input + DsfrDropdownMenu)"
+   ],
+   "flip": "Bascule 11.13 seul. Avec la patate date, bascule 11.11 ; avec les onglets, bascule 7.3."
+  },
+  {
+   "id": "notes",
+   "name": "Notes du dossier",
+   "n": 40,
+   "score": 106,
+   "b": 26,
+   "M": 14,
+   "m": 0,
+   "pages": 7,
+   "crits": "7.5 · 9.3 · 12.8 · 7.1 · 6.1 · 11.10 · 8.9",
+   "effort": "Moyen",
+   "lever": "1 module → 7 pages",
+   "what": [
+    "Le lien « Notes 2 » doit avoir un nom accessible qui reprend le nom visible et le nombre.",
+    "Bouton « Actions » : motif ARIA Menu Button.",
+    "Liste des notes en <ol>/<li>, textes dans des <p>.",
+    "Succès « Note enregistrée » en role=\"status\" ; erreur reliée au champ ; focus sur le premier champ en erreur."
+   ],
+   "code": [
+    "modules/usager-notes"
+   ],
+   "flip": "Contribue à 7.5, 6.1, 9.3, 12.8."
+  },
+  {
+   "id": "stepper",
+   "name": "Étapier du dossier",
+   "n": 35,
+   "score": 101,
+   "b": 31,
+   "M": 4,
+   "m": 0,
+   "pages": 5,
+   "crits": "7.1 · 9.3 · 10.2 · 10.11 · 13.9 · 8.9 · 10.4",
+   "effort": "Moyen",
+   "lever": "1 composant → 5 étapes",
+   "what": [
+    "Les étapes passées sont de faux boutons : en faire des liens <a href> dans une <ol>.",
+    "Ajouter « Étape complétée » en fr-sr-only à côté de l'icône.",
+    "L'étapier disparaît sur certaines tailles mobiles et se superpose : le rendre toujours visible.",
+    "« Étape 1 sur 5 » dans un <p>, pas une <div>."
+   ],
+   "code": [
+    "modules/usager-dossier/components/form-stepper",
+    "modules/usager-dossier/components/step-header"
+   ],
+   "flip": "Bascule 13.9 seul."
+  },
+  {
+   "id": "date",
+   "name": "Champs date",
+   "n": 33,
+   "score": 97,
+   "b": 31,
+   "M": 2,
+   "m": 0,
+   "pages": 6,
+   "crits": "11.10 · 7.1 · 10.11 · 11.1 · 11.11 · 12.8",
+   "effort": "Moyen",
+   "lever": "1 composant → 19 champs",
+   "what": [
+    "Le datepicker n'est pas assez accessible et déborde en mobile. Option la plus simple : remplacer dsfr-ext-datepicker par le champ date natif du DSFR.",
+    "Aide « jj/mm/aaaa » reliée au champ, avec les dates min et max quand elles existent.",
+    "Erreur explicite avec exemple : « La date saisie ne respecte pas le format jj/mm/aaaa. Par exemple : 01/01/2000 ».",
+    "Message d'erreur quand une date obligatoire est vide (date de naissance, date de RDV)."
+   ],
+   "code": [
+    "<dsfr-ext-datepicker> dans 10 fichiers (état civil, RDV, décision, ayants droit, procurations…)"
+   ],
+   "flip": "Avec la patate téléphone, bascule 11.11."
+  },
+  {
+   "id": "button",
+   "name": "Boutons désactivés",
+   "n": 26,
+   "score": 78,
+   "b": 26,
+   "M": 0,
+   "m": 0,
+   "pages": 18,
+   "crits": "3.2 · 12.8 · 7.1",
+   "effort": "Très faible",
+   "lever": "1 composant → 72 usages",
+   "what": [
+    "Pendant le chargement, app-button passe en disabled : le focus est perdu et le texte « Veuillez patienter » ne fait que 2,8:1 de contraste.",
+    "Remplacer [disabled] par aria-disabled=\"true\" et bloquer le clic en JS.",
+    "Porter le contraste du texte désactivé à 4,5:1."
+   ],
+   "code": [
+    "modules/shared/components/button/button.component.html"
+   ],
+   "flip": "Bascule 3.2 en entier, et retire 9 remarques 12.8."
+  },
+  {
+   "id": "tabs",
+   "name": "Faux onglets",
+   "n": 29,
+   "score": 76,
+   "b": 18,
+   "M": 11,
+   "m": 0,
+   "pages": 11,
+   "crits": "7.1 · 10.7 · 7.3 · 12.8 · 9.1",
+   "effort": "Moyen",
+   "lever": "4 composants",
+   "what": [
+    "Profil du domicilié et portail Mon DomiFa : ce sont des liens. Retirer tablist/tab/aria-selected, mettre une liste de liens dans une <nav>.",
+    "Liens du portail pas focusables (tabindex) : les remettre dans le flux.",
+    "Tableau de bord et Nouveautés : vrais onglets, à reprendre avec le composant Onglet du DSFR, et un h2 par panneau.",
+    "Focus visible sur les 4 bords."
+   ],
+   "code": [
+    "usager-profil/components/profil-head",
+    "admin-portail-usagers/components/admin-portail-usagers-menu",
+    "manage-usagers/components/manage-usagers-page",
+    "general/components/news"
+   ],
+   "flip": "Avec le téléphone, bascule 7.3. Avec l'en-tête, bascule presque 10.7."
+  },
+  {
+   "id": "labels",
+   "name": "Libellés de boutons et liens",
+   "n": 22,
+   "score": 60,
+   "b": 16,
+   "M": 6,
+   "m": 0,
+   "pages": 9,
+   "crits": "7.1 · 11.9 · 6.1 · 11.2 · 11.1",
+   "effort": "Faible",
+   "lever": "corrections ponctuelles",
+   "what": [
+    "« Valider » → « Modifier le document », « Ajouter des courriers » ; « Enregistrer » des CGU → « Accepter les CGU ».",
+    "Boutons de téléchargement : format et poids (« .docx, 330 Ko »), et nom du domicilié dans le libellé.",
+    "Tableau de bord : boutons de tri sans libellé, libellés « undefined » à la place du nom, cases « Sélectionner » toutes identiques.",
+    "Mot de passe : aria-label fixe « Afficher le mot de passe », retirer role=\"switch\"."
+   ],
+   "code": [
+    "manage-usagers (tableau), modales documents et courriers, login, CGU"
+   ],
+   "flip": "Bascule 11.2 seul."
+  },
+  {
+   "id": "semantics",
+   "name": "Structure et sémantique",
+   "n": 26,
+   "score": 57,
+   "b": 9,
+   "M": 13,
+   "m": 4,
+   "pages": 15,
+   "crits": "8.9 · 9.3 · 9.1 · 5.4 · 5.5 · 5.6 · 12.6",
+   "effort": "Faible",
+   "lever": "pages du dossier",
+   "what": [
+    "Informations du dossier, procurations, transfert, contacts : <dl>/<dt>/<dd>.",
+    "Tableaux : un seul titre, en <caption> ; en-tête de ligne sur « Nom prénom », pas sur la case à cocher.",
+    "Hiérarchie des titres : structure, portail, RDV.",
+    "Retirer role=\"search\" (réservé à la recherche globale du site)."
+   ],
+   "code": [
+    "usager-profil, structures, admin-portail-usagers, manage-usagers"
+   ],
+   "flip": "Bascule 5.4, 5.5, 5.6 et 12.6."
+  },
+  {
+   "id": "focus",
+   "name": "Gestion du focus",
+   "n": 17,
+   "score": 49,
+   "b": 15,
+   "M": 2,
+   "m": 0,
+   "pages": 11,
+   "crits": "12.8 · 13.1",
+   "effort": "Moyen",
+   "lever": "cas par cas",
+   "what": [
+    "Formulaire en erreur : focus sur le premier champ en erreur ou sur le message.",
+    "Modale fermée : rendre le focus au bouton qui l'a ouverte.",
+    "Modifier / Annuler : focus sur le bouton miroir.",
+    "Tableau des domiciliés rechargé toutes les 5 min : supprimer ce rechargement ou le rendre opt-in (13.1)."
+   ],
+   "code": [
+    "usager-profil, usager-dossier, manage-usagers"
+   ],
+   "flip": "Bascule 13.1 seul. 12.8 attend aussi les patates boutons, notes et onglets."
+  },
+  {
+   "id": "misc",
+   "name": "Petits correctifs",
+   "n": 20,
+   "score": 42,
+   "b": 3,
+   "M": 16,
+   "m": 1,
+   "pages": 13,
+   "crits": "8.6 · 13.5 · 8.7 · 13.8 · 1.1 · 1.2 · 1.8",
+   "effort": "Faible",
+   "lever": "corrections ponctuelles",
+   "what": [
+    "Titres de page uniques (portail, onglets du dossier, aide).",
+    "Émojis en <span aria-hidden=\"true\">.",
+    "« upload » → « téléversement », ou lang=\"en\".",
+    "Logo sans alt, image décorative du tutoriel avec alt, GIF animé du tutoriel, loader animé."
+   ],
+   "code": [
+    "routing (titres), accueil, nouveautés, tutoriel du tableau de bord"
+   ],
+   "flip": "Bascule 7 critères : 1.1, 1.2, 1.8, 8.6, 8.7, 13.5, 13.8."
+  },
+  {
+   "id": "responsive",
+   "name": "Zoom et petits écrans",
+   "n": 13,
+   "score": 32,
+   "b": 6,
+   "M": 7,
+   "m": 0,
+   "pages": 8,
+   "crits": "10.11 · 10.4 · 10.12",
+   "effort": "Moyen",
+   "lever": "CSS",
+   "what": [
+    "Ascenseur horizontal à 320 px : tableau de bord, historique, modales documents et courriers.",
+    "Colonne « À quoi sert DomiFa » absente à 200 % et en mobile sur la connexion.",
+    "Textes superposés sur la page SMS ; select « objet du message » tronqué.",
+    "Liste des documents qui déborde avec l'espacement redéfini (10.12)."
+   ],
+   "code": [
+    "styles des pages concernées"
+   ],
+   "flip": "Bascule 10.12."
+  },
+  {
+   "id": "fieldset",
+   "name": "Regroupements de champs",
+   "n": 10,
+   "score": 29,
+   "b": 9,
+   "M": 1,
+   "m": 0,
+   "pages": 3,
+   "crits": "11.5 · 11.6",
+   "effort": "Faible",
+   "lever": "3 formulaires",
+   "what": [
+    "Entretien : mettre chaque champ « Précisez… » dans le fieldset de sa question.",
+    "État civil et structure : <fieldset>/<legend> par bloc (informations personnelles, contact…)."
+   ],
+   "code": [
+    "usager-dossier/components/step-entretien",
+    "step-etat-civil",
+    "structures/components/structure-edit-form"
+   ],
+   "flip": "Bascule 11.6. Avec le téléphone, bascule 11.5."
+  },
+  {
+   "id": "docs",
+   "name": "Documents PDF et Word",
+   "n": 4,
+   "score": 12,
+   "b": 4,
+   "M": 0,
+   "m": 0,
+   "pages": 4,
+   "crits": "13.3",
+   "effort": "Très fort",
+   "lever": "modèles de documents",
+   "what": [
+    "Attestations et affiches non conformes PDF/UA-1.",
+    "Rendre les .docx générés accessibles en premier, ou afficher leur contenu dans la page."
+   ],
+   "code": [
+    "backend : génération des Cerfa et attestations"
+   ],
+   "flip": "Bascule 13.3."
+  }
+ ],
+ "QW": [
+  {
+   "t": "autocomplete=\"tel-national\"",
+   "c": "11.13 basculé",
+   "d": "Une ligne dans le composant téléphone (input-phone-international.component.html)."
+  },
+  {
+   "t": "app-button sans disabled",
+   "c": "3.2 basculé",
+   "d": "aria-disabled et contraste 4,5:1 dans un seul composant, utilisé dans 48 fichiers."
+  },
+  {
+   "t": "Titres de page uniques",
+   "c": "8.6 basculé",
+   "d": "Préfixer le titre par la section : « Procuration et transfert - Dossier de … - DomiFa »."
+  },
+  {
+   "t": "Émojis masqués",
+   "c": "13.5 basculé",
+   "d": "<span aria-hidden=\"true\"> autour des émojis de l'accueil, du portail et des nouveautés."
+  },
+  {
+   "t": "« upload » en français",
+   "c": "8.7 basculé",
+   "d": "« téléversement » ou « dépôt » dans les messages et les nouveautés."
+  },
+  {
+   "t": "Retirer role=\"search\"",
+   "c": "12.6 basculé",
+   "d": "Sur le moteur de recherche du tableau de bord, qui n'est pas la recherche globale du site."
+  },
+  {
+   "t": "Logo et image du tutoriel",
+   "c": "1.1 · 1.2",
+   "d": "alt=\"Domifa\" sur le logo de connexion, alt vide sur l'image décorative de l'étape 1."
+  },
+  {
+   "t": "Aria-label « undefined »",
+   "c": "7.1",
+   "d": "Supprimer l'aria-label du bouton « Se connecter » ; mettre le nom du domicilié dans les boutons d'action."
+  },
+  {
+   "t": "Toast sans fermeture auto",
+   "c": "7.5",
+   "d": "Retirer le setTimeout de 10 s dans custom-toast.service.ts et ajouter les rôles status/alert."
+  },
+  {
+   "t": "Légende des astérisques",
+   "c": "11.10",
+   "d": "« Tous les champs suivis d'un astérisque (*) sont obligatoires » en tête de chaque formulaire."
+  },
+  {
+   "t": "Libellés « Valider »",
+   "c": "11.9",
+   "d": "« Modifier le document », « Ajouter des courriers », « Accepter les CGU »."
+  },
+  {
+   "t": "Paragraphes vides",
+   "c": "8.9",
+   "d": "Ne pas rendre le <p class=\"fr-alert__title\"> quand le titre est vide."
+  }
+ ],
+ "WAVES": [
+  {
+   "label": "Aujourd'hui",
+   "sub": "audit initial",
+   "v": 33,
+   "crits": ""
+  },
+  {
+   "label": "Vague 1",
+   "sub": "quick wins",
+   "v": 43,
+   "crits": "+ 1.1 · 1.2 · 1.8 · 3.2 · 8.6 · 8.7 · 11.13 · 12.6 · 13.5 · 13.8"
+  },
+  {
+   "label": "Vague 2",
+   "sub": "composants partagés",
+   "v": 57,
+   "crits": "+ 5.4 · 5.5 · 5.6 · 7.3 · 7.5 · 9.2 · 10.12 · 11.2 · 11.5 · 11.6 · 11.11 · 12.1 · 13.1 · 13.9"
+  },
+  {
+   "label": "Vague 3",
+   "sub": "le reste",
+   "v": 71,
+   "crits": "+ 6.1 · 7.1 · 8.9 · 9.1 · 9.3 · 10.2 · 10.4 · 10.7 · 10.11 · 11.1 · 11.9 · 11.10 · 12.8 · 13.3"
+  }
+ ],
+ "DAYS": {
+  "header": [
+   2,
+   3
+  ],
+  "status": [
+   3,
+   5
+  ],
+  "forms": [
+   8,
+   12
+  ],
+  "phone": [
+   4,
+   6
+  ],
+  "notes": [
+   2,
+   3
+  ],
+  "stepper": [
+   2,
+   3
+  ],
+  "date": [
+   3,
+   4
+  ],
+  "button": [
+   0.5,
+   1
+  ],
+  "tabs": [
+   3,
+   4
+  ],
+  "labels": [
+   2,
+   3
+  ],
+  "semantics": [
+   3,
+   4
+  ],
+  "focus": [
+   3,
+   4
+  ],
+  "misc": [
+   1.5,
+   2
+  ],
+  "responsive": [
+   2,
+   3
+  ],
+  "fieldset": [
+   1,
+   1.5
+  ],
+  "docs": [
+   8,
+   15
+  ]
+ },
+ "CRIT": {
+  "1.1": [
+   "misc"
+  ],
+  "1.2": [
+   "misc"
+  ],
+  "1.8": [
+   "misc"
+  ],
+  "3.2": [
+   "button"
+  ],
+  "5.4": [
+   "semantics"
+  ],
+  "5.5": [
+   "semantics"
+  ],
+  "5.6": [
+   "semantics"
+  ],
+  "6.1": [
+   "labels",
+   "notes"
+  ],
+  "7.1": [
+   "button",
+   "date",
+   "header",
+   "labels",
+   "notes",
+   "phone",
+   "stepper",
+   "tabs"
+  ],
+  "7.3": [
+   "phone",
+   "tabs"
+  ],
+  "7.5": [
+   "notes",
+   "status"
+  ],
+  "8.6": [
+   "misc"
+  ],
+  "8.7": [
+   "misc"
+  ],
+  "8.9": [
+   "notes",
+   "semantics",
+   "status",
+   "stepper"
+  ],
+  "9.1": [
+   "semantics",
+   "tabs"
+  ],
+  "9.2": [
+   "header"
+  ],
+  "9.3": [
+   "notes",
+   "semantics",
+   "stepper"
+  ],
+  "10.2": [
+   "forms",
+   "stepper"
+  ],
+  "10.4": [
+   "responsive",
+   "stepper"
+  ],
+  "10.7": [
+   "header",
+   "misc",
+   "tabs"
+  ],
+  "10.11": [
+   "date",
+   "phone",
+   "responsive",
+   "stepper"
+  ],
+  "10.12": [
+   "responsive"
+  ],
+  "11.1": [
+   "date",
+   "labels",
+   "phone"
+  ],
+  "11.2": [
+   "labels"
+  ],
+  "11.5": [
+   "fieldset",
+   "phone"
+  ],
+  "11.6": [
+   "fieldset"
+  ],
+  "11.9": [
+   "labels",
+   "phone"
+  ],
+  "11.10": [
+   "date",
+   "forms",
+   "notes",
+   "phone"
+  ],
+  "11.11": [
+   "date",
+   "phone"
+  ],
+  "11.13": [
+   "phone"
+  ],
+  "12.1": [
+   "header"
+  ],
+  "12.6": [
+   "semantics"
+  ],
+  "12.8": [
+   "button",
+   "date",
+   "focus",
+   "notes",
+   "tabs"
+  ],
+  "13.1": [
+   "focus"
+  ],
+  "13.3": [
+   "docs"
+  ],
+  "13.5": [
+   "misc"
+  ],
+  "13.8": [
+   "misc"
+  ],
+  "13.9": [
+   "stepper"
+  ]
+ },
+ "UPG_NOW": [
+  {
+   "w": "Datepicker : le libellé du bouton calendrier reste visible quand les CSS sont désactivées.",
+   "pkg": "ext 1.9.0",
+   "rg": "10.2",
+   "pt": "date"
+  },
+  {
+   "w": "Datepicker : nouveaux inputs dialogBtnAriaLabel, modalAriaLabel et calendarHeadingText pour des libellés explicites sur le bouton, la modale et le titre du calendrier.",
+   "pkg": "ext 1.9.0",
+   "rg": "7.1",
+   "pt": "date"
+  },
+  {
+   "w": "Datepicker : saisie au masque fiabilisée (curseur, suppression, caractères ignorés).",
+   "pkg": "ext 1.9.0",
+   "rg": "11.10",
+   "pt": "date"
+  },
+  {
+   "w": "Menu déroulant : bouton reconstruit sur dsfr-button. À retester sur le menu « Actions » des notes et le menu « Affiches Mon DomiFa ».",
+   "pkg": "ext 1.9.0",
+   "rg": "7.1",
+   "pt": "notes"
+  },
+  {
+   "w": "Menu déroulant : option closeOnScroll pour fermer la liste au défilement, utile en mobile.",
+   "pkg": "ext 1.9.0",
+   "rg": "10.11",
+   "pt": "phone"
+  },
+  {
+   "w": "Spinner : les SVG décoratifs sont masqués aux technologies d'assistance (aria-hidden).",
+   "pkg": "ext 1.8.3",
+   "rg": "1.2",
+   "pt": "misc"
+  }
+ ],
+ "UPG_NEXT": [
+  {
+   "w": "Autocomplete : combobox avec autocomplétion de liste (role=\"combobox\", aria-activedescendant, label visible), le motif exact demandé pour le sélecteur d'indicatif. La 1.9.0 corrige l'aria-activedescendant laissé sur une valeur vide.",
+   "pkg": "ext 1.9.0",
+   "rg": "7.1 · 7.3 · 11.1",
+   "pt": "phone"
+  },
+  {
+   "w": "Fieldset : directive dsfrFieldsetElement et description ariaDescribedBy, pour regrouper indicatif et numéro sous une légende.",
+   "pkg": "core 1.20.0",
+   "rg": "11.5",
+   "pt": "phone"
+  },
+  {
+   "w": "Champ de saisie : inputMode surchargeable, aide et message reliés automatiquement par aria-describedby.",
+   "pkg": "core 1.20.1",
+   "rg": "11.10 · 11.13",
+   "pt": "forms"
+  },
+  {
+   "w": "Datepicker : traductions remplaçables (datepicker.validationMin, validationMax…) via DsfrConfigModule, pour des messages d'erreur clairs avec un exemple.",
+   "pkg": "ext 1.9.0",
+   "rg": "11.11",
+   "pt": "date"
+  },
+  {
+   "w": "Onglets : focus visible au clavier sur l'onglet sélectionné, sélection par identifiant, slot pour le titre.",
+   "pkg": "core 1.20.0",
+   "rg": "10.7 · 7.3",
+   "pt": "tabs"
+  },
+  {
+   "w": "Tabnav : slot sur le libellé, pour une navigation de liens à l'apparence d'onglets (profil du domicilié, menu du portail).",
+   "pkg": "core 1.20.0",
+   "rg": "7.1 · 12.8",
+   "pt": "tabs"
+  },
+  {
+   "w": "Mot de passe : libellé de la case « Afficher » personnalisable.",
+   "pkg": "core 1.20.0",
+   "rg": "11.2",
+   "pt": "labels"
+  },
+  {
+   "w": "Barre de recherche : label rendu visible (labelSrOnly), message d'erreur intégré.",
+   "pkg": "core 1.20.0",
+   "rg": "11.1",
+   "pt": "labels"
+  },
+  {
+   "w": "Lien : le tooltip « nouvelle fenêtre » reprend le libellé du lien.",
+   "pkg": "core 1.20.0",
+   "rg": "6.1",
+   "pt": "labels"
+  },
+  {
+   "w": "Téléchargement : aria-label présent sur le lien en mode bouton.",
+   "pkg": "core 1.20.1",
+   "rg": "6.1",
+   "pt": "labels"
+  },
+  {
+   "w": "Notice : titre en h2 par défaut ; accordéon : titre possible dans un <p>.",
+   "pkg": "core 1.20.0",
+   "rg": "9.1",
+   "pt": "semantics"
+  },
+  {
+   "w": "Liste déroulante : le placeholder correspond bien à une valeur vide.",
+   "pkg": "core 1.20.0",
+   "rg": "11.10",
+   "pt": "forms"
+  }
+ ],
+ "MON_P": [
+  {
+   "id": "connexion",
+   "name": "Page de connexion",
+   "fam": "forms",
+   "n": 13,
+   "score": 34,
+   "b": 9,
+   "M": 3,
+   "m": 1,
+   "crits": "7.1 · 8.9 · 9.1 · 10.2 · 10.11 · 11.2 · 11.10 · 12.8",
+   "effort": "Moyen",
+   "what": [
+    "Retirer aria-autocomplete=\"list\" du nouveau mot de passe et role=\"switch\" de la case « Afficher », dont l'aria-label reste « Afficher le mot de passe ».",
+    "« Consulter l'aide en ligne » : un vrai lien vers une page, ou un bouton.",
+    "Astérisques générés en CSS : légende « * champs obligatoires » et required sur les champs.",
+    "aria-invalid synchronisé avec l'erreur affichée ; message différent pour un champ vide et un identifiant incorrect.",
+    "Focus sur le premier champ après une erreur, et sur le nouveau champ à la première connexion.",
+    "Titre dans le message « Mot de passe oublié » ou « Compte bloqué », sans <br> doubles.",
+    "Colonne de droite visible en mobile, sans défilement horizontal."
+   ],
+   "code": [
+    "modules/usager-auth/usager-login (role=\"switch\" ligne 424)"
+   ]
+  },
+  {
+   "id": "espace",
+   "name": "Espace domicilié et historique",
+   "fam": "nav",
+   "n": 7,
+   "score": 15,
+   "b": 2,
+   "M": 4,
+   "m": 1,
+   "crits": "7.1 · 8.9 · 9.1 · 10.11 · 12.8",
+   "effort": "Faible",
+   "what": [
+    "« Consultez le détail des interactions » se comporte comme un bouton : en faire un bouton, ou un vrai lien vers une page.",
+    "Historique : « Historique des interactions » en h1, une date par titre, textes dans des <p>.",
+    "Focus après la pagination (premier titre affiché) et après « Retour » (bouton d'origine) ; retirer le tabindex=\"0\" du dsfr-button parent.",
+    "Image 1jeune1solution coupée à 320 px."
+   ],
+   "code": [
+    "modules/usager-account/components/home-usager (sections)",
+    "modules/usager-account/components/historique-courriers"
+   ]
+  },
+  {
+   "id": "faq",
+   "name": "FAQ",
+   "fam": "content",
+   "n": 6,
+   "score": 15,
+   "b": 3,
+   "M": 3,
+   "m": 0,
+   "crits": "7.1 · 9.1 · 12.6 · 12.8 · 13.5",
+   "effort": "Faible",
+   "what": [
+    "Menu des catégories : liens d'ancre vers les titres, ou boutons.",
+    "Titres h3 autour des boutons d'accordéon.",
+    "aria-label « navigation latérale » → « Catégories de la FAQ ».",
+    "Focus à la fermeture d'un accordéon et après « Retour ».",
+    "Émojis dans des <span aria-hidden=\"true\">."
+   ],
+   "code": [
+    "modules/general/components/_static/faq (et fragments)",
+    "modules/shared/components/faq"
+   ]
+  },
+  {
+   "id": "contenus",
+   "name": "Pages de contenu",
+   "fam": "content",
+   "n": 6,
+   "score": 12,
+   "b": 2,
+   "M": 2,
+   "m": 2,
+   "crits": "6.1 · 8.9 · 9.1 · 12.3 · 13.5",
+   "effort": "Très faible",
+   "what": [
+    "Mentions légales : title du lien GitHub qui reprend son intitulé ; retirer les <br> doubles.",
+    "Nouveautés : date de publication dans le titre, hiérarchie des titres, émoji courrier masqué.",
+    "Plan du site : ajouter Politique de confidentialité, FAQ, Contact et les autres pages de premier niveau."
+   ],
+   "code": [
+    "modules/general/components/_static (mentions-legales, news, plan-site)",
+    "modules/shared/components/news-content"
+   ]
+  },
+  {
+   "id": "entete",
+   "name": "En-tête Mon DomiFa",
+   "fam": "nav",
+   "n": 3,
+   "score": 7,
+   "b": 1,
+   "M": 2,
+   "m": 0,
+   "crits": "6.1 · 7.1 · 12.8",
+   "effort": "Très faible",
+   "what": [
+    "Logo « Retour à l'accueil » : alt « Retour à l'accueil Mon DomiFa ».",
+    "Menu burger mobile : aria-hidden sur la modale tant qu'elle est fermée.",
+    "« Se déconnecter » en mobile ferme le menu sans déconnecter, et le focus est perdu."
+   ],
+   "code": [
+    "app.component.html"
+   ]
+  }
+ ],
+ "MON_DAYS": {
+  "connexion": [
+   2.5,
+   3.5
+  ],
+  "espace": [
+   1.5,
+   2.5
+  ],
+  "faq": [
+   1.5,
+   2
+  ],
+  "contenus": [
+   1,
+   1.5
+  ],
+  "entete": [
+   0.5,
+   1
+  ]
+ },
+ "MON_SHARED": {
+  "phone": 8,
+  "header": 4,
+  "forms": 4,
+  "status": 1,
+  "responsive": 1,
+  "labels": 1,
+  "button": 1
+ },
+ "MON_CRIT": {
+  "6.1": [
+   "contenus",
+   "entete"
+  ],
+  "7.1": [
+   "connexion",
+   "entete",
+   "espace",
+   "faq",
+   "header",
+   "phone"
+  ],
+  "7.3": [
+   "phone"
+  ],
+  "7.5": [
+   "status"
+  ],
+  "8.9": [
+   "connexion",
+   "contenus",
+   "espace"
+  ],
+  "9.1": [
+   "connexion",
+   "contenus",
+   "espace",
+   "faq"
+  ],
+  "9.2": [
+   "header"
+  ],
+  "10.2": [
+   "connexion",
+   "forms"
+  ],
+  "10.4": [
+   "responsive"
+  ],
+  "10.7": [
+   "header"
+  ],
+  "10.11": [
+   "connexion",
+   "espace",
+   "phone"
+  ],
+  "11.1": [
+   "phone"
+  ],
+  "11.2": [
+   "connexion"
+  ],
+  "11.5": [
+   "phone"
+  ],
+  "11.9": [
+   "labels"
+  ],
+  "11.10": [
+   "connexion",
+   "forms",
+   "phone"
+  ],
+  "11.11": [
+   "phone"
+  ],
+  "11.13": [
+   "phone"
+  ],
+  "12.1": [
+   "header"
+  ],
+  "12.3": [
+   "contenus"
+  ],
+  "12.6": [
+   "faq"
+  ],
+  "12.8": [
+   "button",
+   "connexion",
+   "entete",
+   "espace",
+   "faq"
+  ],
+  "13.5": [
+   "contenus",
+   "faq"
+  ]
+ }
+}

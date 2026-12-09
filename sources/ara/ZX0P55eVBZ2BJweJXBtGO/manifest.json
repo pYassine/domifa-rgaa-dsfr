@@ -1,0 +1,16 @@
+{
+ "id": "ZX0P55eVBZ2BJweJXBtGO",
+ "procedure": "Mon DomiFa",
+ "importe": "2026-11-05T16:12:42.972Z",
+ "tailles": {
+  "rapport": 268456,
+  "csv": 3230,
+  "declaration": 2248
+ },
+ "captures": {
+  "total": 63,
+  "telechargees": 63,
+  "dejaPresentes": 0,
+  "echecs": []
+ }
+}

@@ -1,0 +1,12 @@
+# site généré (CI GitLab Pages : node build.mjs)
+public/
+# briefs Markdown régénérés par le serveur ou `npm run md`
+exports/
+# sorties et clé des scripts Notion — la clé ne doit jamais être versionnée
+data/notion/
+*.token
+.env
+# divers
+.DS_Store
+*.tmp
+node_modules/
