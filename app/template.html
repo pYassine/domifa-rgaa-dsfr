@@ -1249,10 +1249,10 @@ function rLiv() {
 
   $("#liv-chart").innerHTML = `<div class="liv-sum">${AUD().map((sr, a) => { const d0 = first[a].rate, d1 = last[a].rate, gain = d1 - d0;
     return `<div class="liv-kpi"><p class="small fr-mb-1v"><strong>${SRC[sr]}</strong></p>
-      <div class="liv-rates"><span><small>à l'audit</small><b>${d0} %</b></span><span class="liv-arrow" aria-hidden="true">→</span><span class="now"><small>en production</small><b>${d1} %</b></span>
+      <div class="liv-rates"><span><small>à l'audit</small><b>${d0} %</b></span><span class="liv-arrow" aria-hidden="true">→</span><span class="now"><small>${E.env ? `en ${esc(E.env)}` : "en production"}</small><b>${d1} %</b></span>
       <span class="liv-gain ${gain ? "" : "zero"}">${gain ? `+${gain} pt${gain > 1 ? "s" : ""}` : "inchangé"}</span></div>
       <div class="liv-track" aria-hidden="true"><i class="b0" style="width:${d0}%"></i><i class="b1" style="left:${d0}%;width:${Math.max(0, gain)}%"></i><span class="t50" title="50 % : partiellement conforme"></span></div></div>`; }).join("")}
-    <p class="small muted liv-meta">En production : ${esc(E.prod || "")} du ${frDate(E.prodDate)} · ${nLiv} livraison${nLiv > 1 ? "s" : ""} sur ${deps.length} ont corrigé des remarques de ${SP[SPACE].label}${nVerif ? ` · <span class="e-badge e-a-livrer">⧗ ${nVerif} remarque${nVerif > 1 ? "s" : ""} mise${nVerif > 1 ? "s" : ""} à jour, à vérifier</span>` : ""}</p></div>`;
+    <p class="small muted liv-meta">${E.env ? `En ${esc(E.env)} (compté comme livré, pas encore en production)` : "En production"} : ${esc(E.prod || "")} du ${frDate(E.prodDate)} · ${nLiv} livraison${nLiv > 1 ? "s" : ""} sur ${deps.length} ont corrigé des remarques de ${SP[SPACE].label}${nVerif ? ` · <span class="e-badge e-a-livrer">⧗ ${nVerif} remarque${nVerif > 1 ? "s" : ""} mise${nVerif > 1 ? "s" : ""} à jour, à vérifier</span>` : ""}</p></div>`;
 
   $("#liv-list").innerHTML = `<ol class="liv-list">${events.map(e => e.kind === "jalon"
     ? `<li class="liv jalon"><div class="liv-when"><strong>${frDate(e.date)}</strong></div><div class="liv-body"><p class="fr-mb-0"><span class="fr-icon-flag-line fr-icon--sm" aria-hidden="true"></span> ${esc(e.label)}</p></div></li>`
