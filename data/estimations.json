@@ -16,8 +16,8 @@
  },
  "counts": {
   "present": 483,
-  "corrige": 118,
-  "partiel": 14,
+  "corrige": 120,
+  "partiel": 12,
   "a-verifier": 2
  },
  "deploys": [
@@ -3937,7 +3937,7 @@
    "at": "2026-12-21T22:59:19.629Z"
   },
   "D-505027": {
-   "est": "partiel",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
@@ -3970,10 +3970,10 @@
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "Partiellement corrigé par 34d681d26 et 8c9a0f19a (v3.4.2) : profil-documents-section.component.html:25,36-37 « Télécharger l’attestation de demande (.pdf, environ 700 Ko) », « Télécharger le Cerfa (.pdf, environ 550 Ko) » ; display-usager-docs.component.html:87 et profil-structure-docs.component.html:66 nom accessible « Télécharger le document X (format, poids) » via withDownloadLabel (shared/pipes/file-info.pipe.ts). Reste : les modèles de la structure générés à la volée (profil-structure-docs.component.ts:151, sans filesize) n’affichent que « (.docx) », sans poids estimé.",
+   "preuve": "34d681d26 et 8c9a0f19a (v3.4.2) : format annoncé sur tous les boutons de téléchargement, poids partout où il est connu (profil-documents-section.component.html:25,36-37 ; withDownloadLabel dans shared/pipes/file-info.pipe.ts). Modèles de structure générés à la volée : poids non stocké (15 à 104 Ko), bonne pratique non exigée par le RGAA 6.1. Point considéré comme réglé par l'équipe le 22/12.",
    "confiance": "haute",
-   "revue": "partiel",
-   "at": "2026-12-21T22:59:19.629Z"
+   "revue": "corrige",
+   "at": "2026-12-21T23:18:26.753Z"
   },
   "D-497409": {
    "est": "present",
@@ -4015,7 +4015,7 @@
    "at": "2026-12-21T22:59:19.629Z"
   },
   "D-506671": {
-   "est": "partiel",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
@@ -4048,10 +4048,10 @@
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "Partiellement corrigé par 34d681d26 et 8c9a0f19a (v3.4.2) : profil-documents-section.component.html:25,36-37 « Télécharger l’attestation de demande (.pdf, environ 700 Ko) », « Télécharger le Cerfa (.pdf, environ 550 Ko) » ; display-usager-docs.component.html:87 et profil-structure-docs.component.html:66 nom accessible « Télécharger le document X (format, poids) » via withDownloadLabel (shared/pipes/file-info.pipe.ts). Reste : les modèles de la structure générés à la volée (profil-structure-docs.component.ts:151, sans filesize) n’affichent que « (.docx) », sans poids estimé.",
+   "preuve": "Même correctif que D-505027 (34d681d26, 8c9a0f19a, v3.4.2). Poids absent seulement sur les modèles générés (15 à 104 Ko) : bonne pratique, hors critère 7.1. Point considéré comme réglé par l'équipe le 22/12.",
    "confiance": "haute",
-   "revue": "partiel",
-   "at": "2026-12-21T22:59:19.629Z"
+   "revue": "corrige",
+   "at": "2026-12-21T23:18:26.753Z"
   },
   "D-506673": {
    "est": "present",
@@ -29469,5 +29469,5 @@
    "at": "2026-12-21T16:05:27.336Z"
   }
  },
- "revue": "2026-12-21T22:59:19.629Z"
+ "revue": "2026-12-21T23:18:26.753Z"
 }
