@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T16:05:27.241Z",
- "ref": "v3.3.12 (dernier tag du 2026-12-20, 0912368ac)",
- "prod": "v3.3.12",
- "prodDate": "2026-12-20",
+ "generated": "2026-12-21T22:58:40.325Z",
+ "ref": "v3.4.2 (dernier tag du 2026-12-21, 796e3b430)",
+ "prod": "v3.4.2",
+ "prodDate": "2026-12-21",
  "env": "dernier tag",
  "since": {
   "D": "2026-08-08",
@@ -15,9 +15,9 @@
   "U": "v2.290.3"
  },
  "counts": {
-  "present": 485,
+  "present": 483,
   "corrige": 118,
-  "partiel": 12,
+  "partiel": 14,
   "a-verifier": 2
  },
  "deploys": [
@@ -1399,10 +1399,15 @@
    ]
   },
   {
-   "tag": "v3.3.12",
-   "date": "2026-12-20",
+   "tag": "v3.4.2",
+   "date": "2026-12-21",
    "prev": "v3.1.0",
    "front": [
+    {
+     "h": "dbb441b77",
+     "d": "2026-12-20",
+     "s": "Merge branch 'fix-access-dom-6' into 'main'"
+    },
     {
      "h": "6010beb52",
      "d": "2026-12-18",
@@ -1452,6 +1457,26 @@
      "h": "10914c18f",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 5 (DOM-5)"
+    },
+    {
+     "h": "8c9a0f19a",
+     "d": "2026-12-17",
+     "s": "refactor(frontend): build document download labels in the components (DOM-6.1)"
+    },
+    {
+     "h": "4275cccb7",
+     "d": "2026-12-17",
+     "s": "docs(frontend): note the missing video captions in the FAQ tutorials todo (DOM-6.1)"
+    },
+    {
+     "h": "b5ccea05c",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
     },
     {
      "h": "c4bc572b3",
@@ -1525,6 +1550,21 @@
     }
    ],
    "mon": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
+     "h": "4ba32c5f2",
+     "d": "2026-12-21",
+     "s": "feat(backend): save the site of the contact forms and refuse the other origins"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -1797,6 +1837,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "372a510e2",
      "d": "2026-11-27",
      "s": "fix(frontend): replace hardcoded fabrique domains"
@@ -1822,8 +1867,9 @@
      "s": "Update home.component.html"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v3.1.0",
     "v2.281.0",
     "v2.266.2"
@@ -1841,6 +1887,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "372a510e2",
      "d": "2026-11-27",
      "s": "fix(frontend): replace hardcoded fabrique domains"
@@ -1866,8 +1917,9 @@
      "s": "Update home.component.html"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v3.1.0",
     "v2.281.0",
     "v2.266.2"
@@ -1885,6 +1937,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "9dbf4f694",
      "d": "2026-08-13",
      "s": "fix(frontend): fix links"
@@ -1895,14 +1952,15 @@
      "s": "feat: notify users on account deletion and remove 2FA alert"
     }
    ],
-   "nCommits": 2,
+   "nCommits": 3,
    "deploys": [
+    "v3.4.2",
     "v2.257.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.ts:20 titre unique « Foire aux question de DomiFa » pour toutes les sous-pages ; aucune data title dans faq-routing.module.ts.",
+   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.ts:20 titre unique « Foire aux question de DomiFa » pour toutes les sous-pages ; aucune data title dans faq-routing.module.ts. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:06:23.776Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-446541": {
    "est": "present",
@@ -1912,6 +1970,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "9dbf4f694",
      "d": "2026-08-13",
      "s": "fix(frontend): fix links"
@@ -1922,14 +1985,15 @@
      "s": "feat: notify users on account deletion and remove 2FA alert"
     }
    ],
-   "nCommits": 2,
+   "nCommits": 3,
    "deploys": [
+    "v3.4.2",
     "v2.257.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:46 <p class=fr-sidemenu__title id=sidemenu-title></p> toujours vide.",
+   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:46 <p class=fr-sidemenu__title id=sidemenu-title></p> toujours vide. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:06:23.776Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-446542": {
    "est": "present",
@@ -1939,6 +2003,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "9dbf4f694",
      "d": "2026-08-13",
      "s": "fix(frontend): fix links"
@@ -1949,14 +2018,15 @@
      "s": "feat: notify users on account deletion and remove 2FA alert"
     }
    ],
-   "nCommits": 2,
+   "nCommits": 3,
    "deploys": [
+    "v3.4.2",
     "v2.257.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/general/components/faq/fragments/faq-discover/faq-discover.component.html:5 <div class=\"fr-accordion__title\"> (11 occurrences).",
+   "preuve": "packages/frontend/src/app/modules/general/components/faq/fragments/faq-discover/faq-discover.component.html:5 <div class=\"fr-accordion__title\"> (11 occurrences). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-477448": {
    "est": "present",
@@ -1966,6 +2036,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "9dbf4f694",
      "d": "2026-08-13",
      "s": "fix(frontend): fix links"
@@ -1976,14 +2051,15 @@
      "s": "feat: notify users on account deletion and remove 2FA alert"
     }
    ],
-   "nCommits": 2,
+   "nCommits": 3,
    "deploys": [
+    "v3.4.2",
     "v2.257.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:37-115 : menu latéral fr-sidemenu dans .fr-collapse (overflow:hidden, dsfr.css:2246) en mobile ; aucun style ajouté. Depuis cfe2af750 (24/08), « Tutoriels vidéo » n'est plus le dernier lien : le contour rogné en bas touche désormais « Kit de communication » (l.106-112).",
+   "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:37-115 : menu latéral fr-sidemenu dans .fr-collapse (overflow:hidden, dsfr.css:2246) en mobile ; aucun style ajouté. Depuis cfe2af750 (24/08), « Tutoriels vidéo » n'est plus le dernier lien : le contour rogné en bas touche désormais « Kit de communication » (l.106-112). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-477531": {
    "est": "corrige",
@@ -3790,6 +3866,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3805,15 +3886,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : profil-documents-section.component.html (app-button)",
+   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : profil-documents-section.component.html (app-button) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-497043": {
    "est": "present",
@@ -3823,6 +3905,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3838,24 +3925,30 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/_documents/profil-structure-documents/profil-structure-docs.component.html:6-8 caption « Documents pré-remplis automatiquement » vs h2 « Modèles de document de la structure » (profil-documents-section.component.html:14-17)",
+   "preuve": "packages/frontend/src/app/modules/usager-profil/components/_documents/profil-structure-documents/profil-structure-docs.component.html:6-8 caption « Documents pré-remplis automatiquement » vs h2 « Modèles de document de la structure » (profil-documents-section.component.html:14-17) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-505027": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3871,15 +3964,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "profil-structure-docs.component.html:63-73, display-usager-docs.component.html:80-89, profil-documents-section.component.html:23-49 : « Télécharger » sans format ni poids ; ce sont des <button> (app-button), hors 6.1 → recommandation.",
+   "preuve": "Partiellement corrigé par 34d681d26 et 8c9a0f19a (v3.4.2) : profil-documents-section.component.html:25,36-37 « Télécharger l’attestation de demande (.pdf, environ 700 Ko) », « Télécharger le Cerfa (.pdf, environ 550 Ko) » ; display-usager-docs.component.html:87 et profil-structure-docs.component.html:66 nom accessible « Télécharger le document X (format, poids) » via withDownloadLabel (shared/pipes/file-info.pipe.ts). Reste : les modèles de la structure générés à la volée (profil-structure-docs.component.ts:151, sans filesize) n’affichent que « (.docx) », sans poids estimé.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "revue": "partiel",
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-497409": {
    "est": "present",
@@ -3889,6 +3983,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3904,24 +4003,30 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : <ul role=\"tablist\"> + <a role=\"tab\" [attr.aria-selected]> qui naviguent par routerLink, sans <nav> ni aria-current. Commits depuis l'audit (f2f1bc2a4, c591e6e05, 0f7498bff) sans effet sur cette navigation.",
+   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : <ul role=\"tablist\"> + <a role=\"tab\" [attr.aria-selected]> qui naviguent par routerLink, sans <nav> ni aria-current. Commits depuis l'audit (f2f1bc2a4, c591e6e05, 0f7498bff) sans effet sur cette navigation. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-506671": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3937,15 +4042,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "Boutons « Télécharger » sans format ni poids : packages/frontend/src/app/modules/usager-profil/components/_documents/profil-structure-documents/profil-structure-docs.component.html:63-72, packages/frontend/src/app/modules/usager-shared/components/display-usager-docs/display-usager-docs.component.html:80-89, packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section/profil-documents-section.component.html:23-49.",
+   "preuve": "Partiellement corrigé par 34d681d26 et 8c9a0f19a (v3.4.2) : profil-documents-section.component.html:25,36-37 « Télécharger l’attestation de demande (.pdf, environ 700 Ko) », « Télécharger le Cerfa (.pdf, environ 550 Ko) » ; display-usager-docs.component.html:87 et profil-structure-docs.component.html:66 nom accessible « Télécharger le document X (format, poids) » via withDownloadLabel (shared/pipes/file-info.pipe.ts). Reste : les modèles de la structure générés à la volée (profil-structure-docs.component.ts:151, sans filesize) n’affichent que « (.docx) », sans poids estimé.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "revue": "partiel",
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-506673": {
    "est": "present",
@@ -3955,6 +4061,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -3970,15 +4081,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/table-head-sort/table-head-sort.component.html:2-17 : « Trier par {{ columnName }} » (fr-sr-only) hors du bouton ; le bouton ne contient que l'icône aria-hidden et, pour la seule colonne active, « Colonne triée actuellement … » (table-head-sort-icon.component.html:2-6). Aucun commit depuis l'audit.",
+   "preuve": "packages/frontend/src/app/modules/shared/components/table-head-sort/table-head-sort.component.html:2-17 : « Trier par {{ columnName }} » (fr-sr-only) hors du bouton ; le bouton ne contient que l'icône aria-hidden et, pour la seule colonne active, « Colonne triée actuellement … » (table-head-sort-icon.component.html:2-6). Aucun commit depuis l'audit. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-505028": {
    "est": "present",
@@ -3990,6 +4102,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4010,15 +4127,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "/profil/documents : toasts « Fichier modifié avec succès », « Document supprimé avec succès » (packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.ts:96, display-usager-docs.component.ts:98) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3)",
+   "preuve": "/profil/documents : toasts « Fichier modifié avec succès », « Document supprimé avec succès » (packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.ts:96, display-usager-docs.component.ts:98) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-502401": {
    "est": "present",
@@ -4030,6 +4148,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4050,15 +4173,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "/profil/documents : toasts d'erreur (edit-usager-doc.component.ts:84, 102 ; display-usager-docs.component.ts:85, 103 ; profil-structure-docs.component.ts:61, 90) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3)",
+   "preuve": "/profil/documents : toasts d'erreur (edit-usager-doc.component.ts:84, 102 ; display-usager-docs.component.ts:85, 103 ; profil-structure-docs.component.ts:61, 90) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-505029": {
    "est": "present",
@@ -4070,6 +4194,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4090,15 +4219,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/services/custom-toast.service.ts:45-52 : masquage automatique après 10000 ms, aucun bouton de fermeture ([closeable] absent de custom-toastr.component.html:1-8) ; 5339cd636 (v2.274.0) n'a corrigé que la course entre minuteurs",
+   "preuve": "packages/frontend/src/app/modules/shared/services/custom-toast.service.ts:45-52 : masquage automatique après 10000 ms, aucun bouton de fermeture ([closeable] absent de custom-toastr.component.html:1-8) ; 5339cd636 (v2.274.0) n'a corrigé que la course entre minuteurs — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-495735": {
    "est": "present",
@@ -4107,6 +4237,11 @@
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
+    {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
     {
      "h": "c591e6e05",
      "d": "2026-10-19",
@@ -4123,15 +4258,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.ts:92,115,120 : toasts « Le formulaire d'upload… », « Fichier uploadé avec succès »",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.ts:92,115,120 : toasts « Le formulaire d'upload… », « Fichier uploadé avec succès » — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:06:23.776Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-495733": {
    "est": "present",
@@ -4143,6 +4279,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4163,15 +4304,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "custom-toastr passe headingLevel=undefined sans heading : ngx-dsfr 1.19.2 rend <p class=\"fr-alert__title\"> vide (isNgContentEmpty n'est calculé qu'en taille SM) ; composant inchangé",
+   "preuve": "custom-toastr passe headingLevel=undefined sans heading : ngx-dsfr 1.19.2 rend <p class=\"fr-alert__title\"> vide (isNgContentEmpty n'est calculé qu'en taille SM) ; composant inchangé — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:06:23.776Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-499446": {
    "est": "present",
@@ -4181,6 +4323,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4196,15 +4343,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : faux onglets (<a role=tab>) dans .fr-tabs (overflow:hidden, dsfr.css:11676) sans panneau ; contour de focus rogné en bas (capture Ara du 21/10). f2f1bc2a4 et c591e6e05 ne touchent pas ce bloc.",
+   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : faux onglets (<a role=tab>) dans .fr-tabs (overflow:hidden, dsfr.css:11676) sans panneau ; contour de focus rogné en bas (capture Ara du 21/10). f2f1bc2a4 et c591e6e05 ne touchent pas ce bloc. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-499447": {
    "est": "present",
@@ -4214,6 +4362,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4229,15 +4382,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:13-18 : modale [modalSize]=\"'LG'\" de modification du document, inchangée depuis 7702ba0af (v2.284.0, 14/10) ; capture Ara du 21/10 postérieure.",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:13-18 : modale [modalSize]=\"'LG'\" de modification du document, inchangée depuis 7702ba0af (v2.284.0, 14/10) ; capture Ara du 21/10 postérieure. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-502207": {
    "est": "present",
@@ -4247,6 +4401,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4262,15 +4421,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:101-111 : intitulé visible toujours « Valider » (aria-label « Valider la modification du document: … », qui le contient).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:101-111 : intitulé visible toujours « Valider » (aria-label « Valider la modification du document: … », qui le contient). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:08:50.895Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-502209": {
    "est": "present",
@@ -4280,6 +4440,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4295,15 +4460,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:20-60 (modale « Modifier le document ») : astérisque généré en CSS (styles.scss:122-138), aucun texte « * champs obligatoires » ni « Tous les champs sont obligatoires » dans le gabarit.",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:20-60 (modale « Modifier le document ») : astérisque généré en CSS (styles.scss:122-138), aucun texte « * champs obligatoires » ni « Tous les champs sont obligatoires » dans le gabarit. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:06:11.515Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-502211": {
    "est": "present",
@@ -4313,6 +4479,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4328,15 +4499,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:12-16 et 49-53 : conteneurs fr-form-group (et non fr-input-group) ; le <label> est frère de l'input, donc ni label:has(input[required]) ni .fr-input-group:has(...) (styles.scss:122-138) ne s'appliquent : aucun astérisque, aucune mention « obligatoire », aucune légende. f2f1bc2a4 n'a modifié que le bouton (l.98-104).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:12-16 et 49-53 : conteneurs fr-form-group (et non fr-input-group) ; le <label> est frère de l'input, donc ni label:has(input[required]) ni .fr-input-group:has(...) (styles.scss:122-138) ne s'appliquent : aucun astérisque, aucune mention « obligatoire », aucune légende. f2f1bc2a4 n'a modifié que le bouton (l.98-104). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:06:11.515Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-502212": {
    "est": "present",
@@ -4346,6 +4518,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4361,15 +4538,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:16-19 : aide « Exemple : Cerfa signé, impôts… » sans « 2 caractères minimum » (Validators.minLength(2), upload.component.ts:66) ; erreur unique « Le nom du document est obligatoire » (l.40-42) même pour un nom trop court.",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:16-19 : aide « Exemple : Cerfa signé, impôts… » sans « 2 caractères minimum » (Validators.minLength(2), upload.component.ts:66) ; erreur unique « Le nom du document est obligatoire » (l.40-42) même pour un nom trop court. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:06:11.515Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-496103": {
    "est": "present",
@@ -4381,6 +4559,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -4401,15 +4584,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "usager-shared/components/upload/upload.component.ts:105-115 : succès → reset + toast, aucun focus sur « Nom du document » (f2f1bc2a4 n'a modifié que la mise en page du gabarit).",
+   "preuve": "usager-shared/components/upload/upload.component.ts:105-115 : succès → reset + toast, aucun focus sur « Nom du document » (f2f1bc2a4 n'a modifié que la mise en page du gabarit). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:20:57.098Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-496112": {
    "est": "present",
@@ -4418,6 +4602,11 @@
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
+    {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
     {
      "h": "c591e6e05",
      "d": "2026-10-19",
@@ -4434,15 +4623,16 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:11 fr-spinner sans contrôle ; aucun prefers-reduced-motion dans le frontend. Réserve : barre de progression d'upload.component.html:146 = NA selon la note de 13.8.",
+   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:11 fr-spinner sans contrôle ; aucun prefers-reduced-motion dans le frontend. Réserve : barre de progression d'upload.component.html:146 = NA selon la note de 13.8. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-11-07T15:45:01.126Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-496267": {
    "est": "present",
@@ -8981,7 +9171,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -9704,7 +9894,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:336-339 : .fr-btn:disabled, a.fr-btn:not([href]) { color: var(--text-mention-grey) } chargé après le DSFR (import l.1), soit #666 sur #e5e5e5 ≈ 4,6:1. Commit 545e9a88e « raise disabled buttons text contrast for RGAA 3.2 (DOM-3.2) ». Contraste réel à confirmer au rendu (boutons secondaires, header).",
@@ -9736,14 +9926,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information/manage-structure-information.component.html:28-30 : <caption><h2>Informations déjà enregistrées</h2></caption>, ancienne caption masquée supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -9768,14 +9958,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:28-30 : titre « Informations déjà enregistrées » placé dans la <caption> du tableau, caption fr-sr-only supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -9800,7 +9990,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/admin-portail-usagers-menu/admin-portail-usagers-menu.component.html:32-90 : <ul role=\"tablist\"> et <button role=\"tab\" routerLink> sans panneau ; dernier changement fc9135fcd (condition de rôle).",
@@ -9828,7 +10018,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:79 et 86 : aria-label fixes « Modifier l'information » / « Supprimer l'information » sur chaque ligne.",
@@ -9856,7 +10046,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information-form/manage-structure-information-form.component.ts:49-58 : FormatConst.LIST toujours déclaré en RadioFormatControl à une seule valeur (BULLET), d'où fieldset/legend autour d'un bouton unique.",
@@ -9884,7 +10074,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:38-88 : liens de navigation en <button routerLink>, onglets non courants en tabindex=-1 (l.44,57,70,84) sans gestion des flèches.",
@@ -9919,7 +10109,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -9955,7 +10145,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -9991,7 +10181,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10020,7 +10210,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "ManageStructureInformationComponent n'appelle pas setTitle et la route n'a pas de title (admin-portail-usagers-routing.module.ts:16-19) ; seul setTitle du module : portail-usagers-params.component.ts:34.",
@@ -10055,7 +10245,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10084,7 +10274,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:35, 67, 149-161 et messages des datepickers l.94, 109-110 : aucun ne commence par « Erreur : ».",
@@ -10113,7 +10303,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:122-139 : astérisque uniquement en content \" *\" (::after) ; aucun texte dans les <label> du formulaire (manage-structure-information-form.component.html:17, 43, 123).",
@@ -10141,7 +10331,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:31-91 : même faux .fr-tabs (boutons role=tab) dont le focus est rogné ; aucun changement de style ou de structure depuis l'audit (fc9135fcd ne touche que la condition de rôle). Rendu du focus à reconfirmer visuellement.",
@@ -10169,7 +10359,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.scss:1-12 : seules des min-height ; aucune règle overflow-wrap/word-break pour <dsfrx-editor> (html:127-136).",
@@ -10197,7 +10387,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:123-136 : <label for=\"description\"> pointe l'hôte <dsfrx-editor id=\"description\">, pas d'aria-labelledby vers la zone éditable ; légende « Zone d'édition » de la librairie non retirée.",
@@ -10225,7 +10415,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : messages des dates via [message] des dsfr-ext-datepicker, gabarit et validateurs (.ts:111-147) inchangés depuis l'audit ; le startDate vide n'a pas de message « obligatoire » dédié et aucun exemple jj/mm/aaaa générique. Non-affichage constaté par l'auditrice à recontrôler au rendu.",
@@ -10253,7 +10443,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : aucun hint de format sur les deux dsfr-ext-datepicker ; l'exemple n'apparaît que dans le message d'erreur.",
@@ -10281,7 +10471,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:145-161 : <p class=\"fr-error-text\"> sans id, aucun aria-describedby sur <dsfrx-editor> (l.127-136).",
@@ -10309,7 +10499,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:133 : [hint]=\"null\" ; la contrainte 10 caractères (.ts:107, 159-161) n'est indiquée que dans l'erreur l.155.",
@@ -10337,7 +10527,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:12-165 : aucune mention « Tous les champs suivis d'un astérisque (*) sont obligatoires » ; astérisque purement CSS (styles.scss:122-139).",
@@ -10365,7 +10555,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:44, 57, 70, 84 : [attr.tabindex] = -1 sur les onglets non courants, toujours présent.",
@@ -10393,7 +10583,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.288.4"
    ],
    "preuve": "packages/common/src/structure-information/constants/STRUCTURE_INFORMATION_TYPES.const.ts:14, 21 : libellés « ❌ Fermeture », « ⏰ Horaires d'ouverture » affichés tels quels dans le badge (manage-structure-information.component.html:46-50), sans aria-hidden. Fichier inchangé depuis 9f630dfdc (2025).",
@@ -10620,7 +10810,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -12009,6 +12199,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12044,17 +12239,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503493": {
    "est": "present",
@@ -12121,6 +12317,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12156,17 +12357,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-506655": {
    "est": "present",
@@ -12598,6 +12800,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12633,17 +12840,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-498140": {
    "est": "present",
@@ -12655,6 +12863,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12690,17 +12903,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-498141": {
    "est": "present",
@@ -12768,6 +12982,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12803,17 +13022,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-498150": {
    "est": "present",
@@ -12825,6 +13045,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -12860,17 +13085,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else).",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-500071": {
    "est": "present",
@@ -14410,6 +14636,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
@@ -14445,17 +14676,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 7,
+   "nCommits": 8,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:45:01.126Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503420": {
    "est": "present",
@@ -14496,6 +14728,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14511,15 +14748,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483119": {
    "est": "present",
@@ -14531,6 +14769,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14546,15 +14789,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483121": {
    "est": "present",
@@ -14666,6 +14910,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14681,19 +14930,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0)",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-11-07T16:06:23.776Z",
-   "fixedIn": "v2.281.0",
-   "auteurs": [
-    "Abdelaziz SAKHI"
-   ]
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-464475": {
    "est": "present",
@@ -14719,6 +14965,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14734,15 +14985,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483341": {
    "est": "present",
@@ -14754,6 +15006,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14769,15 +15026,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483342": {
    "est": "present",
@@ -14804,6 +15062,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14819,15 +15082,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483361": {
    "est": "present",
@@ -14839,6 +15103,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -14854,15 +15123,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else).",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483826": {
    "est": "present",
@@ -15030,6 +15300,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f2f1bc2a4",
      "d": "2026-10-06",
      "s": "feat: audit access p2 and p3"
@@ -15045,15 +15320,16 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 3,
+   "nCommits": 4,
    "deploys": [
+    "v3.4.2",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:45:01.126Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-463500": {
    "est": "present",
@@ -15064,6 +15340,11 @@
     "packages/frontend/src/app/modules/usager-dossier/components/step-header"
    ],
    "commits": [
+    {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
     {
      "h": "722d53827",
      "d": "2026-10-14",
@@ -15090,16 +15371,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-69 coche fr-icon-success-fill aria-hidden sans texte ; aria-label « Aller à l'étape N » l.42 ; f2f1bc2a4 (v2.281.0) a seulement retiré la coche de l'étape en cours",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-69 coche fr-icon-success-fill aria-hidden sans texte ; aria-label « Aller à l'étape N » l.42 ; f2f1bc2a4 (v2.281.0) a seulement retiré la coche de l'étape en cours — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503422": {
    "est": "present",
@@ -15247,6 +15529,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "722d53827",
      "d": "2026-10-14",
      "s": "feat(back, front, admin): disable form on support mode"
@@ -15272,16 +15559,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-478133": {
    "est": "present",
@@ -15521,6 +15809,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "722d53827",
      "d": "2026-10-14",
      "s": "feat(back, front, admin): disable form on support mode"
@@ -15546,20 +15839,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0)",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-11-07T16:06:23.776Z",
-   "fixedIn": "v2.281.0",
-   "auteurs": [
-    "Abdelaziz SAKHI"
-   ]
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-478524": {
    "est": "present",
@@ -15571,6 +15861,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "722d53827",
      "d": "2026-10-14",
      "s": "feat(back, front, admin): disable form on support mode"
@@ -15596,16 +15891,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483072": {
    "est": "present",
@@ -15672,6 +15968,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "722d53827",
      "d": "2026-10-14",
      "s": "feat(back, front, admin): disable form on support mode"
@@ -15697,16 +15998,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-505012": {
    "est": "present",
@@ -15745,6 +16047,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "722d53827",
      "d": "2026-10-14",
      "s": "feat(back, front, admin): disable form on support mode"
@@ -15770,16 +16077,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else).",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-478134": {
    "est": "present",
@@ -16538,6 +16846,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16558,16 +16871,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-488493": {
    "est": "present",
@@ -16579,6 +16893,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16599,16 +16918,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-497382": {
    "est": "present",
@@ -16664,6 +16984,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16684,16 +17009,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/entretien-form/entretien-form.component.ts:160 toast « Enregistrement de l'entretien réussi » (et step-documents.component.ts:45 « Enregistrement réussi ») ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3)",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/entretien-form/entretien-form.component.ts:160 toast « Enregistrement de l'entretien réussi » (et step-documents.component.ts:45 « Enregistrement réussi ») ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-488498": {
    "est": "present",
@@ -16817,6 +17143,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16837,20 +17168,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0)",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-11-07T16:06:23.776Z",
-   "fixedIn": "v2.281.0",
-   "auteurs": [
-    "Abdelaziz SAKHI"
-   ]
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-495642": {
    "est": "present",
@@ -16914,6 +17242,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16934,16 +17267,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-484093": {
    "est": "present",
@@ -16955,6 +17289,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -16975,16 +17314,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-498119": {
    "est": "present",
@@ -16996,6 +17336,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -17016,16 +17361,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-77 : 5 fr-col, chacune en fr-col-9 (pictogramme 54 px + libellé) / fr-col-3 (coche) ; seul commit f2f1bc2a4 (v2.281.0, 12/10), antérieur à la capture Ara du 21/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-484097": {
    "est": "present",
@@ -17037,6 +17383,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -17057,16 +17408,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else).",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-501878": {
    "est": "present",
@@ -17262,6 +17614,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "0f7498bff",
      "d": "2026-10-14",
      "s": "chore(front): disable buttons"
@@ -17282,16 +17639,17 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.4.2",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:45:01.126Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503421": {
    "est": "present",
@@ -17439,6 +17797,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -17469,17 +17832,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : <div role=\"button\" tabindex=\"0\"> avec aria-label « Aller à l'étape N » qui écrase le nom visible et l'état « complétée » ; seul commit f2f1bc2a4 (2026-10-06) sans effet sur ces éléments. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-479585": {
    "est": "present",
@@ -17491,6 +17855,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -17521,17 +17890,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:35-43 : navigation par router.navigate (form-stepper.component.ts:42-61) sur un faux bouton, pas de <a href>. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:25:42.342Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-480507": {
    "est": "present",
@@ -17744,6 +18114,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -17774,17 +18149,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/step-rdv/step-rdv.component.ts:211 toast error « Veuillez vérifier les champs du formulaire » ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3). Libellés toujours non harmonisés avec step-etat-civil.component.ts:114",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/step-rdv/step-rdv.component.ts:211 toast error « Veuillez vérifier les champs du formulaire » ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3). Libellés toujours non harmonisés avec step-etat-civil.component.ts:114 — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-479625": {
    "est": "present",
@@ -17848,6 +18224,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -17878,17 +18259,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/step-etat-civil/step-etat-civil.component.ts:129 toast « Enregistrement réussi » affiché à l'arrivée sur l'étape rendez-vous ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3)",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/step-etat-civil/step-etat-civil.component.ts:129 toast « Enregistrement réussi » affiché à l'arrivée sur l'étape rendez-vous ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T19:22:16.632Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503431": {
    "est": "present",
@@ -17997,6 +18379,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -18027,21 +18414,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0)",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-11-07T16:06:23.776Z",
-   "fixedIn": "v2.281.0",
-   "auteurs": [
-    "Abdelaziz SAKHI"
-   ]
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-478635": {
    "est": "present",
@@ -18098,6 +18482,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -18128,17 +18517,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:33-79 <div> (fr-grid-row), pas de <ol>/<li> ; f2f1bc2a4 n'a changé que le texte d'étape. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:14:50.175Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483073": {
    "est": "present",
@@ -18195,6 +18585,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -18225,17 +18620,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:62-68 : la coche fr-icon-success-fill est une icône CSS aria-hidden, sans texte « étape validée ». f2f1bc2a4 (v2.281.0) n'a changé que la condition (currentStep > i). Capture Ara postérieure au 06/10. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-479679": {
    "est": "present",
@@ -18338,6 +18734,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -18368,17 +18769,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else).",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : @if (isMobile) (userAgent, .ts:71-79) → conteneur fr-hidden fr-unhidden-md, masqué sous 768 px, et la <nav> n'est pas rendue (@else). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T16:37:52.162Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-483064": {
    "est": "present",
@@ -19127,6 +19529,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "c591e6e05",
      "d": "2026-10-19",
      "s": "fix(backend, frontend): support mode fixes"
@@ -19157,17 +19564,18 @@
      "s": "refactor(frontend): use usager fullName in dossier and notes titles"
     }
    ],
-   "nCommits": 6,
+   "nCommits": 7,
    "deploys": [
+    "v3.4.2",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche.",
+   "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:2-3 : branche isMobile, <select> en fr-hidden fr-unhidden-md (masqué sous 768 px) ; f2f1bc2a4 (2026-10-06) n'a pas touché cette branche. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-11-07T15:45:01.126Z"
+   "at": "2026-12-21T22:59:19.629Z"
   },
   "D-472578": {
    "est": "present",
@@ -19320,6 +19728,11 @@
    ],
    "commits": [
     {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
      "h": "f25bc37aa",
      "d": "2026-12-01",
      "s": "fix(frontend): restore tour image alternatives and drop the spinner aria-hidden directive (DOM-1)"
@@ -19353,16 +19766,11 @@
      "h": "5e4667793",
      "d": "2026-10-26",
      "s": "fix(frontend): make SMS and portail settings forms read-only in support mode"
-    },
-    {
-     "h": "f9f42ffb8",
-     "d": "2026-10-14",
-     "s": "feat(back, front, admin): new process support mode"
     }
    ],
-   "nCommits": 17,
+   "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19375,7 +19783,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19430,7 +19838,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19442,7 +19850,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19498,7 +19906,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19566,7 +19974,7 @@
    ],
    "nCommits": 33,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -19582,7 +19990,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19637,7 +20045,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19702,7 +20110,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19769,7 +20177,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19832,7 +20240,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19895,7 +20303,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19958,7 +20366,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20025,7 +20433,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20088,7 +20496,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20153,7 +20561,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20218,7 +20626,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20283,7 +20691,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20348,7 +20756,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20411,7 +20819,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20474,7 +20882,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20537,7 +20945,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20600,7 +21008,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20663,7 +21071,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20726,7 +21134,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20790,7 +21198,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -20854,7 +21262,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20917,7 +21325,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20984,7 +21392,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21048,7 +21456,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -21112,7 +21520,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21175,7 +21583,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21238,7 +21646,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21301,7 +21709,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21364,7 +21772,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21423,7 +21831,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21486,7 +21894,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21584,7 +21992,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -21647,7 +22055,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -21710,7 +22118,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -21773,7 +22181,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -21836,7 +22244,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -21900,7 +22308,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -21961,7 +22369,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22023,7 +22431,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22088,7 +22496,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22097,7 +22505,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22153,7 +22561,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22218,7 +22626,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22227,7 +22635,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22283,7 +22691,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22292,7 +22700,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22347,7 +22755,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22408,7 +22816,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22468,7 +22876,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22532,7 +22940,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22596,7 +23004,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22660,7 +23068,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22724,7 +23132,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22788,7 +23196,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22852,7 +23260,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22913,7 +23321,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22977,7 +23385,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23041,7 +23449,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23050,7 +23458,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23105,7 +23513,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23174,7 +23582,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23234,7 +23642,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23294,7 +23702,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23413,7 +23821,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -23427,7 +23835,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23487,9 +23895,9 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T16:41:49.196Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
-    "Abdelaziz SAKHI"
+    "Yassine R."
    ]
   },
   "M-464993": {
@@ -23603,7 +24011,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23663,7 +24071,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23723,7 +24131,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23784,7 +24192,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23904,7 +24312,7 @@
    "confiance": "haute",
    "revue": "partiel",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23964,7 +24372,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24207,7 +24615,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24263,7 +24671,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -24277,7 +24685,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24391,7 +24799,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24452,7 +24860,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24517,7 +24925,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24525,7 +24933,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24582,7 +24990,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24643,7 +25051,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24651,7 +25059,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24708,7 +25116,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24731,6 +25139,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -24759,21 +25177,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -24782,7 +25190,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI",
     "Yassine R."
@@ -24798,6 +25206,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -24826,21 +25244,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -24864,6 +25272,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -24892,21 +25310,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -24930,6 +25338,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -24958,21 +25376,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -24996,6 +25404,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25024,21 +25442,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25062,6 +25470,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25090,21 +25508,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 30,
+   "nCommits": 32,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25113,7 +25521,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25185,7 +25593,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25199,6 +25607,16 @@
     "packages/portail-usagers/src/app/modules/general/components/_static/politique/politique.component.html"
    ],
    "commits": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -25228,21 +25646,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25261,6 +25669,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25289,21 +25707,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25322,6 +25730,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25350,21 +25768,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25383,6 +25791,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25411,21 +25829,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25448,6 +25856,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25476,21 +25894,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25513,6 +25921,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25541,21 +25959,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25563,7 +25971,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Yassine R.",
     "Abdelaziz SAKHI"
@@ -25579,6 +25987,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25607,21 +26025,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25644,6 +26052,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25672,21 +26090,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25709,6 +26117,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -25737,21 +26155,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25815,7 +26223,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25878,7 +26286,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25942,7 +26350,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26005,7 +26413,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26013,7 +26421,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26028,6 +26436,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -26056,21 +26474,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26078,7 +26486,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26093,6 +26501,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -26121,21 +26539,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26199,7 +26607,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26221,6 +26629,16 @@
     "packages/portail-usagers/src/app/modules/shared/components/news-content"
    ],
    "commits": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -26250,21 +26668,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26327,7 +26735,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26391,7 +26799,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26455,7 +26863,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26521,7 +26929,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -26581,7 +26989,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26644,7 +27052,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26708,7 +27116,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26731,6 +27139,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -26759,21 +27177,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26796,6 +27204,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -26824,21 +27242,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26903,7 +27311,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -26968,7 +27376,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -26977,7 +27385,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27034,7 +27442,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27100,7 +27508,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27162,7 +27570,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27226,7 +27634,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27248,6 +27656,16 @@
     "packages/portail-usagers/src/app/modules/shared/components/news-content"
    ],
    "commits": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -27277,21 +27695,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27350,7 +27758,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27410,7 +27818,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27470,7 +27878,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27478,7 +27886,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27535,7 +27943,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27543,7 +27951,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27600,7 +28008,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27608,7 +28016,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27622,6 +28030,16 @@
     "packages/portail-usagers/src/app/modules/general/components/_static/politique/politique.component.html"
    ],
    "commits": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -27651,21 +28069,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27673,7 +28081,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27729,7 +28137,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27793,7 +28201,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27858,7 +28266,7 @@
    ],
    "nCommits": 27,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27923,7 +28331,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27987,7 +28395,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28051,7 +28459,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28115,7 +28523,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28179,7 +28587,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28243,7 +28651,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28262,6 +28670,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -28290,21 +28708,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28312,7 +28720,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28327,6 +28735,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -28355,21 +28773,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28377,7 +28785,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28392,6 +28800,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -28420,21 +28838,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28442,7 +28850,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.3.12",
+   "fixedIn": "v3.4.2",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28457,6 +28865,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -28485,21 +28903,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28560,7 +28968,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -28626,7 +29034,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -28686,7 +29094,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28746,7 +29154,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28806,7 +29214,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28824,6 +29232,21 @@
     "packages/portail-usagers/src/app/modules/general/components/contact-mon-domifa/contact-mon-domifa.component.html"
    ],
    "commits": [
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
+     "h": "4ba32c5f2",
+     "d": "2026-12-21",
+     "s": "feat(backend): save the site of the contact forms and refuse the other origins"
+    },
     {
      "h": "9eac98139",
      "d": "2026-12-17",
@@ -28848,26 +29271,11 @@
      "h": "d8703d70d",
      "d": "2026-12-16",
      "s": "refactor: move the service and component types into dedicated files"
-    },
-    {
-     "h": "8ab9a9c68",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 34,
+   "nCommits": 37,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28927,7 +29335,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28947,6 +29355,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -28975,21 +29393,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29009,6 +29417,16 @@
    ],
    "commits": [
     {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
@@ -29037,21 +29455,11 @@
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
     }
    ],
-   "nCommits": 28,
+   "nCommits": 30,
    "deploys": [
-    "v3.3.12",
+    "v3.4.2",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29061,5 +29469,5 @@
    "at": "2026-12-21T16:05:27.336Z"
   }
  },
- "revue": "2026-12-21T16:41:49.196Z"
+ "revue": "2026-12-21T22:59:19.629Z"
 }
