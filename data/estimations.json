@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:39:21.227Z",
+ "generated": "2026-12-21T16:05:27.241Z",
  "ref": "v3.3.12 (dernier tag du 2026-12-20, 0912368ac)",
  "prod": "v3.3.12",
  "prodDate": "2026-12-20",
@@ -15,7 +15,7 @@
   "U": "v2.290.3"
  },
  "counts": {
-  "present": 477,
+  "present": 485,
   "corrige": 117,
   "partiel": 13,
   "a-verifier": 2
@@ -3133,11 +3133,7 @@
     "v2.290.1",
     "v2.281.0",
     "v2.264.0"
-   ],
-   "preuve": "Il s'agit du rendu d'un <select> natif à 200 % (contact-support.component.html:221-245), impossible à trancher depuis le code. Aucun commit ne vise ce point.",
-   "confiance": "basse",
-   "revue": "inconnu",
-   "at": "2026-12-21T14:45:23.546Z"
+   ]
   },
   "D-447859": {
    "est": "present",
@@ -3363,7 +3359,11 @@
    "preuve": "Le bouton s'intitule maintenant « Effacer le formulaire » (contact-support.component.html:417), commit 06bed2a7b « make contact form reset button explicit for RGAA 11.9 ».",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-477463": {
    "est": "corrige",
@@ -3420,7 +3420,11 @@
    "preuve": "L'aide sous le label suit maintenant l'indicatif choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (input-phone-international.component.html:12), commit 85f07fbb1.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-477466": {
    "est": "corrige",
@@ -3476,7 +3480,11 @@
    "preuve": "Une aide « 2 caractères minimum » (id structure-name-help) est ajoutée et reliée par aria-describedby (contact-support.component.html:133-146), commit 85f07fbb1 (RGAA 11.10).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-447969": {
    "est": "corrige",
@@ -3532,7 +3540,11 @@
    "preuve": "La mention « Les champs marqués d'un astérisque (*) sont obligatoires. » apparaît maintenant en début de formulaire (contact-support.component.html:64-66), commit 85f07fbb1.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-477465": {
    "est": "corrige",
@@ -3588,7 +3600,11 @@
    "preuve": "L'aide du champ email porte id=\"email-hint\" et elle est reliée par aria-describedby (« email-hint » ou « email-hint email-errors ») (contact-support.component.html:169-186), commit 85f07fbb1.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-447971": {
    "est": "corrige",
@@ -3645,7 +3661,11 @@
    "preuve": "Comme le proposait l'audit, la correction 11.10 suffit : l'aide dynamique (id inputId-desc, l.11-13) est reliée par aria-describedby au champ en erreur avec les messages (input-phone-international.component.html:102), commit 85f07fbb1. Le message d'erreur lui-même (l.117-118) ne donne toujours pas d'exemple.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-447872": {
    "est": "present",
@@ -5160,7 +5180,11 @@
    "preuve": "L'aide sous le libellé suit maintenant le pays choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13), currentPlaceholder recalculé par updatePlaceholder() à chaque onCountrySelect (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.ts:151-158, 261-279). Corrigé par 85f07fbb1 (MON-11.10), présent dans v3.1.0 et suivantes.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502133": {
    "est": "present",
@@ -5371,7 +5395,11 @@
    "preuve": "Le message d'erreur reste « Le format du numéro de téléphone est incorrect. » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:117-119), mais l'audit admet que la correction du 11.10 suffit : l'aide sous le libellé suit maintenant le pays et elle est liée au champ par aria-describedby (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13, 102), via 85f07fbb1.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502135": {
    "est": "present",
@@ -6343,7 +6371,11 @@
    "preuve": "L'aide sous le libellé suit maintenant le pays choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13), currentPlaceholder recalculé par updatePlaceholder() à chaque onCountrySelect (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.ts:151-158, 261-279). Corrigé par 85f07fbb1 (MON-11.10), présent dans v3.1.0 et suivantes. Le composant app-phone-input n'est plus inclus dans le gabarit de cette page à v3.3.12 (il est utilisé dans step-etat-civil, step-decision, profil-dossier, profil-sms-portail et structures) : le défaut vient du composant partagé, qui n'a pas changé.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-500087": {
    "est": "corrige",
@@ -6388,7 +6420,11 @@
    "preuve": "Le message d'erreur reste « Le format du numéro de téléphone est incorrect. » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:117-119), mais l'audit admet que la correction du 11.10 suffit : l'aide sous le libellé suit maintenant le pays et elle est liée au champ par aria-describedby (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13, 102), via 85f07fbb1. Le composant app-phone-input n'est plus inclus dans le gabarit de cette page à v3.3.12 (il est utilisé dans step-etat-civil, step-decision, profil-dossier, profil-sms-portail et structures) : le défaut vient du composant partagé, qui n'a pas changé.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-500088": {
    "est": "present",
@@ -7374,7 +7410,11 @@
    "preuve": "L'aide sous le libellé suit maintenant le pays choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13), currentPlaceholder recalculé par updatePlaceholder() à chaque onCountrySelect (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.ts:151-158, 261-279). Corrigé par 85f07fbb1 (MON-11.10), présent dans v3.1.0 et suivantes.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502225": {
    "est": "present",
@@ -7449,7 +7489,11 @@
    "preuve": "Le message d'erreur reste « Le format du numéro de téléphone est incorrect. » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:117-119), mais l'audit admet que la correction du 11.10 suffit : l'aide sous le libellé suit maintenant le pays et elle est liée au champ par aria-describedby (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13, 102), via 85f07fbb1.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502238": {
    "est": "present",
@@ -9666,7 +9710,11 @@
    "preuve": "packages/frontend/src/styles.scss:336-339 : .fr-btn:disabled, a.fr-btn:not([href]) { color: var(--text-mention-grey) } chargé après le DSFR (import l.1), soit #666 sur #e5e5e5 ≈ 4,6:1. Commit 545e9a88e « raise disabled buttons text contrast for RGAA 3.2 (DOM-3.2) ». Contraste réel à confirmer au rendu (boutons secondaires, header).",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-476036": {
    "est": "corrige",
@@ -9694,7 +9742,11 @@
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information/manage-structure-information.component.html:28-30 : <caption><h2>Informations déjà enregistrées</h2></caption>, ancienne caption masquée supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497035": {
    "est": "corrige",
@@ -9722,7 +9774,11 @@
    "preuve": "manage-structure-information.component.html:28-30 : titre « Informations déjà enregistrées » placé dans la <caption> du tableau, caption fr-sr-only supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497325": {
    "est": "present",
@@ -13220,7 +13276,11 @@
    "preuve": "L'aide sous le libellé suit maintenant le pays choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13), currentPlaceholder recalculé par updatePlaceholder() à chaque onCountrySelect (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.ts:151-158, 261-279). Corrigé par 85f07fbb1 (MON-11.10), présent dans v3.1.0 et suivantes.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502112": {
    "est": "present",
@@ -13942,7 +14002,11 @@
    "preuve": "Le message d'erreur reste « Le format du numéro de téléphone est incorrect. » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:117-119), mais l'audit admet que la correction du 11.10 suffit : l'aide sous le libellé suit maintenant le pays et elle est liée au champ par aria-describedby (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13, 102), via 85f07fbb1.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-502098": {
    "est": "present",
@@ -15966,7 +16030,11 @@
    "preuve": "L'aide sous le libellé suit maintenant le pays choisi : « Format attendu : sans l'indicatif (exemple : {{ currentPlaceholder }}) » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13), currentPlaceholder recalculé par updatePlaceholder() à chaque onCountrySelect (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.ts:151-158, 261-279). Corrigé par 85f07fbb1 (MON-11.10), présent dans v3.1.0 et suivantes.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-478541": {
    "est": "present",
@@ -16216,7 +16284,11 @@
    "preuve": "Le message d'erreur reste « Le format du numéro de téléphone est incorrect. » (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:117-119), mais l'audit admet que la correction du 11.10 suffit : l'aide sous le libellé suit maintenant le pays et elle est liée au champ par aria-describedby (packages/frontend/src/app/modules/usager-shared/components/input-phone-international/input-phone-international.component.html:11-13, 102), via 85f07fbb1.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-478142": {
    "est": "present",
@@ -19302,7 +19374,11 @@
    "preuve": "La transcription masquée #transcription-step-0 est supprimée et son contenu est écrit en texte visible (068539045). Mais f25bc37aa a rétabli alt=\"Interface de DomiFa\" et aria-describedby=\"tour-step-0-details\" sur le GIF (app-tour-modal.component.html:17-22), contrairement au alt vide demandé. Un alt vide avait été posé dans 1e99e20cf.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-500266": {
    "est": "corrige",
@@ -19365,7 +19441,11 @@
    "preuve": "Le texte porteur d'information de l'étape 2 est maintenant visible pour tous : sous-titre, description et actions (« menu « Mon espace »… », « bouton « Créer une demande » »), dans app-tour-modal.component.html:61-68 et app-tour-modal.component.ts:53-58 (commits f5f74a852 DOM-1.8 et 068539045). Les captures gardent un alt court relié à cette liste (f25bc37aa).",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-496257": {
    "est": "corrige",
@@ -19429,7 +19509,11 @@
    "preuve": "Le texte des boutons désactivés passe en var(--text-mention-grey) (#666, ratio d'environ 4,6:1 sur le fond désactivé #e5e5e5) : packages/frontend/src/styles.scss:336-339, commit 3c8457bff « raise disabled buttons text contrast for RGAA 3.2 (DOM-3.2) ». Ce contraste est calculé et non mesuré sur le rendu.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497038": {
    "est": "corrige",
@@ -19497,7 +19581,11 @@
    "preuve": "L'en-tête de ligne est maintenant la cellule « Nom prénom » (<th scope=\"row\">) et les cases à cocher sont des <td> (manage-usagers-table.html:214, 249), commit 9c8d10701 « rgaa 5.6 (DOM-5.6) ».",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-505061": {
    "est": "present",
@@ -19625,7 +19713,11 @@
    "preuve": "Une zone live sr-only role=\"status\" aria-live=\"polite\" annonce « N résultat(s) » après chaque filtre ou recherche (manage-usagers-page.component.html:53-56), introduite par 1b9b766ce (2026-08-20). Le h1 affiche aussi le nombre.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.257.9",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "D-505982": {
    "est": "present",
@@ -19877,7 +19969,11 @@
    "preuve": "Les libellés utilisent usager.fullName (column-interactions.component.html:9, 24, 45, 61, 86 ; manage-download-docs.component.html:7), et fullName est maintenant calculé pour la liste (shared/store/setUsagerInformation.ts:20), commit e6e01330e « set usager fullName in manage list interaction titles ». La recommandation sur les verbes (« Ajout d'un… » au lieu d'un verbe d'action) n'est pas appliquée.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.269.2",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "D-506040": {
    "est": "present",
@@ -20832,7 +20928,11 @@
    "preuve": "packages/frontend/src/app/modules/manage-usagers/components/manage-usagers-table/manage-usagers-table.html:223-226 : libellé « Sélectionner {{ usager.fullName }} » unique par ligne (introduit par 7e43c2a7c ; tickets.json le dit corrigé depuis v2.269.2).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.257.2",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "D-501869": {
    "est": "present",
@@ -21271,11 +21371,7 @@
     "v2.284.0",
     "v2.281.0",
     "v2.257.9"
-   ],
-   "preuve": "Les documents (Cerfa PDF, courriers .docx, manage-download-docs.component.html:19-80) sont générés côté backend à partir de modèles ; leur accessibilité ne se juge pas depuis le code. Aucun commit DOM-13.3 sur ces documents (8fe955adb ne traite que les affiches Mon DomiFa).",
-   "confiance": "basse",
-   "revue": "inconnu",
-   "at": "2026-12-21T14:45:23.546Z"
+   ]
   },
   "D-498101": {
    "est": "present",
@@ -21873,7 +21969,8 @@
    "preuve": "historique-courriers.component.html:67-78 : date dans un <p>, mais libellé dans un <span> (l.73) et commentaire dans un <div> (l.75). section-courriers.component.html:51-66 : commentaire et texte caché dans un <p>, mais date et nombre toujours dans un <span>.",
    "confiance": "haute",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": null
   },
   "M-449397": {
    "est": "partiel",
@@ -21934,7 +22031,11 @@
    "preuve": "951c113c1 historique-courriers.component.html:31 : « Historique des interactions » est un h1. Mais la date de chaque interaction est un <p> (l.67-72), pas un h2 (h2 introduit dans 951c113c1 puis retiré).",
    "confiance": "haute",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449398": {
    "est": "corrige",
@@ -21995,7 +22096,11 @@
    "preuve": "acbc0456f section-links.component.html:61-69 : image 1jeune1solution en fr-responsive-img dans une colonne fr-col-10 ; commentaires en <p> en disposition colonne (section-courriers.component.html:33-35, 61-66). À confirmer au rendu 320 px.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449405": {
    "est": "corrige",
@@ -22056,7 +22161,11 @@
    "preuve": "253577be3 historique-courriers.component.ts:87-90 et html:52-61 : après un changement de page, le focus va sur la liste (tabindex=-1, nommée « Interactions, page x sur y »). Cible différente de la suggestion (titre de la première date) mais focus géré.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449400": {
    "est": "partiel",
@@ -22117,7 +22226,11 @@
    "preuve": "a475f527d historique-courriers.component.html:2-29 : le bouton retour est remplacé par un fil d'Ariane (lien « Mon espace ») ; au retour sur /account le focus repart de body#top-site (app.component.ts:198-203), pas sur « Consultez le détail des interactions » comme demandé.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449406": {
    "est": "corrige",
@@ -22178,7 +22291,11 @@
    "preuve": "951c113c1 supprime le <dsfr-button> et son tabindex=\"0\" ; à v3.3.12 historique-courriers.component.html:1-29 n'a plus ni bouton retour ni tabindex=\"0\" (fil d'Ariane, a475f527d).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449598": {
    "est": "corrige",
@@ -22238,7 +22355,8 @@
    "preuve": "usager-login.component.html:99-117 : le champ « Nouveau mot de passe » n'a pas d'aria-autocomplete ; git log -S'aria-autocomplete' ne trouve aucune occurrence dans l'historique du portail (attribut probablement injecté par le navigateur ou un gestionnaire de mots de passe).",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": null
   },
   "M-449581": {
    "est": "present",
@@ -22358,7 +22476,11 @@
    "preuve": "c3c5daa2b usager-login.component.html:157-163, 227-233, 333-340 : les cases « Afficher » n'ont plus de role=\"switch\".",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449572": {
    "est": "corrige",
@@ -22418,7 +22540,11 @@
    "preuve": "e83876c19 usager-login.component.html:371-384 : message « Mot de passe oublié » en deux <p> espacés par CSS (fr-mb-2w), un seul <br /> par paragraphe, plus de double <br>.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449573": {
    "est": "corrige",
@@ -22478,7 +22604,11 @@
    "preuve": "cba24ff5f usager-login.component.html:369, 407, 414 : « Mot de passe oublié », « Compte temporairement bloqué. » et le titre d'erreur sont des <h2 class=\"fr-alert__title\">.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-464989": {
    "est": "corrige",
@@ -22538,7 +22668,11 @@
    "preuve": "26251a2a3 usager-login.component.html:14 « Tous les champs sont obligatoires. » en texte ; plus d'astérisque CSS dans portail-usagers/src/styles.scss ; champs required (l.42, 102, 189, 263, 311).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449533": {
    "est": "corrige",
@@ -22598,7 +22732,11 @@
    "preuve": "f366333ab usager-login.component.html:3-13 : page sur une seule colonne centrée (fr-col-12 fr-col-md-8 fr-col-lg-6), texte d'introduction avant le formulaire ; la colonne de droite « Mon DomiFa facilite votre domiciliation » n'existe plus.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.281.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449585": {
    "est": "corrige",
@@ -22658,7 +22796,11 @@
    "preuve": "c3c5daa2b usager-login.component.html:337 aria-label fixe « Afficher le mot de passe » ; l.161 « Afficher le nouveau mot de passe » et l.231 « Afficher la confirmation du mot de passe », distincts et stables.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449594": {
    "est": "partiel",
@@ -22718,7 +22860,8 @@
    "preuve": "usager-login.component.html:44-54 et 298-309 : aria-invalid et aria-describedby=\"authentification-error\" sur identifiant/mot de passe, cohérents avec l'alerte ; règles du nouveau mot de passe neutres avant saisie (l.126-137, statut pending). Restent : aria-describedby sur le <form> (l.16-18) et, en première connexion, toute erreur API autre que CHANGE_PASSWORD_REQUIRED affiche encore « Le couple identifiant et mot de passe saisi est invalide » (usager-login.component.ts:344-347, html:414).",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": null
   },
   "M-449595": {
    "est": "corrige",
@@ -22778,7 +22921,11 @@
    "preuve": "5871bdb02 usager-login.component.html:60-63 : champ vide → « Saisissez votre identifiant. » ; format incorrect (pattern l.40) → « L'identifiant doit contenir 8 lettres… ».",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449590": {
    "est": "corrige",
@@ -22838,7 +22985,11 @@
    "preuve": "26251a2a3 usager-login.component.html:14 : mention « Tous les champs sont obligatoires. », plus d'astérisque, attribut required sur les champs (l.42, 102, 189, 263, 311).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449586": {
    "est": "corrige",
@@ -22898,7 +23049,11 @@
    "preuve": "880cdb94d usager-login.component.ts:269-274 et 343-347 : après un refus des identifiants, focusLoginInput() place le focus sur « Votre identifiant », qui référence l'alerte (html:47-54).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449611": {
    "est": "corrige",
@@ -22958,7 +23113,11 @@
    "preuve": "951c113c1 usager-login.component.ts:79 @ViewChild(\"newPassword\") et l.320-324 : à la première connexion le focus va sur « Nouveau mot de passe » (#newPassword, html:100).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-460797": {
    "est": "corrige",
@@ -23267,7 +23426,11 @@
    "preuve": "0ab3ff4d6 packages/portail-usagers/src/app/app.component.html:129-195 : <nav class=\"fr-nav\" role=\"navigation\" aria-label=\"Menu principal\"> toujours remplie (Mon espace / Historique connecté, Connexion sinon, plus Nouveautés, FAQ, Nous contacter), dans le menu modal DSFR (burger en mobile). Plus aucune autre <nav> vide dans le portail.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-464987": {
    "est": "partiel",
@@ -24113,7 +24276,11 @@
    "preuve": "0ab3ff4d6 app.component.html:129-195 : le menu principal est rendu connecté (Mon espace, Historique des interactions) comme non connecté, en plus du plan du site du pied de page (l.231).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-465495": {
    "est": "present",
@@ -24292,7 +24459,11 @@
    "preuve": "cba24ff5f faq-general.component.html:5 et 36 : chaque bouton d'accordéon est dans un <h3 class=\"fr-accordion__title\"> ; idem dans les quatre autres rubriques.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449363": {
    "est": "corrige",
@@ -24353,7 +24524,11 @@
    "preuve": "faq.component.html:18-21 : dsfr-sidemenu avec menu.title « Rubriques de la FAQ » ; ngx-dsfr 1.20.2 rend alors nav aria-labelledby vers ce titre visible (plus d'aria-label « navigation latérale »). Nom d'abord via ariaLabel (331152a87) puis titre visible (d7a17472e).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449349": {
    "est": "present",
@@ -24475,7 +24650,11 @@
    "preuve": "faq.component.html:4-9 : « Retour » est devenu un vrai lien routerLink=\"/\" (dac92e380) ; à la navigation le focus est replacé sur body#top-site (app.component.ts:198-203, index.html:59), comme un chargement de page, mais pas sur le titre « Connexion à Mon DomiFa » demandé.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449321": {
    "est": "corrige",
@@ -24536,7 +24715,11 @@
    "preuve": "faq-access.component.html:49 : émoji ⚠️ dans un span aria-hidden=\"true\" (0d2ff4dda) ; plus aucun émoji non masqué dans les gabarits du portail (les 3 restants, dont contact-mon-domifa, sont en aria-hidden).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.1",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "M-446786": {
    "est": "corrige",
@@ -24598,7 +24781,12 @@
    "preuve": "Intitulé/title alignés par f12bb0096, puis lien GitHub supprimé des mentions légales par 9eac98139 (17/12) : mentions-legales.component.html ne contient plus de lien github.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI",
+    "Yassine R."
+   ]
   },
   "M-446795": {
    "est": "corrige",
@@ -24660,7 +24848,11 @@
    "preuve": "mentions-legales.component.html : plus aucun double <br> (e83876c19) ; il ne reste que des <br> simples (adresses l.9-13, 22-25, retours l.40 et 61).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449234": {
    "est": "corrige",
@@ -24722,7 +24914,11 @@
    "preuve": "news-content.component.html:21-28 et 66-75 : « Date de publication : » (fr-sr-only) est dans le h2 (h3 en modale) avec la date (cba24ff5f).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449243": {
    "est": "corrige",
@@ -24784,7 +24980,11 @@
    "preuve": "news-content.component.html:21-28, 66-80 : date et description dans un seul h2 ; rubriques à badge en h3 (l.46-51), niveaux décalés d'un cran en modale (cba24ff5f).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-449245": {
    "est": "corrige",
@@ -24846,7 +25046,11 @@
    "preuve": "assets/files/news.json : émoji 📩 retiré des descriptions (0d2ff4dda) ; aucun émoji dans news.json ni news-content.component.html.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.1",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "M-446988": {
    "est": "corrige",
@@ -24908,7 +25112,11 @@
    "preuve": "plan-site.component.ts:26-82 : Nouveautés, Politique de confidentialité, FAQ (et 5 sous-pages) et Contact listés (e3f79cac4).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "M-446717": {
    "est": "corrige",
@@ -25224,7 +25432,11 @@
    "preuve": "politique.component.html:168-175 : intitulé visible row.garantiesLabel (« Garanties OVH (PDF) »…, politique.component.ts:44-60) et title = même libellé + « - Nouvelle fenêtre » (f12bb0096).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-5": {
    "est": "corrige",
@@ -25285,7 +25497,11 @@
    "preuve": "f12bb0096 politique.component.html:166-175 et politique.component.ts:44-76 : intitulé visible garantiesLabel (« Garanties OVH (PDF) », Tally, Brevo, Link Mobility, Sarbacane) repris en tête du title « … - Nouvelle fenêtre ».",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-6": {
    "est": "corrige",
@@ -25346,7 +25562,12 @@
    "preuve": "Lien GitHub retiré de mentions-legales.component.html par 9eac98139 (après correction intitulé/title par f12bb0096).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Yassine R.",
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-7": {
    "est": "corrige",
@@ -25407,7 +25628,11 @@
    "preuve": "5f000cc74 app.component.html:204-210 : logo du pied de page avec tooltipMessage « Accueil - Mon DomiFa - République Française » (title DSFR), route « / ».",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-8": {
    "est": "corrige",
@@ -25468,7 +25693,11 @@
    "preuve": "politique.component.html:168-175 : intitulé explicite row.garantiesLabel repris en tête du title (f12bb0096).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-9": {
    "est": "corrige",
@@ -25529,7 +25758,11 @@
    "preuve": "5f000cc74 app.component.html:208 : tooltipMessage: 'Accueil - Mon DomiFa - République Française' sur le logo du dsfr-footer.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-10": {
    "est": "corrige",
@@ -25589,7 +25822,11 @@
    "preuve": "usager-login.component.html:333-340 : plus de role=\"switch\", aria-label fixe « Afficher le mot de passe », état porté par la case native (c3c5daa2b).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-11": {
    "est": "corrige",
@@ -25648,7 +25885,11 @@
    "preuve": "c3c5daa2b usager-login.component.html:333-340 : plus de role=\"switch\" ; aria-label fixe « Afficher le mot de passe » qui contient le libellé visible et ne s'inverse plus.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-12": {
    "est": "corrige",
@@ -25708,7 +25949,11 @@
    "preuve": "usager-login.component.html:333-340 : nom fixe « Afficher le mot de passe », role switch retiré (c3c5daa2b).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-13": {
    "est": "corrige",
@@ -25767,7 +26012,11 @@
    "preuve": "dac92e380 usager-login.component.html:356-358 : aria-controls posé seulement si le panneau est affiché ; id pwd-infos unique (l.370) ; paragraphe d'erreur avec son propre id login-error-desc (l.417).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-14": {
    "est": "corrige",
@@ -25828,7 +26077,11 @@
    "preuve": "Plus aucun [disabled] pendant les requêtes : usager-login.component.html:428 aria-disabled (880cdb94d), section-docs.component.html:25 aria-disabled (1e4e708ad retire [disabled]=\"doc.loading\"), usager-accept-cgu.component.html:73 aria-disabled (4e180bd87, MON-7.3). Le focus reste sur le bouton.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-15": {
    "est": "corrige",
@@ -25889,7 +26142,11 @@
    "preuve": "02a282fc8 : plus de dsfr-ext-toaster ni de toast dans packages/portail-usagers/src ; erreurs affichées dans la page en role=\"alert\" (usager-accept-cgu.component.html:50, section-docs.component.html:10, historique-courriers.component.html:40).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.0.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-16": {
    "est": "corrige",
@@ -25949,7 +26206,11 @@
    "preuve": "usager-login.component.html:399-405 : div#authentification-error ne porte plus que role=\"alert\", aria-live retiré (951c113c1).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-17": {
    "est": "corrige",
@@ -26010,7 +26271,11 @@
    "preuve": "02a282fc8 : CustomToastService et conteneur de toasts supprimés du portail ; erreurs en role=\"alert\" dans la page (section-docs.component.html:10, usager-accept-cgu.component.html:50).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.0.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-18": {
    "est": "corrige",
@@ -26070,7 +26335,11 @@
    "preuve": "app.component.html:74 et 92 : div.fr-header__tools sans id ; id=\"menu-modal-23\" unique, porté par div.fr-header__menu l.115 (951c113c1).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-19": {
    "est": "corrige",
@@ -26130,7 +26399,11 @@
    "preuve": "app.component.html:115 : seul div.fr-header__menu porte id=\"menu-modal-23\" ; l'id a été retiré de fr-header__tools (951c113c1).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-20": {
    "est": "corrige",
@@ -26190,7 +26463,11 @@
    "preuve": "app.component.html:74 : id retiré du div.fr-header__tools (951c113c1) ; menu-modal-23 n'apparaît qu'une fois en id (l.115).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-21": {
    "est": "present",
@@ -26311,7 +26588,11 @@
    "preuve": "usager-login.component.html:57-67 : plus de <p></p> après le champ identifiant ; aucun <p></p> dans les gabarits du portail (e83876c19).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-23": {
    "est": "corrige",
@@ -26370,7 +26651,11 @@
    "preuve": "e83876c19 : plus aucun <p> vide dans usager-login.component.html (bloc identifiant l.23-67) ; le seul <p></p> du portail est dans news-content, hors page de connexion.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-24": {
    "est": "corrige",
@@ -26430,7 +26715,11 @@
    "preuve": "<p></p> supprimé (e83876c19) ; cgu.component.html ne contient plus de <br>, mentions-legales.component.html plus de double <br>.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-25": {
    "est": "corrige",
@@ -26491,7 +26780,11 @@
    "preuve": "cba24ff5f not-found.component.html:7 : heading=\"Page non trouvée\" sur <dsfr-response>, le h1 n'est plus vide.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-26": {
    "est": "corrige",
@@ -26552,7 +26845,11 @@
    "preuve": "cba24ff5f not-found.component.html:7 : heading=\"Page non trouvée\" remplace title.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-27": {
    "est": "corrige",
@@ -26613,7 +26910,11 @@
    "preuve": "cba24ff5f faq-access.component.html:5 et 35 (idem faq-general, faq-features, faq-security, faq-support) : questions en <h3 class=\"fr-accordion__title\"> ; aucun div.fr-accordion__title restant.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-28": {
    "est": "corrige",
@@ -26675,7 +26976,11 @@
    "preuve": "section-courriers.component.html:12-14 : le titre d'encart est devenu un paragraphe en gras sous le h2 « Votre courrier » (a475f527d), plus de saut de niveau ; historique-courriers.component.html:31 commence par un h1.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-29": {
    "est": "corrige",
@@ -26737,7 +27042,11 @@
    "preuve": "historique-courriers.component.html:52-82 : ul.fr-raw-list avec un li par interaction (253577be3).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-30": {
    "est": "present",
@@ -26861,7 +27170,11 @@
    "preuve": "historique-courriers.component.html:52-82 : entrées dans un ul.fr-raw-list, @for porté par des li (253577be3).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-32": {
    "est": "corrige",
@@ -26920,7 +27233,11 @@
    "preuve": "26251a2a3 usager-login.component.html:14 « Tous les champs sont obligatoires. » en texte ; required sur #login (l.42) et #password (l.311) ; plus de règle CSS d'astérisque dans styles.scss.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-33": {
    "est": "present",
@@ -27160,7 +27477,11 @@
    "preuve": "3b69656bf shared/components/faq/faq.component.html:3 : le conteneur des accordéons porte fr-col-12 (MON-10.11). À confirmer au rendu 320 px.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-37": {
    "est": "corrige",
@@ -27221,7 +27542,11 @@
    "preuve": "shared/components/faq/faq.component.html:3 : fr-col-12 ajouté au conteneur flex des accordéons (3b69656bf).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-38": {
    "est": "corrige",
@@ -27282,7 +27607,11 @@
    "preuve": "shared/components/faq/faq.component.html:3 : « fr-col-12 fr-display-flex fr-flex-column » (3b69656bf).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-39": {
    "est": "corrige",
@@ -27343,7 +27672,11 @@
    "preuve": "politique.component.html:253-259 : label for=\"matomo-opt-out\" et input id=\"matomo-opt-out\" (c480995bf, 10/12, MON-11.1).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-40": {
    "est": "corrige",
@@ -27403,7 +27736,11 @@
    "preuve": "usager-login.component.html:337 : aria-label fixe « Afficher le mot de passe », contient l'intitulé visible « Afficher » (c3c5daa2b).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-41": {
    "est": "corrige",
@@ -27463,7 +27800,11 @@
    "preuve": "usager-login.component.html:161 et 231 : aria-label « Afficher le nouveau mot de passe » et « Afficher la confirmation du mot de passe » (c3c5daa2b).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-42": {
    "est": "partiel",
@@ -27525,7 +27866,11 @@
    "preuve": "usager-accept-cgu.component.html:13-37 : cases désormais en fr-checkbox-group avec required, et mention « Tous les champs sont obligatoires. » en tête du formulaire (5871bdb02), mais toujours aucune indication dans les labels (l.35-37) ; constat 11.10 maintenu à l'audit du 2/12 avec cette mention déjà présente.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-43": {
    "est": "corrige",
@@ -27585,7 +27930,11 @@
    "preuve": "usager-login.component.ts:281-287 : markAllAsTouched() à la soumission invalide, focus sur le premier champ invalide ; invalidFields (touched) → aria-invalid et message « Saisissez votre identifiant. » (html:44-66) ; alerte d'identifiants masquée (951c113c1).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-44": {
    "est": "corrige",
@@ -27645,7 +27994,11 @@
    "preuve": "usager-login.component.html:28 et 47-54 : aide de format id=\"login-hint\" toujours référencée par aria-describedby du champ (5871bdb02) ; liaison ARIA plutôt que déplacement dans le label.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-45": {
    "est": "corrige",
@@ -27705,7 +28058,11 @@
    "preuve": "usager-login.component.html:303-309 et 318-327 : aria-describedby et affichage du message reposent sur la même condition invalidFields['password'] (253577be3).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-46": {
    "est": "corrige",
@@ -27765,7 +28122,11 @@
    "preuve": "usager-login.component.html:60-63 : « L'identifiant doit contenir 8 lettres (exemple : ABCDEFGH)… » (5871bdb02).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-47": {
    "est": "corrige",
@@ -27825,7 +28186,11 @@
    "preuve": "usager-login.component.html:60-63 : exemple ABCDEFGH dans le message d'erreur, et aide liée par aria-describedby (l.28, 47-54) (5871bdb02).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-48": {
    "est": "present",
@@ -27946,7 +28311,11 @@
    "preuve": "0ab3ff4d6 (MON-12.1) app.component.html:129-195 : menu de navigation principal fr-nav dans l'en-tête, en plus du plan du site.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-50": {
    "est": "corrige",
@@ -28007,7 +28376,11 @@
    "preuve": "plan-site.component.ts:26-82 : rubriques Général (dont confidentialité, nouveautés, sécurité), Mon compte (espace, historique) et Aide (FAQ + 5 sous-pages, contact) (e3f79cac4).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-51": {
    "est": "corrige",
@@ -28068,7 +28441,11 @@
    "preuve": "plan-site.component.ts:26-82 : rubriques Aide (FAQ + 5 sous-pages), Mon compte (Historique, path /account/historique), confidentialité et Nouveautés (e3f79cac4).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v3.3.12",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "U-52": {
    "est": "present",
@@ -28190,8 +28567,499 @@
    "preuve": "0d2ff4dda (MON-13.5) faq-access.component.html:49 : emoji d'avertissement dans <span aria-hidden=\"true\"> ; plus aucun autre emoji dans les fragments FAQ (👉, 📩 retirés).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-21T14:45:23.546Z",
+   "fixedIn": "v2.295.1",
+   "auteurs": [
+    "Yassine R."
+   ]
+  },
+  "U-54": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/general/components/_static/faq/fragments/faq-access",
+    "packages/portail-usagers/src/app/modules/general/components/_static/faq",
+    "packages/portail-usagers/src/app/modules/shared/components/faq",
+    "packages/portail-usagers/src/app/modules/general/components/_static/faq/faq.component.html"
+   ],
+   "commits": [
+    {
+     "h": "d7a17472e",
+     "d": "2026-12-10",
+     "s": "fix(portail-usagers): name the FAQ side menu with a visible DSFR title (MON-7.1)"
+    },
+    {
+     "h": "c337f6711",
+     "d": "2026-12-02",
+     "s": "style(portail-usagers): restore trailing commas removed by the pre-commit formatter"
+    },
+    {
+     "h": "0a0a8ebfa",
+     "d": "2026-12-02",
+     "s": "feat(portail-usagers, backend): add Mon DomiFa contact page with auto-responses"
+    },
+    {
+     "h": "dac92e380",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): rgaa 7.1 (MON-7.1)"
+    },
+    {
+     "h": "331152a87",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): name the FAQ side menu landmark (MON-12.6)"
+    },
+    {
+     "h": "3c5782a49",
+     "d": "2026-12-02",
+     "s": "Merge branch 'fix-access-mon-10-11' into 'main'"
+    },
+    {
+     "h": "3b69656bf",
+     "d": "2026-12-01",
+     "s": "fix(portail-usagers): remove horizontal scroll at 320px for RGAA 10.11 (MON-10.11)"
+    },
+    {
+     "h": "415448e29",
+     "d": "2026-12-01",
+     "s": "feat(front): fix code review"
+    }
+   ],
+   "nCommits": 11,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.1"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-55": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login",
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login/usager-login.component.html"
+   ],
+   "commits": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "b2a534132",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): force a new password at login after the data breach"
+    },
+    {
+     "h": "7f7dc760b",
+     "d": "2026-12-15",
+     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
+    },
+    {
+     "h": "dac92e380",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): rgaa 7.1 (MON-7.1)"
+    },
+    {
+     "h": "a5c3a7954",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): code revoew"
+    },
+    {
+     "h": "880cdb94d",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): keep the focus on the login button while loading"
+    },
+    {
+     "h": "cba24ff5f",
+     "d": "2026-12-01",
+     "s": "fix(portail-usagers): fix heading structure for RGAA 9.1 (MON-9.1)"
+    }
+   ],
+   "nCommits": 17,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-56": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login",
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login/usager-login.component.html"
+   ],
+   "commits": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "b2a534132",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): force a new password at login after the data breach"
+    },
+    {
+     "h": "7f7dc760b",
+     "d": "2026-12-15",
+     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
+    },
+    {
+     "h": "dac92e380",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): rgaa 7.1 (MON-7.1)"
+    },
+    {
+     "h": "a5c3a7954",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): code revoew"
+    },
+    {
+     "h": "880cdb94d",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): keep the focus on the login button while loading"
+    },
+    {
+     "h": "cba24ff5f",
+     "d": "2026-12-01",
+     "s": "fix(portail-usagers): fix heading structure for RGAA 9.1 (MON-9.1)"
+    }
+   ],
+   "nCommits": 17,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-57": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login",
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login/usager-login.component.html"
+   ],
+   "commits": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "b2a534132",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): force a new password at login after the data breach"
+    },
+    {
+     "h": "7f7dc760b",
+     "d": "2026-12-15",
+     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
+    },
+    {
+     "h": "dac92e380",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): rgaa 7.1 (MON-7.1)"
+    },
+    {
+     "h": "a5c3a7954",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): code revoew"
+    },
+    {
+     "h": "880cdb94d",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): keep the focus on the login button while loading"
+    },
+    {
+     "h": "cba24ff5f",
+     "d": "2026-12-01",
+     "s": "fix(portail-usagers): fix heading structure for RGAA 9.1 (MON-9.1)"
+    }
+   ],
+   "nCommits": 17,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-58": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/general/components/_static",
+    "packages/portail-usagers/src/app/modules/shared/components/news-content",
+    "packages/portail-usagers/src/app/modules/general/components/contact-mon-domifa/contact-mon-domifa.component.html"
+   ],
+   "commits": [
+    {
+     "h": "9eac98139",
+     "d": "2026-12-17",
+     "s": "chore: replace the GitHub links of DomiFa with the PIC"
+    },
+    {
+     "h": "76e5c62e2",
+     "d": "2026-12-17",
+     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
+    },
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "9b34c3677",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): apply the feedback on the incident pages"
+    },
+    {
+     "h": "d8703d70d",
+     "d": "2026-12-16",
+     "s": "refactor: move the service and component types into dedicated files"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "06c7384c0",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
+    },
+    {
+     "h": "127f33249",
+     "d": "2026-12-15",
+     "s": "fix(portail-usagers): reword incident page title and reorder sections"
+    }
+   ],
+   "nCommits": 34,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-59": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login",
+    "packages/portail-usagers/src/app/modules/usager-auth/usager-login/usager-login.component.html"
+   ],
+   "commits": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "b2a534132",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): force a new password at login after the data breach"
+    },
+    {
+     "h": "7f7dc760b",
+     "d": "2026-12-15",
+     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
+    },
+    {
+     "h": "dac92e380",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): rgaa 7.1 (MON-7.1)"
+    },
+    {
+     "h": "a5c3a7954",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): code revoew"
+    },
+    {
+     "h": "880cdb94d",
+     "d": "2026-12-02",
+     "s": "fix(portail-usagers): keep the focus on the login button while loading"
+    },
+    {
+     "h": "cba24ff5f",
+     "d": "2026-12-01",
+     "s": "fix(portail-usagers): fix heading structure for RGAA 9.1 (MON-9.1)"
+    }
+   ],
+   "nCommits": 17,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-60": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/general/components/_static/politique",
+    "packages/portail-usagers/src/app/modules/general/components/_static",
+    "packages/portail-usagers/src/app/modules/shared/components/news-content",
+    "packages/portail-usagers/src/app/modules/general/components/_static/politique/politique.component.ts"
+   ],
+   "commits": [
+    {
+     "h": "9eac98139",
+     "d": "2026-12-17",
+     "s": "chore: replace the GitHub links of DomiFa with the PIC"
+    },
+    {
+     "h": "76e5c62e2",
+     "d": "2026-12-17",
+     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
+    },
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "9b34c3677",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): apply the feedback on the incident pages"
+    },
+    {
+     "h": "d8703d70d",
+     "d": "2026-12-16",
+     "s": "refactor: move the service and component types into dedicated files"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "06c7384c0",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
+    },
+    {
+     "h": "127f33249",
+     "d": "2026-12-15",
+     "s": "fix(portail-usagers): reword incident page title and reorder sections"
+    }
+   ],
+   "nCommits": 28,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
+  },
+  "U-61": {
+   "est": "present",
+   "src": "ia",
+   "files": [
+    "packages/portail-usagers/src/app/modules/general/components/_static/politique",
+    "packages/portail-usagers/src/app/modules/general/components/_static",
+    "packages/portail-usagers/src/app/modules/shared/components/news-content",
+    "packages/portail-usagers/src/app/modules/general/components/_static/politique/politique.component.ts"
+   ],
+   "commits": [
+    {
+     "h": "9eac98139",
+     "d": "2026-12-17",
+     "s": "chore: replace the GitHub links of DomiFa with the PIC"
+    },
+    {
+     "h": "76e5c62e2",
+     "d": "2026-12-17",
+     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
+    },
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "9b34c3677",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): apply the feedback on the incident pages"
+    },
+    {
+     "h": "d8703d70d",
+     "d": "2026-12-16",
+     "s": "refactor: move the service and component types into dedicated files"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "06c7384c0",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
+    },
+    {
+     "h": "127f33249",
+     "d": "2026-12-15",
+     "s": "fix(portail-usagers): reword incident page title and reorder sections"
+    }
+   ],
+   "nCommits": 28,
+   "deploys": [
+    "v3.3.12",
+    "v3.1.0",
+    "v2.295.0"
+   ],
+   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "confiance": "haute",
+   "revue": "present",
+   "at": "2026-12-21T16:05:27.336Z"
   }
  },
- "revue": "2026-12-21T14:45:23.546Z"
+ "revue": "2026-12-21T16:05:27.336Z"
 }

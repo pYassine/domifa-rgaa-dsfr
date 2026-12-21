@@ -1,0 +1,30 @@
+{
+  "_source": "Défauts nouveaux de l'audit ultra11y du 21/12/2026 (branche main de domifa-pic, pages publiques de Mon DomiFa), après arbitrage et contre-vérification. On n'y verse que ce que l'audit du 04/11/2026 (audit-latest.json, U-1 à U-53) ne relevait pas. Les numéros sont fixes : ne jamais renuméroter.",
+  "audit": "2026-12-21",
+  "findings": [
+    { "id": "U-54", "criteriaId": "6.1", "severity": "mineur", "page": "faq-acces-connexion",
+      "file": "src/app/modules/general/components/_static/faq/faq.component.html",
+      "message": "Lien « Retour » non explicite sur les 5 pages FAQ : il mène à la page d'accueil (href=\"/\") et non à la page précédente, et aucun contexte de lien ne le précise (placé avant le h1, hors phrase, paragraphe, liste ou titre). Correction : un intitulé du type « Retour à l'accueil »." },
+    { "id": "U-55", "criteriaId": "7.5", "severity": "majeur", "page": null,
+      "file": "src/app/modules/usager-auth/usager-login/usager-login.component.html", "line": 58,
+      "message": "Connexion : le message d'erreur de l'identifiant (« L'identifiant doit contenir 8 lettres… ») apparaît pendant la saisie, sans déplacement du focus, dans div#invalid-login qui n'a ni role=\"alert\" ni aria-live=\"assertive\" + aria-atomic=\"true\" : il n'est pas annoncé. Le conteneur est dans le @if : il faut le sortir du @if (présent en permanence) avant d'y poser role=\"alert\"." },
+    { "id": "U-56", "criteriaId": "7.5", "severity": "majeur", "page": null,
+      "file": "src/app/modules/usager-auth/usager-login/usager-login.component.html", "line": 319,
+      "message": "Connexion : le message « Saisissez votre mot de passe. » s'affiche quand le champ est vidé ou quitté, sans déplacement du focus, dans un conteneur sans role=\"alert\" ni aria-live=\"assertive\" + aria-atomic=\"true\"." },
+    { "id": "U-57", "criteriaId": "7.5", "severity": "majeur", "page": null,
+      "file": "src/app/modules/usager-auth/usager-login/usager-login.component.html", "line": 208,
+      "message": "Changement de mot de passe : les messages d'erreur de la confirmation (« La confirmation doit correspondre… », « Veuillez confirmer le mot de passe ») s'affichent pendant la saisie sans role=\"alert\" ni aria-live=\"assertive\" + aria-atomic=\"true\"." },
+    { "id": "U-58", "criteriaId": "7.5", "severity": "mineur", "page": null,
+      "file": "src/app/modules/general/components/contact-mon-domifa/contact-mon-domifa.component.html", "line": 89,
+      "message": "Formulaire de contact : les messages d'erreur de champ (lignes 89, 121, 158, 195, 282, 327 et 382) sont insérés dans des conteneurs aria-live=\"polite\" sans aria-atomic. Un message d'erreur doit utiliser role=\"alert\" ou aria-live=\"assertive\" + aria-atomic=\"true\"." },
+    { "id": "U-59", "criteriaId": "11.10", "severity": "mineur", "page": null,
+      "file": "src/app/modules/usager-auth/usager-login/usager-login.component.html", "line": 27,
+      "message": "Connexion : le caractère obligatoire des champs n'est donné que par la phrase générale « Tous les champs sont obligatoires. » (ligne 14), hors des étiquettes et liée à aucun champ. Le RGAA précise que le test 11.10.2 reste applicable quand tous les champs sont obligatoires. Même constat pour « Mot de passe » (l. 273), « Nouveau mot de passe » (l. 78), « Confirmation du mot de passe » (l. 160) et la case CGU (l. 246)." },
+    { "id": "U-60", "criteriaId": "13.3", "severity": "majeur", "page": "confidentialite",
+      "file": "src/app/modules/general/components/_static/politique/politique.component.ts", "line": 46,
+      "message": "Le PDF « Garanties OVH (PDF) » (41 pages) n'est pas balisé (pdfinfo : Tagged: no) et aucune version accessible n'est proposée. Document tiers : à défaut de version accessible, proposer un résumé HTML ou le déclarer en dérogation (contenu tiers) dans la déclaration d'accessibilité." },
+    { "id": "U-61", "criteriaId": "13.3", "severity": "majeur", "page": "confidentialite",
+      "file": "src/app/modules/general/components/_static/politique/politique.component.ts", "line": 78,
+      "message": "Le PDF « Garanties Sarbacane (PDF) » (5 pages) n'est pas balisé (pdfinfo : Tagged: no) et aucune version accessible n'est proposée. Même remédiation que U-60. Le troisième PDF (Link Mobility) est balisé." }
+  ]
+}
