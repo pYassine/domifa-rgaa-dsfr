@@ -16,8 +16,8 @@
  },
  "counts": {
   "present": 485,
-  "corrige": 117,
-  "partiel": 13,
+  "corrige": 118,
+  "partiel": 12,
   "a-verifier": 2
  },
  "deploys": [
@@ -23433,7 +23433,7 @@
    ]
   },
   "M-464987": {
-   "est": "partiel",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/general/components/contact-support"
@@ -23483,10 +23483,10 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "0a0a8ebfa Nouvelle page /contact de Mon DomiFa : la mention sur l'astérisque est là (contact-mon-domifa.component.html:39-45) mais les champs obligatoires n'ont aucun astérisque (l.71, 103, 135, 260, 298).",
+   "preuve": "e41a13c65 (14/12, dans v3.3.12) : chaque champ obligatoire de /contact porte <span class=\"required-asterisk\">*</span> dans son étiquette (contact-mon-domifa.component.html:70, 105, 141, 269, 309, 365), expliqué l. 40. Confirmé par la contre-vérification ultra11y du 21/12.",
    "confiance": "haute",
-   "revue": "partiel",
-   "at": "2026-12-03T13:36:09.581Z",
+   "revue": "corrige",
+   "at": "2026-12-21T16:41:49.196Z",
    "fixedIn": "v3.3.12",
    "auteurs": [
     "Abdelaziz SAKHI"
@@ -29061,5 +29061,5 @@
    "at": "2026-12-21T16:05:27.336Z"
   }
  },
- "revue": "2026-12-21T16:05:27.336Z"
+ "revue": "2026-12-21T16:41:49.196Z"
 }
