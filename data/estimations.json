@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T22:58:40.325Z",
- "ref": "v3.4.2 (dernier tag du 2026-12-21, 796e3b430)",
- "prod": "v3.4.2",
- "prodDate": "2026-12-21",
+ "generated": "2026-12-22T00:03:23.133Z",
+ "ref": "v3.5.1 (dernier tag du 2026-12-22, 04661eb64)",
+ "prod": "v3.5.1",
+ "prodDate": "2026-12-22",
  "env": "dernier tag",
  "since": {
   "D": "2026-08-08",
@@ -15,9 +15,9 @@
   "U": "v2.290.3"
  },
  "counts": {
-  "present": 483,
-  "corrige": 120,
-  "partiel": 12,
+  "present": 482,
+  "corrige": 122,
+  "partiel": 11,
   "a-verifier": 2
  },
  "deploys": [
@@ -1399,10 +1399,15 @@
    ]
   },
   {
-   "tag": "v3.4.2",
-   "date": "2026-12-21",
+   "tag": "v3.5.1",
+   "date": "2026-12-22",
    "prev": "v3.1.0",
    "front": [
+    {
+     "h": "ea2af09d5",
+     "d": "2026-12-21",
+     "s": "feat(backend): breach SMS for the top 5 structures, email pacing and Tipimail fallback"
+    },
     {
      "h": "dbb441b77",
      "d": "2026-12-20",
@@ -1550,6 +1555,46 @@
     }
    ],
    "mon": [
+    {
+     "h": "04661eb64",
+     "d": "2026-12-22",
+     "s": "Merge branch 'feat/contact-mon-domifa-rework' into 'main'"
+    },
+    {
+     "h": "5ec0189ff",
+     "d": "2026-12-22",
+     "s": "Merge branch 'fix-access-mon-12-9' into 'main'"
+    },
+    {
+     "h": "621be2e9d",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): no hint under the departement list"
+    },
+    {
+     "h": "a904e6562",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): announce the CGU saving in a status region (MON-7.5)"
+    },
+    {
+     "h": "49a40c631",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): remove the hint under the subject list"
+    },
+    {
+     "h": "e48dbe9ed",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): optional structure name everywhere, no \"Facultatif\" hints"
+    },
+    {
+     "h": "19a7758d4",
+     "d": "2026-12-21",
+     "s": "feat(portail-usagers): rework the Mon DomiFa contact form and prepare the automatic answer"
+    },
+    {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
     {
      "h": "bde064801",
      "d": "2026-12-21",
@@ -1869,7 +1914,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.281.0",
     "v2.266.2"
@@ -1919,7 +1964,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.281.0",
     "v2.266.2"
@@ -1954,7 +1999,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.257.2"
    ],
    "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.ts:20 titre unique « Foire aux question de DomiFa » pour toutes les sous-pages ; aucune data title dans faq-routing.module.ts. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
@@ -1987,7 +2032,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.257.2"
    ],
    "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:46 <p class=fr-sidemenu__title id=sidemenu-title></p> toujours vide. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
@@ -2020,7 +2065,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.257.2"
    ],
    "preuve": "packages/frontend/src/app/modules/general/components/faq/fragments/faq-discover/faq-discover.component.html:5 <div class=\"fr-accordion__title\"> (11 occurrences). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
@@ -2053,7 +2098,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.257.2"
    ],
    "preuve": "packages/frontend/src/app/modules/general/components/faq/faq.component.html:37-115 : menu latéral fr-sidemenu dans .fr-collapse (overflow:hidden, dsfr.css:2246) en mobile ; aucun style ajouté. Depuis cfe2af750 (24/08), « Tutoriels vidéo » n'est plus le dernier lien : le contour rogné en bas touche désormais « Kit de communication » (l.106-112). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
@@ -3888,7 +3933,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -3927,7 +3972,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -3966,14 +4011,18 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
    "preuve": "34d681d26 et 8c9a0f19a (v3.4.2) : format annoncé sur tous les boutons de téléchargement, poids partout où il est connu (profil-documents-section.component.html:25,36-37 ; withDownloadLabel dans shared/pipes/file-info.pipe.ts). Modèles de structure générés à la volée : poids non stocké (15 à 104 Ko), bonne pratique non exigée par le RGAA 6.1. Point considéré comme réglé par l'équipe le 22/12.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T23:18:26.753Z"
+   "at": "2026-12-21T23:18:26.753Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497409": {
    "est": "present",
@@ -4005,7 +4054,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4044,14 +4093,18 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
    "preuve": "Même correctif que D-505027 (34d681d26, 8c9a0f19a, v3.4.2). Poids absent seulement sur les modèles générés (15 à 104 Ko) : bonne pratique, hors critère 7.1. Point considéré comme réglé par l'équipe le 22/12.",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T23:18:26.753Z"
+   "at": "2026-12-21T23:18:26.753Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-506673": {
    "est": "present",
@@ -4083,7 +4136,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4129,7 +4182,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4175,7 +4228,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4221,7 +4274,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4260,7 +4313,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4306,7 +4359,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4345,7 +4398,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4384,7 +4437,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4423,7 +4476,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4462,7 +4515,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4501,7 +4554,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4540,7 +4593,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4586,7 +4639,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -4625,7 +4678,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -9171,7 +9224,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -9894,7 +9947,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:336-339 : .fr-btn:disabled, a.fr-btn:not([href]) { color: var(--text-mention-grey) } chargé après le DSFR (import l.1), soit #666 sur #e5e5e5 ≈ 4,6:1. Commit 545e9a88e « raise disabled buttons text contrast for RGAA 3.2 (DOM-3.2) ». Contraste réel à confirmer au rendu (boutons secondaires, header).",
@@ -9926,14 +9979,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information/manage-structure-information.component.html:28-30 : <caption><h2>Informations déjà enregistrées</h2></caption>, ancienne caption masquée supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -9958,14 +10011,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:28-30 : titre « Informations déjà enregistrées » placé dans la <caption> du tableau, caption fr-sr-only supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -9990,7 +10043,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/admin-portail-usagers-menu/admin-portail-usagers-menu.component.html:32-90 : <ul role=\"tablist\"> et <button role=\"tab\" routerLink> sans panneau ; dernier changement fc9135fcd (condition de rôle).",
@@ -10018,7 +10071,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:79 et 86 : aria-label fixes « Modifier l'information » / « Supprimer l'information » sur chaque ligne.",
@@ -10046,7 +10099,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information-form/manage-structure-information-form.component.ts:49-58 : FormatConst.LIST toujours déclaré en RadioFormatControl à une seule valeur (BULLET), d'où fieldset/legend autour d'un bouton unique.",
@@ -10074,7 +10127,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:38-88 : liens de navigation en <button routerLink>, onglets non courants en tabindex=-1 (l.44,57,70,84) sans gestion des flèches.",
@@ -10109,7 +10162,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10145,7 +10198,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10181,7 +10234,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10210,7 +10263,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "ManageStructureInformationComponent n'appelle pas setTitle et la route n'a pas de title (admin-portail-usagers-routing.module.ts:16-19) ; seul setTitle du module : portail-usagers-params.component.ts:34.",
@@ -10245,7 +10298,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10274,7 +10327,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:35, 67, 149-161 et messages des datepickers l.94, 109-110 : aucun ne commence par « Erreur : ».",
@@ -10303,7 +10356,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:122-139 : astérisque uniquement en content \" *\" (::after) ; aucun texte dans les <label> du formulaire (manage-structure-information-form.component.html:17, 43, 123).",
@@ -10331,7 +10384,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:31-91 : même faux .fr-tabs (boutons role=tab) dont le focus est rogné ; aucun changement de style ou de structure depuis l'audit (fc9135fcd ne touche que la condition de rôle). Rendu du focus à reconfirmer visuellement.",
@@ -10359,7 +10412,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.scss:1-12 : seules des min-height ; aucune règle overflow-wrap/word-break pour <dsfrx-editor> (html:127-136).",
@@ -10387,7 +10440,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:123-136 : <label for=\"description\"> pointe l'hôte <dsfrx-editor id=\"description\">, pas d'aria-labelledby vers la zone éditable ; légende « Zone d'édition » de la librairie non retirée.",
@@ -10415,7 +10468,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : messages des dates via [message] des dsfr-ext-datepicker, gabarit et validateurs (.ts:111-147) inchangés depuis l'audit ; le startDate vide n'a pas de message « obligatoire » dédié et aucun exemple jj/mm/aaaa générique. Non-affichage constaté par l'auditrice à recontrôler au rendu.",
@@ -10443,7 +10496,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : aucun hint de format sur les deux dsfr-ext-datepicker ; l'exemple n'apparaît que dans le message d'erreur.",
@@ -10471,7 +10524,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:145-161 : <p class=\"fr-error-text\"> sans id, aucun aria-describedby sur <dsfrx-editor> (l.127-136).",
@@ -10499,7 +10552,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:133 : [hint]=\"null\" ; la contrainte 10 caractères (.ts:107, 159-161) n'est indiquée que dans l'erreur l.155.",
@@ -10527,7 +10580,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:12-165 : aucune mention « Tous les champs suivis d'un astérisque (*) sont obligatoires » ; astérisque purement CSS (styles.scss:122-139).",
@@ -10555,7 +10608,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:44, 57, 70, 84 : [attr.tabindex] = -1 sur les onglets non courants, toujours présent.",
@@ -10583,7 +10636,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4"
    ],
    "preuve": "packages/common/src/structure-information/constants/STRUCTURE_INFORMATION_TYPES.const.ts:14, 21 : libellés « ❌ Fermeture », « ⏰ Horaires d'ouverture » affichés tels quels dans le badge (manage-structure-information.component.html:46-50), sans aria-hidden. Fichier inchangé depuis 9f630dfdc (2025).",
@@ -10810,7 +10863,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -12241,7 +12294,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -12359,7 +12412,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -12842,7 +12895,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -12905,7 +12958,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -13024,7 +13077,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -13087,7 +13140,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -14678,7 +14731,7 @@
    ],
    "nCommits": 8,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -14750,7 +14803,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -14791,7 +14844,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -14932,14 +14985,18 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
    "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-21T22:59:19.629Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-464475": {
    "est": "present",
@@ -14987,7 +15044,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -15028,7 +15085,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -15084,7 +15141,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -15125,7 +15182,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -15322,7 +15379,7 @@
    ],
    "nCommits": 4,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.281.0",
     "v2.269.2"
    ],
@@ -15373,7 +15430,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -15561,7 +15618,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -15841,7 +15898,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -15849,7 +15906,11 @@
    "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-21T22:59:19.629Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-478524": {
    "est": "present",
@@ -15893,7 +15954,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -16000,7 +16061,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -16079,7 +16140,7 @@
    ],
    "nCommits": 6,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -16873,7 +16934,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -16920,7 +16981,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17011,7 +17072,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17170,7 +17231,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17178,7 +17239,11 @@
    "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-21T22:59:19.629Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-495642": {
    "est": "present",
@@ -17269,7 +17334,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17316,7 +17381,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17363,7 +17428,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17410,7 +17475,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17641,7 +17706,7 @@
    ],
    "nCommits": 5,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.284.0",
     "v2.281.0",
     "v2.269.2"
@@ -17834,7 +17899,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -17892,7 +17957,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18151,7 +18216,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18261,7 +18326,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18416,7 +18481,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18425,7 +18490,11 @@
    "preuve": "packages/frontend/src/app/modules/usager-dossier/components/form-stepper/form-stepper.component.html:21-24 : « Étape {{ currentStep + 1 }} sur … » dans un <p class=\"fr-text--sm\"> (avant <span>) (commit f2f1bc2a4, 2026-10-06, v2.281.0) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-21T22:59:19.629Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-478635": {
    "est": "present",
@@ -18519,7 +18588,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18622,7 +18691,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -18771,7 +18840,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -19566,7 +19635,7 @@
    ],
    "nCommits": 7,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.288.4",
     "v2.284.0",
     "v2.281.0",
@@ -19770,7 +19839,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19783,7 +19852,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19838,7 +19907,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19850,7 +19919,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19906,7 +19975,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19974,7 +20043,7 @@
    ],
    "nCommits": 33,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -19990,7 +20059,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -20045,7 +20114,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20110,7 +20179,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20177,7 +20246,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20240,7 +20309,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20303,7 +20372,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20366,7 +20435,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20433,7 +20502,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20496,7 +20565,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20561,7 +20630,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20626,7 +20695,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20691,7 +20760,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20756,7 +20825,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20819,7 +20888,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20882,7 +20951,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20945,7 +21014,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21008,7 +21077,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21071,7 +21140,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21134,7 +21203,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21198,7 +21267,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -21262,7 +21331,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21325,7 +21394,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21392,7 +21461,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21456,7 +21525,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -21520,7 +21589,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21583,7 +21652,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21646,7 +21715,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21709,7 +21778,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21772,7 +21841,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21831,7 +21900,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21894,7 +21963,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21992,7 +22061,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22055,7 +22124,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22118,7 +22187,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22181,7 +22250,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22244,7 +22313,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22308,7 +22377,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22369,7 +22438,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22431,7 +22500,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22496,7 +22565,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22505,7 +22574,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22561,7 +22630,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22626,7 +22695,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22635,7 +22704,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22691,7 +22760,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22700,7 +22769,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22755,7 +22824,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22816,7 +22885,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22876,7 +22945,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22940,7 +23009,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23004,7 +23073,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23068,7 +23137,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23132,7 +23201,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23196,7 +23265,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23260,7 +23329,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23321,7 +23390,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23385,7 +23454,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23449,7 +23518,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23458,7 +23527,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23513,7 +23582,7 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23582,7 +23651,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23642,7 +23711,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23702,7 +23771,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23765,10 +23834,10 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "contact-mon-domifa.component.html:86, 118, 155, 192 : sur la nouvelle page /contact de Mon DomiFa, les messages d'erreur de champ sont toujours en aria-live=\"polite\".",
+   "preuve": "v3.5.1 : contact-mon-domifa.component.html:82, 117, 156, 194, 255, 300, 354 les messages d’erreur de champ sont toujours dans des conteneurs aria-live=\"polite\", en plus de l’aria-describedby.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-03T13:36:09.581Z"
+   "at": "2026-12-22T00:04:10.297Z"
   },
   "M-460985": {
    "est": "corrige",
@@ -23821,7 +23890,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -23835,7 +23904,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23895,7 +23964,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T16:41:49.196Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Yassine R."
    ]
@@ -23951,10 +24020,10 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "La page /contact de Mon DomiFa (contact-mon-domifa.component.html:316-330) garde un <select class=\"fr-select\"> natif dont les options sont longues (ex. « Je souhaite un nouveau mot de passe ou récupérer mon identifiant », common/src/contact-support/constants/MON_DOMIFA_CONTACT_SUBJECTS.const.ts:17-66) ; aucun style ni composant ne permet le retour à la ligne de l'option sélectionnée. À confirmer au rendu à 200 %.",
+   "preuve": "v3.5.1 : contact-mon-domifa.component.html:282-296 toujours un <select class=\"fr-select\"> natif ; libellés longs (MON_DOMIFA_CONTACT_SUBJECTS.const.ts:25, 39, 67, 75) sans retour à la ligne possible. À confirmer au rendu à 200 %.",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-12-21T14:45:23.546Z"
+   "at": "2026-12-22T00:04:10.297Z"
   },
   "M-464936": {
    "est": "corrige",
@@ -24011,7 +24080,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24071,7 +24140,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24131,7 +24200,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24192,7 +24261,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24258,7 +24327,7 @@
    ]
   },
   "M-465383": {
-   "est": "partiel",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/general/components/contact-support"
@@ -24308,11 +24377,11 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "0a0a8ebfa contact-mon-domifa.component.html:39-45 : la mention sur l'astérisque existe et « Précisez votre demande » en porte un quand il est obligatoire (l.353-357), mais les champs obligatoires Nom, Prénom, Email, Structure, Objet n'ont aucun astérisque (l.71, 103, 135, 260, 298 ; pas de règle CSS dans styles.scss). L'ancienne page du site DomiFa, elle, est corrigée.",
+   "preuve": "19a7758d4 et e48dbe9ed (v3.5.1) : contact-mon-domifa.component.html:36-38 mention « Les champs marqués d’un astérisque (*) sont obligatoires », astérisque sur Nom (l.66), Prénom (l.101), Email (l.137), Objet (l.280) et Précisez votre demande (l.332) ; le nom de structure et le téléphone sont devenus facultatifs.",
    "confiance": "haute",
-   "revue": "partiel",
-   "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "revue": "corrige",
+   "at": "2026-12-22T00:04:10.297Z",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24368,11 +24437,11 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "0a0a8ebfa contact-mon-domifa.component.html:260-265 : une aide dans le label existe (« Exemple : CCAS de Saint-Denis… ») mais n'annonce pas le minimum de 2 caractères contrôlé (ts:83), indiqué seulement dans l'erreur (l.283-285). Plus de minimum sur le nom (ts:51-58). L'ancienne page du site DomiFa affiche l'aide « 2 caractères minimum ».",
-   "confiance": "moyenne",
+   "preuve": "v3.5.1 : le nom de structure est facultatif (e48dbe9ed) avec l’aide « Si vous le connaissez. Exemple : CCAS de Saint-Denis » (contact-mon-domifa.component.html:236-240), mais le minimum de caractères contrôlé (contact-mon-domifa.component.ts:79, optionalMinLengthValidator) n’est annoncé que dans le message d’erreur (html:258-262).",
+   "confiance": "haute",
    "revue": "partiel",
-   "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "at": "2026-12-22T00:04:10.297Z",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24615,7 +24684,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24671,7 +24740,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -24685,13 +24754,13 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
   },
   "M-465495": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/general/components/contact-support",
@@ -24742,10 +24811,10 @@
     "v2.281.0",
     "v2.264.0"
    ],
-   "preuve": "contact-mon-domifa.component.html:415 : le bouton d'envoi de la nouvelle page /contact passe toujours en [disabled] pendant l'envoi (pas d'aria-disabled) et aucun focus n'est géré après le message de succès (l.47-55, seulement role=status). Idem sur le site DomiFa (button.component.html:4).",
-   "confiance": "haute",
-   "revue": "present",
-   "at": "2026-12-03T13:36:09.581Z"
+   "preuve": "19a7758d4 (v3.5.1) : contact-mon-domifa.component.html:391-398 le bouton d’envoi passe en aria-disabled (plus de disabled) et garde donc le focus ; contact-mon-domifa.component.ts:143-145 bloque un second envoi pendant le chargement ; message de succès en role=status (html:42). Contraste du texte « Envoi en cours… » à confirmer au rendu.",
+   "confiance": "moyenne",
+   "revue": "corrige",
+   "at": "2026-12-22T00:04:10.297Z"
   },
   "M-449323": {
    "est": "present",
@@ -24799,7 +24868,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24860,7 +24929,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24925,7 +24994,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24933,7 +25002,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24990,7 +25059,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25051,7 +25120,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25059,7 +25128,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25116,7 +25185,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25181,7 +25250,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25190,7 +25259,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI",
     "Yassine R."
@@ -25248,7 +25317,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25314,7 +25383,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25380,7 +25449,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25446,7 +25515,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25512,7 +25581,7 @@
    ],
    "nCommits": 32,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25521,7 +25590,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25593,7 +25662,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25650,7 +25719,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25711,7 +25780,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25772,7 +25841,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25833,7 +25902,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25898,7 +25967,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25963,7 +26032,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25971,7 +26040,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Yassine R.",
     "Abdelaziz SAKHI"
@@ -26029,7 +26098,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26094,7 +26163,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26159,7 +26228,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26223,7 +26292,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26286,7 +26355,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26350,7 +26419,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26413,7 +26482,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26421,7 +26490,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26478,7 +26547,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26486,7 +26555,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26543,7 +26612,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26607,7 +26676,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26672,7 +26741,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26692,6 +26761,11 @@
     "packages/portail-usagers/src/app/app.component.html"
    ],
    "commits": [
+    {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
     {
      "h": "8ab9a9c68",
      "d": "2026-12-16",
@@ -26726,16 +26800,11 @@
      "h": "0ab3ff4d6",
      "d": "2026-12-02",
      "s": "feat(portail-usagers): add DSFR main navigation to the header (MON-12.1)"
-    },
-    {
-     "h": "02a282fc8",
-     "d": "2026-11-23",
-     "s": "fix: access mon-7-5"
     }
    ],
-   "nCommits": 16,
+   "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26757,6 +26826,11 @@
    ],
    "commits": [
     {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
+    {
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
@@ -26790,16 +26864,11 @@
      "h": "0ab3ff4d6",
      "d": "2026-12-02",
      "s": "feat(portail-usagers): add DSFR main navigation to the header (MON-12.1)"
-    },
-    {
-     "h": "02a282fc8",
-     "d": "2026-11-23",
-     "s": "fix: access mon-7-5"
     }
    ],
-   "nCommits": 16,
+   "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26821,6 +26890,11 @@
    ],
    "commits": [
     {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
+    {
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
@@ -26854,16 +26928,11 @@
      "h": "0ab3ff4d6",
      "d": "2026-12-02",
      "s": "feat(portail-usagers): add DSFR main navigation to the header (MON-12.1)"
-    },
-    {
-     "h": "02a282fc8",
-     "d": "2026-11-23",
-     "s": "fix: access mon-7-5"
     }
    ],
-   "nCommits": 16,
+   "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26929,7 +26998,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -26989,7 +27058,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27052,7 +27121,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27116,7 +27185,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27181,7 +27250,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27246,7 +27315,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27311,7 +27380,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27376,7 +27445,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27385,7 +27454,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27442,7 +27511,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27508,7 +27577,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27570,7 +27639,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27634,7 +27703,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27699,7 +27768,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27715,6 +27784,11 @@
     "packages/portail-usagers/src/app/app.component.html"
    ],
    "commits": [
+    {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
     {
      "h": "8ab9a9c68",
      "d": "2026-12-16",
@@ -27749,16 +27823,11 @@
      "h": "0ab3ff4d6",
      "d": "2026-12-02",
      "s": "feat(portail-usagers): add DSFR main navigation to the header (MON-12.1)"
-    },
-    {
-     "h": "02a282fc8",
-     "d": "2026-11-23",
-     "s": "fix: access mon-7-5"
     }
    ],
-   "nCommits": 16,
+   "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27776,6 +27845,11 @@
    ],
    "commits": [
     {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
+    {
      "h": "8ab9a9c68",
      "d": "2026-12-16",
      "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
@@ -27809,16 +27883,11 @@
      "h": "0ab3ff4d6",
      "d": "2026-12-02",
      "s": "feat(portail-usagers): add DSFR main navigation to the header (MON-12.1)"
-    },
-    {
-     "h": "02a282fc8",
-     "d": "2026-11-23",
-     "s": "fix: access mon-7-5"
     }
    ],
-   "nCommits": 16,
+   "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27878,7 +27947,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27886,7 +27955,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27943,7 +28012,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27951,7 +28020,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28008,7 +28077,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -28016,7 +28085,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28073,7 +28142,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28081,7 +28150,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28137,7 +28206,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28201,7 +28270,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28223,6 +28292,11 @@
     "packages/portail-usagers/src/app/modules/usager-account/components/usager-accept-cgu/usager-accept-cgu.component.html"
    ],
    "commits": [
+    {
+     "h": "a904e6562",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): announce the CGU saving in a status region (MON-7.5)"
+    },
     {
      "h": "21708bd44",
      "d": "2026-12-17",
@@ -28257,28 +28331,19 @@
      "h": "9b3d3d48d",
      "d": "2026-12-10",
      "s": "fix(portail-usagers): announce the document download in a status region (MON-7.5)"
-    },
-    {
-     "h": "4e180bd87",
-     "d": "2026-12-10",
-     "s": "fix(portail-usagers): keep focus on the terms submit button while saving (MON-7.3)"
     }
    ],
-   "nCommits": 27,
+   "nCommits": 28,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
    ],
-   "preuve": "usager-accept-cgu.component.html:13-37 : cases désormais en fr-checkbox-group avec required, et mention « Tous les champs sont obligatoires. » en tête du formulaire (5871bdb02), mais toujours aucune indication dans les labels (l.35-37) ; constat 11.10 maintenu à l'audit du 2/12 avec cette mention déjà présente.",
+   "preuve": "usager-accept-cgu.component.html:13-37 : cases désormais en fr-checkbox-group avec required, et mention « Tous les champs sont obligatoires. » en tête du formulaire (5871bdb02), mais toujours aucune indication dans les labels (l.35-37) ; constat 11.10 maintenu à l'audit du 2/12 avec cette mention déjà présente. — Relu sur v3.5.1 : a904e6562 ajoute seulement une région role=status pour l’enregistrement ; les cases restent sans indication visible d’obligation.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.1.0",
-   "auteurs": [
-    "Abdelaziz SAKHI"
-   ]
+   "at": "2026-12-22T00:04:10.297Z"
   },
   "U-43": {
    "est": "corrige",
@@ -28331,7 +28396,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28395,7 +28460,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28459,7 +28524,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28523,7 +28588,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28587,7 +28652,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28651,7 +28716,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28712,7 +28777,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28720,7 +28785,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28777,7 +28842,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28785,7 +28850,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28842,7 +28907,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28850,7 +28915,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.4.2",
+   "fixedIn": "v3.5.1",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28907,7 +28972,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28968,7 +29033,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -29034,7 +29099,7 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -29094,7 +29159,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29154,7 +29219,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29214,7 +29279,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29232,6 +29297,26 @@
     "packages/portail-usagers/src/app/modules/general/components/contact-mon-domifa/contact-mon-domifa.component.html"
    ],
    "commits": [
+    {
+     "h": "621be2e9d",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): no hint under the departement list"
+    },
+    {
+     "h": "49a40c631",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): remove the hint under the subject list"
+    },
+    {
+     "h": "e48dbe9ed",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): optional structure name everywhere, no \"Facultatif\" hints"
+    },
+    {
+     "h": "19a7758d4",
+     "d": "2026-12-21",
+     "s": "feat(portail-usagers): rework the Mon DomiFa contact form and prepare the automatic answer"
+    },
     {
      "h": "bde064801",
      "d": "2026-12-21",
@@ -29251,38 +29336,18 @@
      "h": "9eac98139",
      "d": "2026-12-17",
      "s": "chore: replace the GitHub links of DomiFa with the PIC"
-    },
-    {
-     "h": "76e5c62e2",
-     "d": "2026-12-17",
-     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
-    },
-    {
-     "h": "a654435f1",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
-    },
-    {
-     "h": "9b34c3677",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): apply the feedback on the incident pages"
-    },
-    {
-     "h": "d8703d70d",
-     "d": "2026-12-16",
-     "s": "refactor: move the service and component types into dedicated files"
     }
    ],
-   "nCommits": 37,
+   "nCommits": 41,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
-   "preuve": "Constat de l'audit ultra11y du 21/12/2026 sur la branche main de domifa-pic (ec2477816), confirmé par la contre-vérification.",
+   "preuve": "v3.5.1 : contact-mon-domifa.component.html:82, 117, 156, 194, 255, 300, 354 toujours aria-live=\"polite\" sans aria-atomic sur les messages d’erreur ; ni role=alert ni assertive.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T16:05:27.336Z"
+   "at": "2026-12-22T00:04:10.297Z"
   },
   "U-59": {
    "est": "present",
@@ -29335,7 +29400,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29397,7 +29462,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29459,7 +29524,7 @@
    ],
    "nCommits": 30,
    "deploys": [
-    "v3.4.2",
+    "v3.5.1",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29469,5 +29534,5 @@
    "at": "2026-12-21T16:05:27.336Z"
   }
  },
- "revue": "2026-12-21T23:18:26.753Z"
+ "revue": "2026-12-22T00:04:10.297Z"
 }
