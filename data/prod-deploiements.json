@@ -1,6 +1,186 @@
 {
- "fetched": "2026-12-10T09:48:25.497Z",
+ "fetched": "2026-12-26T19:51:00.696Z",
  "deployments": [
+  {
+   "tag": "v3.5.10",
+   "date": "2026-12-24",
+   "at": "2026-12-24T22:25:47+01:00",
+   "sha": "91d689777ac8d292747da5f7943c1e4b4a0dfa29",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.9",
+   "date": "2026-12-24",
+   "at": "2026-12-24T21:52:00+01:00",
+   "sha": "7c33dbf337ef8aea08912fd308b7608353bf5f9c",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.8",
+   "date": "2026-12-24",
+   "at": "2026-12-24T20:27:19+01:00",
+   "sha": "b0c38a2a40ac7cb1406a913ef776f05c927e99cc",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.7",
+   "date": "2026-12-24",
+   "at": "2026-12-24T11:25:40+01:00",
+   "sha": "d74ea507f2b8c0d0ed81780a9728250d5f873d3a",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.6",
+   "date": "2026-12-23",
+   "at": "2026-12-23T18:45:55+01:00",
+   "sha": "74c2ba4296665b6a886a77dffffc56a2a9fd1aea",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.5",
+   "date": "2026-12-23",
+   "at": "2026-12-23T14:08:42+01:00",
+   "sha": "236dda2cb181325b3c6ae51133055840bd7b3c72",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.4",
+   "date": "2026-12-22",
+   "at": "2026-12-22T23:21:14+01:00",
+   "sha": "f6257668f763d749af6319cc7c38e80464904150",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.3",
+   "date": "2026-12-22",
+   "at": "2026-12-22T11:36:50+01:00",
+   "sha": "3bc65e55bbd09eccc4136d317f88f64ef387c10f",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.1",
+   "date": "2026-12-22",
+   "at": "2026-12-22T01:01:59+01:00",
+   "sha": "04661eb6462f63048e6045ac9f23b83d9e8685ef",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.12",
+   "date": "2026-12-20",
+   "at": "2026-12-20T00:20:13+01:00",
+   "sha": "0912368ac2edad247b5c55f86f794482967d4652",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.10",
+   "date": "2026-12-19",
+   "at": "2026-12-19T14:52:08+01:00",
+   "sha": "e8ef8ce523e4057fe279c2b7e79594cfe3c6c6fd",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.9",
+   "date": "2026-12-18",
+   "at": "2026-12-18T14:10:34+01:00",
+   "sha": "34205ab98999490214d72db62153d6843c4b6910",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.8",
+   "date": "2026-12-18",
+   "at": "2026-12-18T00:30:22+01:00",
+   "sha": "98a086bb4e646bc518716af570ea48826ba4d314",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.7",
+   "date": "2026-12-17",
+   "at": "2026-12-17T17:01:23+01:00",
+   "sha": "b4c3ed445636e7c1a9a47b5043458b77df28bdfc",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.5",
+   "date": "2026-12-16",
+   "at": "2026-12-16T22:36:03+01:00",
+   "sha": "b8110f9ee68cb6c1393a71de7ddef73ddf7a1caf",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.4",
+   "date": "2026-12-16",
+   "at": "2026-12-16T14:57:20+01:00",
+   "sha": "44d0afa5c9cf945e413a23175ecc68ccad1654cb",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.3",
+   "date": "2026-12-16",
+   "at": "2026-12-16T00:02:13+01:00",
+   "sha": "2ca59f3d28cce2dfd5d85334dbe32ea1a6f4fc53",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.2",
+   "date": "2026-12-14",
+   "at": "2026-12-14T23:40:15+01:00",
+   "sha": "5b47ada75d7abda75e0bebd4cacfa5190b192702",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.1",
+   "date": "2026-12-14",
+   "at": "2026-12-14T15:18:40+01:00",
+   "sha": "27253ebe17ebda7469c5f708c5da0ceaf979aa16",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.0",
+   "date": "2026-12-14",
+   "at": "2026-12-14T12:42:27+01:00",
+   "sha": "11c12d944e5a1f235dbcd52146bb590381a7bba1",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
   {
    "tag": "v3.1.0",
    "date": "2026-12-01",
@@ -190,6 +370,186 @@
   }
  ],
  "ok": [
+  {
+   "tag": "v3.5.10",
+   "date": "2026-12-24",
+   "at": "2026-12-24T22:25:47+01:00",
+   "sha": "91d689777ac8d292747da5f7943c1e4b4a0dfa29",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.9",
+   "date": "2026-12-24",
+   "at": "2026-12-24T21:52:00+01:00",
+   "sha": "7c33dbf337ef8aea08912fd308b7608353bf5f9c",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.8",
+   "date": "2026-12-24",
+   "at": "2026-12-24T20:27:19+01:00",
+   "sha": "b0c38a2a40ac7cb1406a913ef776f05c927e99cc",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.7",
+   "date": "2026-12-24",
+   "at": "2026-12-24T11:25:40+01:00",
+   "sha": "d74ea507f2b8c0d0ed81780a9728250d5f873d3a",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.6",
+   "date": "2026-12-23",
+   "at": "2026-12-23T18:45:55+01:00",
+   "sha": "74c2ba4296665b6a886a77dffffc56a2a9fd1aea",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.5",
+   "date": "2026-12-23",
+   "at": "2026-12-23T14:08:42+01:00",
+   "sha": "236dda2cb181325b3c6ae51133055840bd7b3c72",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.4",
+   "date": "2026-12-22",
+   "at": "2026-12-22T23:21:14+01:00",
+   "sha": "f6257668f763d749af6319cc7c38e80464904150",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.3",
+   "date": "2026-12-22",
+   "at": "2026-12-22T11:36:50+01:00",
+   "sha": "3bc65e55bbd09eccc4136d317f88f64ef387c10f",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.5.1",
+   "date": "2026-12-22",
+   "at": "2026-12-22T01:01:59+01:00",
+   "sha": "04661eb6462f63048e6045ac9f23b83d9e8685ef",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.12",
+   "date": "2026-12-20",
+   "at": "2026-12-20T00:20:13+01:00",
+   "sha": "0912368ac2edad247b5c55f86f794482967d4652",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.10",
+   "date": "2026-12-19",
+   "at": "2026-12-19T14:52:08+01:00",
+   "sha": "e8ef8ce523e4057fe279c2b7e79594cfe3c6c6fd",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.9",
+   "date": "2026-12-18",
+   "at": "2026-12-18T14:10:34+01:00",
+   "sha": "34205ab98999490214d72db62153d6843c4b6910",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.8",
+   "date": "2026-12-18",
+   "at": "2026-12-18T00:30:22+01:00",
+   "sha": "98a086bb4e646bc518716af570ea48826ba4d314",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.7",
+   "date": "2026-12-17",
+   "at": "2026-12-17T17:01:23+01:00",
+   "sha": "b4c3ed445636e7c1a9a47b5043458b77df28bdfc",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.5",
+   "date": "2026-12-16",
+   "at": "2026-12-16T22:36:03+01:00",
+   "sha": "b8110f9ee68cb6c1393a71de7ddef73ddf7a1caf",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.4",
+   "date": "2026-12-16",
+   "at": "2026-12-16T14:57:20+01:00",
+   "sha": "44d0afa5c9cf945e413a23175ecc68ccad1654cb",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.3",
+   "date": "2026-12-16",
+   "at": "2026-12-16T00:02:13+01:00",
+   "sha": "2ca59f3d28cce2dfd5d85334dbe32ea1a6f4fc53",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.2",
+   "date": "2026-12-14",
+   "at": "2026-12-14T23:40:15+01:00",
+   "sha": "5b47ada75d7abda75e0bebd4cacfa5190b192702",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.1",
+   "date": "2026-12-14",
+   "at": "2026-12-14T15:18:40+01:00",
+   "sha": "27253ebe17ebda7469c5f708c5da0ceaf979aa16",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
+  {
+   "tag": "v3.3.0",
+   "date": "2026-12-14",
+   "at": "2026-12-14T12:42:27+01:00",
+   "sha": "11c12d944e5a1f235dbcd52146bb590381a7bba1",
+   "state": "success",
+   "forge": "gitlab",
+   "source": "refs/environments/prod (glab indisponible, date du tag)"
+  },
   {
    "tag": "v3.1.0",
    "date": "2026-12-01",

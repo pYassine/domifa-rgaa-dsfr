@@ -1,9 +1,8 @@
 {
- "generated": "2026-12-22T00:03:23.133Z",
- "ref": "v3.5.1 (dernier tag du 2026-12-22, 04661eb64)",
- "prod": "v3.5.1",
- "prodDate": "2026-12-22",
- "env": "dernier tag",
+ "generated": "2026-12-26T19:52:19.635Z",
+ "ref": "v3.5.10 (prod du 2026-12-24, 91d689777)",
+ "prod": "v3.5.10",
+ "prodDate": "2026-12-24",
  "since": {
   "D": "2026-08-08",
   "M": "2026-08-06",
@@ -15,9 +14,9 @@
   "U": "v2.290.3"
  },
  "counts": {
-  "present": 482,
-  "corrige": 122,
-  "partiel": 11,
+  "present": 463,
+  "corrige": 137,
+  "partiel": 15,
   "a-verifier": 2
  },
  "deploys": [
@@ -1399,105 +1398,10 @@
    ]
   },
   {
-   "tag": "v3.5.1",
-   "date": "2026-12-22",
+   "tag": "v3.3.0",
+   "date": "2026-12-14",
    "prev": "v3.1.0",
    "front": [
-    {
-     "h": "ea2af09d5",
-     "d": "2026-12-21",
-     "s": "feat(backend): breach SMS for the top 5 structures, email pacing and Tipimail fallback"
-    },
-    {
-     "h": "dbb441b77",
-     "d": "2026-12-20",
-     "s": "Merge branch 'fix-access-dom-6' into 'main'"
-    },
-    {
-     "h": "6010beb52",
-     "d": "2026-12-18",
-     "s": "Merge branch 'fix-access-dom-5' into 'main'"
-    },
-    {
-     "h": "9eac98139",
-     "d": "2026-12-17",
-     "s": "chore: replace the GitHub links of DomiFa with the PIC"
-    },
-    {
-     "h": "a5b58eaa3",
-     "d": "2026-12-17",
-     "s": "Merge branch 'chore/remove-fabrique-test-accounts' into chore/remove-fabrique-and-incident-texts"
-    },
-    {
-     "h": "71d28f065",
-     "d": "2026-12-17",
-     "s": "chore(backend): move the test accounts and fake emails off the fabrique domain"
-    },
-    {
-     "h": "0650088e5",
-     "d": "2026-12-17",
-     "s": "chore(frontend): replace the old fabrique links of DomiFa"
-    },
-    {
-     "h": "a654435f1",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
-    },
-    {
-     "h": "9b34c3677",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): apply the feedback on the incident pages"
-    },
-    {
-     "h": "9c8d10701",
-     "d": "2026-12-17",
-     "s": "fix(frontend): rgaa 5.6 (DOM-5.6)"
-    },
-    {
-     "h": "61167a2e7",
-     "d": "2026-12-17",
-     "s": "fix(frontend): rgaa 5.() (DOM-5.5)"
-    },
-    {
-     "h": "10914c18f",
-     "d": "2026-12-17",
-     "s": "fix(frontend): rgaa 5 (DOM-5)"
-    },
-    {
-     "h": "8c9a0f19a",
-     "d": "2026-12-17",
-     "s": "refactor(frontend): build document download labels in the components (DOM-6.1)"
-    },
-    {
-     "h": "4275cccb7",
-     "d": "2026-12-17",
-     "s": "docs(frontend): note the missing video captions in the FAQ tutorials todo (DOM-6.1)"
-    },
-    {
-     "h": "b5ccea05c",
-     "d": "2026-12-17",
-     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
-    },
-    {
-     "h": "34d681d26",
-     "d": "2026-12-17",
-     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
-    },
-    {
-     "h": "c4bc572b3",
-     "d": "2026-12-17",
-     "s": "Merge branch 'fix-change-pdf-posters' into 'main'"
-    },
-    {
-     "h": "8ab9a9c68",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "73456c15c",
-     "d": "2026-12-14",
-     "s": "chore(frontend): remove the outage and maintenance notices"
-    },
     {
      "h": "5b59b6efc",
      "d": "2026-12-14",
@@ -1524,16 +1428,6 @@
      "s": "refactor(backend, portail-usagers): address Mon DomiFa contact review"
     },
     {
-     "h": "8fe955adb",
-     "d": "2026-12-01",
-     "s": "feat(frontend): add a text version of the Mon DomiFa posters (DOM-13.3)"
-    },
-    {
-     "h": "09f012ccb",
-     "d": "2026-12-01",
-     "s": "chore(frontend): update Mon DomiFa login posters (FR, AR, EN)"
-    },
-    {
      "h": "f25bc37aa",
      "d": "2026-12-01",
      "s": "fix(frontend): restore tour image alternatives and drop the spinner aria-hidden directive (DOM-1)"
@@ -1555,161 +1449,6 @@
     }
    ],
    "mon": [
-    {
-     "h": "04661eb64",
-     "d": "2026-12-22",
-     "s": "Merge branch 'feat/contact-mon-domifa-rework' into 'main'"
-    },
-    {
-     "h": "5ec0189ff",
-     "d": "2026-12-22",
-     "s": "Merge branch 'fix-access-mon-12-9' into 'main'"
-    },
-    {
-     "h": "621be2e9d",
-     "d": "2026-12-22",
-     "s": "fix(portail-usagers): no hint under the departement list"
-    },
-    {
-     "h": "a904e6562",
-     "d": "2026-12-22",
-     "s": "fix(portail-usagers): announce the CGU saving in a status region (MON-7.5)"
-    },
-    {
-     "h": "49a40c631",
-     "d": "2026-12-22",
-     "s": "fix(portail-usagers): remove the hint under the subject list"
-    },
-    {
-     "h": "e48dbe9ed",
-     "d": "2026-12-22",
-     "s": "fix(portail-usagers): optional structure name everywhere, no \"Facultatif\" hints"
-    },
-    {
-     "h": "19a7758d4",
-     "d": "2026-12-21",
-     "s": "feat(portail-usagers): rework the Mon DomiFa contact form and prepare the automatic answer"
-    },
-    {
-     "h": "dd9c9390f",
-     "d": "2026-12-21",
-     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
-    },
-    {
-     "h": "bde064801",
-     "d": "2026-12-21",
-     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
-    },
-    {
-     "h": "415508129",
-     "d": "2026-12-21",
-     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
-    },
-    {
-     "h": "4ba32c5f2",
-     "d": "2026-12-21",
-     "s": "feat(backend): save the site of the contact forms and refuse the other origins"
-    },
-    {
-     "h": "9eac98139",
-     "d": "2026-12-17",
-     "s": "chore: replace the GitHub links of DomiFa with the PIC"
-    },
-    {
-     "h": "76e5c62e2",
-     "d": "2026-12-17",
-     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
-    },
-    {
-     "h": "b38e39eac",
-     "d": "2026-12-17",
-     "s": "Merge branch 'feat/breach-emails' into 'main'"
-    },
-    {
-     "h": "21708bd44",
-     "d": "2026-12-17",
-     "s": "feat(backend): save the breach information date on the usager file"
-    },
-    {
-     "h": "d79c48696",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): link to the domiciliation search on Soliguide"
-    },
-    {
-     "h": "a654435f1",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
-    },
-    {
-     "h": "9b34c3677",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): apply the feedback on the incident pages"
-    },
-    {
-     "h": "ad322847b",
-     "d": "2026-12-17",
-     "s": "feat(portail-usagers): hide the data breach notices on the home pages for now"
-    },
-    {
-     "h": "5de073245",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): add the Mon DomiFa home page"
-    },
-    {
-     "h": "d8703d70d",
-     "d": "2026-12-16",
-     "s": "refactor: move the service and component types into dedicated files"
-    },
-    {
-     "h": "8ab9a9c68",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
-    },
-    {
-     "h": "b2a534132",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): force a new password at login after the data breach"
-    },
-    {
-     "h": "06c7384c0",
-     "d": "2026-12-16",
-     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
-    },
-    {
-     "h": "d0fe881cd",
-     "d": "2026-12-16",
-     "s": "Merge remote-tracking branch 'origin/main' into feat-portail-usagers-reset-password"
-    },
-    {
-     "h": "127f33249",
-     "d": "2026-12-15",
-     "s": "fix(portail-usagers): reword incident page title and reorder sections"
-    },
-    {
-     "h": "7f7dc760b",
-     "d": "2026-12-15",
-     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
-    },
-    {
-     "h": "b06110e21",
-     "d": "2026-12-15",
-     "s": "Merge branch 'fix-access-contact-page-mon-domifa' into 'main'"
-    },
-    {
-     "h": "659f39687",
-     "d": "2026-12-15",
-     "s": "Merge branch 'fix-access-mon-12-6' into 'main'"
-    },
-    {
-     "h": "73456c15c",
-     "d": "2026-12-14",
-     "s": "chore(frontend): remove the outage and maintenance notices"
-    },
-    {
-     "h": "b49688bb3",
-     "d": "2026-12-14",
-     "s": "fix(portail-usagers): apply DomiFa contact form a11y fixes to the Mon DomiFa contact page"
-    },
     {
      "h": "6c1080bb0",
      "d": "2026-12-14",
@@ -1749,11 +1488,6 @@
      "h": "4e180bd87",
      "d": "2026-12-10",
      "s": "fix(portail-usagers): keep focus on the terms submit button while saving (MON-7.3)"
-    },
-    {
-     "h": "d7a17472e",
-     "d": "2026-12-10",
-     "s": "fix(portail-usagers): name the FAQ side menu with a visible DSFR title (MON-7.1)"
     },
     {
      "h": "c480995bf",
@@ -1871,6 +1605,450 @@
      "s": "fix(portail-usagers): remove horizontal scroll at 320px for RGAA 10.11 (MON-10.11)"
     }
    ]
+  },
+  {
+   "tag": "v3.3.1",
+   "date": "2026-12-14",
+   "prev": "v3.3.0",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.3.2",
+   "date": "2026-12-14",
+   "prev": "v3.3.1",
+   "front": [
+    {
+     "h": "73456c15c",
+     "d": "2026-12-14",
+     "s": "chore(frontend): remove the outage and maintenance notices"
+    }
+   ],
+   "mon": [
+    {
+     "h": "73456c15c",
+     "d": "2026-12-14",
+     "s": "chore(frontend): remove the outage and maintenance notices"
+    }
+   ]
+  },
+  {
+   "tag": "v3.3.3",
+   "date": "2026-12-16",
+   "prev": "v3.3.2",
+   "front": [],
+   "mon": [
+    {
+     "h": "127f33249",
+     "d": "2026-12-15",
+     "s": "fix(portail-usagers): reword incident page title and reorder sections"
+    },
+    {
+     "h": "b06110e21",
+     "d": "2026-12-15",
+     "s": "Merge branch 'fix-access-contact-page-mon-domifa' into 'main'"
+    },
+    {
+     "h": "659f39687",
+     "d": "2026-12-15",
+     "s": "Merge branch 'fix-access-mon-12-6' into 'main'"
+    },
+    {
+     "h": "b49688bb3",
+     "d": "2026-12-14",
+     "s": "fix(portail-usagers): apply DomiFa contact form a11y fixes to the Mon DomiFa contact page"
+    },
+    {
+     "h": "d7a17472e",
+     "d": "2026-12-10",
+     "s": "fix(portail-usagers): name the FAQ side menu with a visible DSFR title (MON-7.1)"
+    }
+   ]
+  },
+  {
+   "tag": "v3.3.4",
+   "date": "2026-12-16",
+   "prev": "v3.3.3",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.3.5",
+   "date": "2026-12-16",
+   "prev": "v3.3.4",
+   "front": [
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    }
+   ],
+   "mon": [
+    {
+     "h": "d8703d70d",
+     "d": "2026-12-16",
+     "s": "refactor: move the service and component types into dedicated files"
+    },
+    {
+     "h": "8ab9a9c68",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): apply the incident page review and add a contact tab"
+    },
+    {
+     "h": "b2a534132",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): force a new password at login after the data breach"
+    },
+    {
+     "h": "06c7384c0",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): adapt the incident page to visitors who are not logged in"
+    },
+    {
+     "h": "d0fe881cd",
+     "d": "2026-12-16",
+     "s": "Merge remote-tracking branch 'origin/main' into feat-portail-usagers-reset-password"
+    },
+    {
+     "h": "7f7dc760b",
+     "d": "2026-12-15",
+     "s": "feat(portail-usagers): add forgotten password reset with email OTP"
+    }
+   ]
+  },
+  {
+   "tag": "v3.3.7",
+   "date": "2026-12-17",
+   "prev": "v3.3.5",
+   "front": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "9b34c3677",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): apply the feedback on the incident pages"
+    },
+    {
+     "h": "c4bc572b3",
+     "d": "2026-12-17",
+     "s": "Merge branch 'fix-change-pdf-posters' into 'main'"
+    },
+    {
+     "h": "8fe955adb",
+     "d": "2026-12-01",
+     "s": "feat(frontend): add a text version of the Mon DomiFa posters (DOM-13.3)"
+    },
+    {
+     "h": "09f012ccb",
+     "d": "2026-12-01",
+     "s": "chore(frontend): update Mon DomiFa login posters (FR, AR, EN)"
+    }
+   ],
+   "mon": [
+    {
+     "h": "a654435f1",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): show the security incident notices and move the page to /securite"
+    },
+    {
+     "h": "9b34c3677",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): apply the feedback on the incident pages"
+    },
+    {
+     "h": "ad322847b",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): hide the data breach notices on the home pages for now"
+    },
+    {
+     "h": "5de073245",
+     "d": "2026-12-16",
+     "s": "feat(portail-usagers): add the Mon DomiFa home page"
+    }
+   ]
+  },
+  {
+   "tag": "v3.3.8",
+   "date": "2026-12-18",
+   "prev": "v3.3.7",
+   "front": [
+    {
+     "h": "9eac98139",
+     "d": "2026-12-17",
+     "s": "chore: replace the GitHub links of DomiFa with the PIC"
+    },
+    {
+     "h": "a5b58eaa3",
+     "d": "2026-12-17",
+     "s": "Merge branch 'chore/remove-fabrique-test-accounts' into chore/remove-fabrique-and-incident-texts"
+    },
+    {
+     "h": "71d28f065",
+     "d": "2026-12-17",
+     "s": "chore(backend): move the test accounts and fake emails off the fabrique domain"
+    },
+    {
+     "h": "0650088e5",
+     "d": "2026-12-17",
+     "s": "chore(frontend): replace the old fabrique links of DomiFa"
+    }
+   ],
+   "mon": [
+    {
+     "h": "9eac98139",
+     "d": "2026-12-17",
+     "s": "chore: replace the GitHub links of DomiFa with the PIC"
+    },
+    {
+     "h": "76e5c62e2",
+     "d": "2026-12-17",
+     "s": "fix(portail-usagers): reword the incident texts and shrink the hero and help callout"
+    },
+    {
+     "h": "b38e39eac",
+     "d": "2026-12-17",
+     "s": "Merge branch 'feat/breach-emails' into 'main'"
+    },
+    {
+     "h": "21708bd44",
+     "d": "2026-12-17",
+     "s": "feat(backend): save the breach information date on the usager file"
+    },
+    {
+     "h": "d79c48696",
+     "d": "2026-12-17",
+     "s": "feat(portail-usagers): link to the domiciliation search on Soliguide"
+    }
+   ]
+  },
+  {
+   "tag": "v3.3.9",
+   "date": "2026-12-18",
+   "prev": "v3.3.8",
+   "front": [
+    {
+     "h": "6010beb52",
+     "d": "2026-12-18",
+     "s": "Merge branch 'fix-access-dom-5' into 'main'"
+    },
+    {
+     "h": "9c8d10701",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 5.6 (DOM-5.6)"
+    },
+    {
+     "h": "61167a2e7",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 5.() (DOM-5.5)"
+    },
+    {
+     "h": "10914c18f",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 5 (DOM-5)"
+    }
+   ],
+   "mon": []
+  },
+  {
+   "tag": "v3.3.10",
+   "date": "2026-12-19",
+   "prev": "v3.3.9",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.3.12",
+   "date": "2026-12-20",
+   "prev": "v3.3.10",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.1",
+   "date": "2026-12-22",
+   "prev": "v3.3.12",
+   "front": [
+    {
+     "h": "ea2af09d5",
+     "d": "2026-12-21",
+     "s": "feat(backend): breach SMS for the top 5 structures, email pacing and Tipimail fallback"
+    },
+    {
+     "h": "dbb441b77",
+     "d": "2026-12-20",
+     "s": "Merge branch 'fix-access-dom-6' into 'main'"
+    },
+    {
+     "h": "8c9a0f19a",
+     "d": "2026-12-17",
+     "s": "refactor(frontend): build document download labels in the components (DOM-6.1)"
+    },
+    {
+     "h": "4275cccb7",
+     "d": "2026-12-17",
+     "s": "docs(frontend): note the missing video captions in the FAQ tutorials todo (DOM-6.1)"
+    },
+    {
+     "h": "b5ccea05c",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    },
+    {
+     "h": "34d681d26",
+     "d": "2026-12-17",
+     "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
+    }
+   ],
+   "mon": [
+    {
+     "h": "04661eb64",
+     "d": "2026-12-22",
+     "s": "Merge branch 'feat/contact-mon-domifa-rework' into 'main'"
+    },
+    {
+     "h": "5ec0189ff",
+     "d": "2026-12-22",
+     "s": "Merge branch 'fix-access-mon-12-9' into 'main'"
+    },
+    {
+     "h": "621be2e9d",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): no hint under the departement list"
+    },
+    {
+     "h": "a904e6562",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): announce the CGU saving in a status region (MON-7.5)"
+    },
+    {
+     "h": "49a40c631",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): remove the hint under the subject list"
+    },
+    {
+     "h": "e48dbe9ed",
+     "d": "2026-12-22",
+     "s": "fix(portail-usagers): optional structure name everywhere, no \"Facultatif\" hints"
+    },
+    {
+     "h": "19a7758d4",
+     "d": "2026-12-21",
+     "s": "feat(portail-usagers): rework the Mon DomiFa contact form and prepare the automatic answer"
+    },
+    {
+     "h": "dd9c9390f",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): give the focus back when the news and idle modals close (MON-12.8, MON-12.9)"
+    },
+    {
+     "h": "bde064801",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): align sitemap with header (MON-12.3, MON-12.7)"
+    },
+    {
+     "h": "415508129",
+     "d": "2026-12-21",
+     "s": "fix(portail-usagers): complete the sitemap and follow the header and footer link order (MON-12.3)"
+    },
+    {
+     "h": "4ba32c5f2",
+     "d": "2026-12-21",
+     "s": "feat(backend): save the site of the contact forms and refuse the other origins"
+    }
+   ]
+  },
+  {
+   "tag": "v3.5.3",
+   "date": "2026-12-22",
+   "prev": "v3.5.1",
+   "front": [
+    {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
+     "h": "189b80435",
+     "d": "2026-12-22",
+     "s": "Merge branch 'feat/default-docs-filesize' into 'main'"
+    },
+    {
+     "h": "288c5b5aa",
+     "d": "2026-12-22",
+     "s": "fix(frontend): show the size of the default document templates and list them for active files"
+    }
+   ],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.4",
+   "date": "2026-12-22",
+   "prev": "v3.5.3",
+   "front": [
+    {
+     "h": "a600f6e6c",
+     "d": "2026-12-22",
+     "s": "changement technique sans rapport avec l’accessibilité"
+    }
+   ],
+   "mon": [
+    {
+     "h": "a600f6e6c",
+     "d": "2026-12-22",
+     "s": "changement technique sans rapport avec l’accessibilité"
+    }
+   ]
+  },
+  {
+   "tag": "v3.5.5",
+   "date": "2026-12-23",
+   "prev": "v3.5.4",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.6",
+   "date": "2026-12-23",
+   "prev": "v3.5.5",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.7",
+   "date": "2026-12-24",
+   "prev": "v3.5.6",
+   "front": [],
+   "mon": [
+    {
+     "h": "cb741aa7e",
+     "d": "2026-12-24",
+     "s": "changement technique sans rapport avec l’accessibilité"
+    }
+   ]
+  },
+  {
+   "tag": "v3.5.8",
+   "date": "2026-12-24",
+   "prev": "v3.5.7",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.9",
+   "date": "2026-12-24",
+   "prev": "v3.5.8",
+   "front": [],
+   "mon": []
+  },
+  {
+   "tag": "v3.5.10",
+   "date": "2026-12-24",
+   "prev": "v3.5.9",
+   "front": [],
+   "mon": []
   }
  ],
  "items": {
@@ -2145,7 +2323,7 @@
    ]
   },
   "D-477875": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/auth/components/login",
@@ -2174,10 +2352,14 @@
     "v2.281.0",
     "v2.257.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/otp/components/otp-modal/otp-modal.component.html:75-82 bouton secondaire [disabled]=\"submitting || isLocked || resendLocked\" avec compte à rebours (buildOtpResendWaitLabel) ; #929292 sur blanc = 3,11:1",
-   "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
+   "confiance": "moyenne",
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-477858": {
    "est": "present",
@@ -3903,7 +4085,7 @@
    "at": "2026-12-21T14:45:23.546Z"
   },
   "D-496276": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section",
@@ -3911,6 +4093,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -3931,25 +4118,35 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : profil-documents-section.component.html (app-button) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497043": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -3970,16 +4167,21 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/_documents/profil-structure-documents/profil-structure-docs.component.html:6-8 caption « Documents pré-remplis automatiquement » vs h2 « Modèles de document de la structure » (profil-documents-section.component.html:14-17) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "Relu sur v3.5.10 : la légende masquée du tableau reprend le titre visible « Modèles de document de la structure » (profil-structure-docs.component.html:6-8, commit 61167a2e7), mais il reste deux titres : le h2 visible n'est pas placé dans la <caption>.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "revue": "partiel",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.3.9",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-505027": {
    "est": "corrige",
@@ -3989,6 +4191,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4009,19 +4216,21 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "34d681d26 et 8c9a0f19a (v3.4.2) : format annoncé sur tous les boutons de téléchargement, poids partout où il est connu (profil-documents-section.component.html:25,36-37 ; withDownloadLabel dans shared/pipes/file-info.pipe.ts). Modèles de structure générés à la volée : poids non stocké (15 à 104 Ko), bonne pratique non exigée par le RGAA 6.1. Point considéré comme réglé par l'équipe le 22/12.",
+   "preuve": "34d681d26 et 8c9a0f19a (v3.4.2) : format annoncé sur tous les boutons de téléchargement, poids partout où il est connu (profil-documents-section.component.html:25,36-37 ; withDownloadLabel dans shared/pipes/file-info.pipe.ts). Complété par 288c5b5aa : le poids des modèles DomiFa par défaut (15 à 104 Ko) est annoncé dans le bouton et affiché sous le nom du document (profil-structure-docs.component.html:55-63).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T23:18:26.753Z",
-   "fixedIn": "v3.5.1",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.5.3",
    "auteurs": [
-    "Abdelaziz SAKHI"
+    "Abdelaziz SAKHI",
+    "Yassine R."
    ]
   },
   "D-497409": {
@@ -4032,6 +4241,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4052,16 +4266,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : <ul role=\"tablist\"> + <a role=\"tab\" [attr.aria-selected]> qui naviguent par routerLink, sans <nav> ni aria-current. Commits depuis l'audit (f2f1bc2a4, c591e6e05, 0f7498bff) sans effet sur cette navigation. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : <ul role=\"tablist\"> + <a role=\"tab\" [attr.aria-selected]> qui naviguent par routerLink, sans <nav> ni aria-current. Commits depuis l'audit (f2f1bc2a4, c591e6e05, 0f7498bff) sans effet sur cette navigation. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-506671": {
    "est": "corrige",
@@ -4071,6 +4286,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4091,19 +4311,21 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "Même correctif que D-505027 (34d681d26, 8c9a0f19a, v3.4.2). Poids absent seulement sur les modèles générés (15 à 104 Ko) : bonne pratique, hors critère 7.1. Point considéré comme réglé par l'équipe le 22/12.",
+   "preuve": "Même correctif que D-505027 (34d681d26, 8c9a0f19a, v3.4.2). Complété par 288c5b5aa : le poids des modèles DomiFa par défaut (15 à 104 Ko) est annoncé dans le bouton et affiché sous le nom du document (profil-structure-docs.component.html:55-63).",
    "confiance": "haute",
    "revue": "corrige",
-   "at": "2026-12-21T23:18:26.753Z",
-   "fixedIn": "v3.5.1",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.5.3",
    "auteurs": [
-    "Abdelaziz SAKHI"
+    "Abdelaziz SAKHI",
+    "Yassine R."
    ]
   },
   "D-506673": {
@@ -4114,6 +4336,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4134,16 +4361,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/table-head-sort/table-head-sort.component.html:2-17 : « Trier par {{ columnName }} » (fr-sr-only) hors du bouton ; le bouton ne contient que l'icône aria-hidden et, pour la seule colonne active, « Colonne triée actuellement … » (table-head-sort-icon.component.html:2-6). Aucun commit depuis l'audit. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/shared/components/table-head-sort/table-head-sort.component.html:2-17 : « Trier par {{ columnName }} » (fr-sr-only) hors du bouton ; le bouton ne contient que l'icône aria-hidden et, pour la seule colonne active, « Colonne triée actuellement … » (table-head-sort-icon.component.html:2-6). Aucun commit depuis l'audit. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-505028": {
    "est": "present",
@@ -4155,6 +4383,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4180,16 +4413,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "/profil/documents : toasts « Fichier modifié avec succès », « Document supprimé avec succès » (packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.ts:96, display-usager-docs.component.ts:98) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "/profil/documents : toasts « Fichier modifié avec succès », « Document supprimé avec succès » (packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.ts:96, display-usager-docs.component.ts:98) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-502401": {
    "est": "present",
@@ -4201,6 +4435,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4226,16 +4465,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "/profil/documents : toasts d'erreur (edit-usager-doc.component.ts:84, 102 ; display-usager-docs.component.ts:85, 103 ; profil-structure-docs.component.ts:61, 90) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "/profil/documents : toasts d'erreur (edit-usager-doc.component.ts:84, 102 ; display-usager-docs.component.ts:85, 103 ; profil-structure-docs.component.ts:61, 90) ; packages/frontend/src/app/modules/shared/components/custom-toastr/custom-toastr.component.html:1-8 : dsfr-alert *ngIf avec [hasAriaRole]=\"false\" → div sans role ni aria-live (gabarit ngx-dsfr 1.19.2), inchangé depuis l'audit (dernier commit 7e43c2a7c, 2026-04 ; audit sur v2.254.3) — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-505029": {
    "est": "present",
@@ -4247,6 +4487,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4272,16 +4517,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/services/custom-toast.service.ts:45-52 : masquage automatique après 10000 ms, aucun bouton de fermeture ([closeable] absent de custom-toastr.component.html:1-8) ; 5339cd636 (v2.274.0) n'a corrigé que la course entre minuteurs — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/shared/services/custom-toast.service.ts:45-52 : masquage automatique après 10000 ms, aucun bouton de fermeture ([closeable] absent de custom-toastr.component.html:1-8) ; 5339cd636 (v2.274.0) n'a corrigé que la course entre minuteurs — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-495735": {
    "est": "present",
@@ -4290,6 +4536,11 @@
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
+    {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
     {
      "h": "34d681d26",
      "d": "2026-12-17",
@@ -4311,16 +4562,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.ts:92,115,120 : toasts « Le formulaire d'upload… », « Fichier uploadé avec succès » — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.ts:92,115,120 : toasts « Le formulaire d'upload… », « Fichier uploadé avec succès » — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-495733": {
    "est": "present",
@@ -4332,6 +4584,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4357,16 +4614,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "custom-toastr passe headingLevel=undefined sans heading : ngx-dsfr 1.19.2 rend <p class=\"fr-alert__title\"> vide (isNgContentEmpty n'est calculé qu'en taille SM) ; composant inchangé — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "custom-toastr passe headingLevel=undefined sans heading : ngx-dsfr 1.19.2 rend <p class=\"fr-alert__title\"> vide (isNgContentEmpty n'est calculé qu'en taille SM) ; composant inchangé — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-499446": {
    "est": "present",
@@ -4376,6 +4634,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4396,16 +4659,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : faux onglets (<a role=tab>) dans .fr-tabs (overflow:hidden, dsfr.css:11676) sans panneau ; contour de focus rogné en bas (capture Ara du 21/10). f2f1bc2a4 et c591e6e05 ne touchent pas ce bloc. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-profil/components/profil-head/profil-head.component.html:100-173 : faux onglets (<a role=tab>) dans .fr-tabs (overflow:hidden, dsfr.css:11676) sans panneau ; contour de focus rogné en bas (capture Ara du 21/10). f2f1bc2a4 et c591e6e05 ne touchent pas ce bloc. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-499447": {
    "est": "present",
@@ -4415,6 +4679,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4435,16 +4704,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:13-18 : modale [modalSize]=\"'LG'\" de modification du document, inchangée depuis 7702ba0af (v2.284.0, 14/10) ; capture Ara du 21/10 postérieure. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:13-18 : modale [modalSize]=\"'LG'\" de modification du document, inchangée depuis 7702ba0af (v2.284.0, 14/10) ; capture Ara du 21/10 postérieure. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-502207": {
    "est": "present",
@@ -4454,6 +4724,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4474,16 +4749,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:101-111 : intitulé visible toujours « Valider » (aria-label « Valider la modification du document: … », qui le contient). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:101-111 : intitulé visible toujours « Valider » (aria-label « Valider la modification du document: … », qui le contient). — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-502209": {
    "est": "present",
@@ -4493,6 +4769,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4513,16 +4794,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:20-60 (modale « Modifier le document ») : astérisque généré en CSS (styles.scss:122-138), aucun texte « * champs obligatoires » ni « Tous les champs sont obligatoires » dans le gabarit. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/edit-usager-doc/edit-usager-doc.component.html:20-60 (modale « Modifier le document ») : astérisque généré en CSS (styles.scss:122-138), aucun texte « * champs obligatoires » ni « Tous les champs sont obligatoires » dans le gabarit. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-502211": {
    "est": "present",
@@ -4532,6 +4814,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4552,16 +4839,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:12-16 et 49-53 : conteneurs fr-form-group (et non fr-input-group) ; le <label> est frère de l'input, donc ni label:has(input[required]) ni .fr-input-group:has(...) (styles.scss:122-138) ne s'appliquent : aucun astérisque, aucune mention « obligatoire », aucune légende. f2f1bc2a4 n'a modifié que le bouton (l.98-104). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:12-16 et 49-53 : conteneurs fr-form-group (et non fr-input-group) ; le <label> est frère de l'input, donc ni label:has(input[required]) ni .fr-input-group:has(...) (styles.scss:122-138) ne s'appliquent : aucun astérisque, aucune mention « obligatoire », aucune légende. f2f1bc2a4 n'a modifié que le bouton (l.98-104). — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-502212": {
    "est": "present",
@@ -4571,6 +4859,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4591,16 +4884,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:16-19 : aide « Exemple : Cerfa signé, impôts… » sans « 2 caractères minimum » (Validators.minLength(2), upload.component.ts:66) ; erreur unique « Le nom du document est obligatoire » (l.40-42) même pour un nom trop court. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/usager-shared/components/upload/upload.component.html:16-19 : aide « Exemple : Cerfa signé, impôts… » sans « 2 caractères minimum » (Validators.minLength(2), upload.component.ts:66) ; erreur unique « Le nom du document est obligatoire » (l.40-42) même pour un nom trop court. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-496103": {
    "est": "present",
@@ -4612,6 +4906,11 @@
    ],
    "commits": [
     {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
+    {
      "h": "34d681d26",
      "d": "2026-12-17",
      "s": "fix(frontend): rgaa 6.1 (DOM-6.1)"
@@ -4637,16 +4936,17 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 5,
+   "nCommits": 6,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "usager-shared/components/upload/upload.component.ts:105-115 : succès → reset + toast, aucun focus sur « Nom du document » (f2f1bc2a4 n'a modifié que la mise en page du gabarit). — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "usager-shared/components/upload/upload.component.ts:105-115 : succès → reset + toast, aucun focus sur « Nom du document » (f2f1bc2a4 n'a modifié que la mise en page du gabarit). — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "haute",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-496112": {
    "est": "present",
@@ -4655,6 +4955,11 @@
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-documents-section"
    ],
    "commits": [
+    {
+     "h": "e3644e832",
+     "d": "2026-12-22",
+     "s": "fix(frontend): fix usagers table overflow and align document buttons"
+    },
     {
      "h": "34d681d26",
      "d": "2026-12-17",
@@ -4676,19 +4981,20 @@
      "s": "feat(front): change color title and button for access"
     }
    ],
-   "nCommits": 4,
+   "nCommits": 5,
    "deploys": [
+    "v3.5.3",
     "v3.5.1",
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:11 fr-spinner sans contrôle ; aucun prefers-reduced-motion dans le frontend. Réserve : barre de progression d'upload.component.html:146 = NA selon la note de 13.8. — Relu sur v3.4.2 : 34d681d26 (DOM-6.1) ne touche pas ce point (seuls changements dans ces fichiers : libellé du lien webinaire de faq-discover, aria-label retiré du lien Notes de step-header, poids et format des boutons de téléchargement).",
+   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:11 fr-spinner sans contrôle ; aucun prefers-reduced-motion dans le frontend. Réserve : barre de progression d'upload.component.html:146 = NA selon la note de 13.8. — Relu sur v3.5.10 : e3644e832 ne change que la disposition des boutons de téléchargement, sans effet sur ce point.",
    "confiance": "moyenne",
    "revue": "present",
-   "at": "2026-12-21T22:59:19.629Z"
+   "at": "2026-12-26T19:52:14.683Z"
   },
   "D-496267": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-dossier",
@@ -4717,10 +5023,14 @@
     "v2.284.0",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : profil-dossier (app-button, 2 usages)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-500053": {
    "est": "present",
@@ -5822,7 +6132,7 @@
    "at": "2026-11-07T15:45:01.126Z"
   },
   "D-496980": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-historique",
@@ -5855,13 +6165,17 @@
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : _historiques/profil-historique-courriers.component.html:130-140 (app-button [disabled]=\"loading\")",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497046": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-historique"
@@ -5893,10 +6207,14 @@
     "v2.288.4",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/usager-profil/components/_historiques/profil-historique-courriers/profil-historique-courriers.component.html:1-4 (h3 visible) et 11-13 (caption fr-sr-only différente)",
+   "preuve": "Relu sur v3.5.10 : la légende masquée reprend le titre visible « Historique des interactions : N interactions » (profil-historique-courriers.component.html:1-4 et 11-17, commit 61167a2e7), mais il reste deux titres : le h3 visible n'est pas placé dans la <caption>.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "partiel",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.3.9",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497427": {
    "est": "partiel",
@@ -6715,7 +7033,7 @@
    "at": "2026-12-21T14:45:23.546Z"
   },
   "D-496270": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-courriers",
@@ -6724,10 +7042,14 @@
    "commits": [],
    "nCommits": 0,
    "deploys": [],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : _courriers/profil-procuration-courrier.html, profil-transfert-courrier.html ([disabled])",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497404": {
    "est": "present",
@@ -7065,7 +7387,7 @@
    "at": "2026-11-07T16:20:57.098Z"
   },
   "D-496971": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-sms-portail",
@@ -7094,10 +7416,14 @@
     "v2.290.1",
     "v2.284.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : pages/profil-sms-portail (app-button)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-497426": {
    "est": "present",
@@ -7814,7 +8140,7 @@
    "at": "2026-11-07T16:20:57.098Z"
   },
   "D-496265": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-profil/components/pages/profil-general-section",
@@ -7867,10 +8193,14 @@
     "v2.284.0",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : pages/profil-general-section (app-button)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-489230": {
    "est": "present",
@@ -9224,7 +9554,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -9416,7 +9746,7 @@
    "at": "2026-11-07T15:45:01.126Z"
   },
   "D-475274": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/structures/components/structures-sms-form",
@@ -9439,10 +9769,14 @@
     "v2.288.4",
     "v2.284.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; pas d'aria-disabled",
+   "preuve": "Relu sur v3.5.10 : le texte du bouton désactivé est maintenant contrasté (styles.scss:336-339, commit 3c8457bff), mais le bouton passe toujours en disabled pendant l'enregistrement (shared/components/button/button.component.html:4) au lieu de aria-disabled=\"true\" comme demandé.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "partiel",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-475287": {
    "est": "present",
@@ -9947,7 +10281,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:336-339 : .fr-btn:disabled, a.fr-btn:not([href]) { color: var(--text-mention-grey) } chargé après le DSFR (import l.1), soit #666 sur #e5e5e5 ≈ 4,6:1. Commit 545e9a88e « raise disabled buttons text contrast for RGAA 3.2 (DOM-3.2) ». Contraste réel à confirmer au rendu (boutons secondaires, header).",
@@ -9979,14 +10313,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information/manage-structure-information.component.html:28-30 : <caption><h2>Informations déjà enregistrées</h2></caption>, ancienne caption masquée supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.9",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -10011,14 +10345,14 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:28-30 : titre « Informations déjà enregistrées » placé dans la <caption> du tableau, caption fr-sr-only supprimée (commit 10914c18f, DOM-5).",
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.9",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -10043,7 +10377,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/admin-portail-usagers-menu/admin-portail-usagers-menu.component.html:32-90 : <ul role=\"tablist\"> et <button role=\"tab\" routerLink> sans panneau ; dernier changement fc9135fcd (condition de rôle).",
@@ -10071,7 +10405,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information.component.html:79 et 86 : aria-label fixes « Modifier l'information » / « Supprimer l'information » sur chaque ligne.",
@@ -10099,7 +10433,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/app/modules/admin-portail-usagers/components/manage-structure-information-form/manage-structure-information-form.component.ts:49-58 : FormatConst.LIST toujours déclaré en RadioFormatControl à une seule valeur (BULLET), d'où fieldset/legend autour d'un bouton unique.",
@@ -10127,7 +10461,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:38-88 : liens de navigation en <button routerLink>, onglets non courants en tabindex=-1 (l.44,57,70,84) sans gestion des flèches.",
@@ -10162,7 +10496,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10198,7 +10532,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10234,7 +10568,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10263,7 +10597,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "ManageStructureInformationComponent n'appelle pas setTitle et la route n'a pas de title (admin-portail-usagers-routing.module.ts:16-19) ; seul setTitle du module : portail-usagers-params.component.ts:34.",
@@ -10298,7 +10632,7 @@
    ],
    "nCommits": 3,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4",
     "v2.281.0"
    ],
@@ -10327,7 +10661,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:35, 67, 149-161 et messages des datepickers l.94, 109-110 : aucun ne commence par « Erreur : ».",
@@ -10356,7 +10690,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/frontend/src/styles.scss:122-139 : astérisque uniquement en content \" *\" (::after) ; aucun texte dans les <label> du formulaire (manage-structure-information-form.component.html:17, 43, 123).",
@@ -10384,7 +10718,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:31-91 : même faux .fr-tabs (boutons role=tab) dont le focus est rogné ; aucun changement de style ou de structure depuis l'audit (fc9135fcd ne touche que la condition de rôle). Rendu du focus à reconfirmer visuellement.",
@@ -10412,7 +10746,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.scss:1-12 : seules des min-height ; aucune règle overflow-wrap/word-break pour <dsfrx-editor> (html:127-136).",
@@ -10440,7 +10774,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:123-136 : <label for=\"description\"> pointe l'hôte <dsfrx-editor id=\"description\">, pas d'aria-labelledby vers la zone éditable ; légende « Zone d'édition » de la librairie non retirée.",
@@ -10468,7 +10802,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : messages des dates via [message] des dsfr-ext-datepicker, gabarit et validateurs (.ts:111-147) inchangés depuis l'audit ; le startDate vide n'a pas de message « obligatoire » dédié et aucun exemple jj/mm/aaaa générique. Non-affichage constaté par l'auditrice à recontrôler au rendu.",
@@ -10496,7 +10830,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:87-114 : aucun hint de format sur les deux dsfr-ext-datepicker ; l'exemple n'apparaît que dans le message d'erreur.",
@@ -10524,7 +10858,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:145-161 : <p class=\"fr-error-text\"> sans id, aucun aria-describedby sur <dsfrx-editor> (l.127-136).",
@@ -10552,7 +10886,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:133 : [hint]=\"null\" ; la contrainte 10 caractères (.ts:107, 159-161) n'est indiquée que dans l'erreur l.155.",
@@ -10580,7 +10914,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "manage-structure-information-form.component.html:12-165 : aucune mention « Tous les champs suivis d'un astérisque (*) sont obligatoires » ; astérisque purement CSS (styles.scss:122-139).",
@@ -10608,7 +10942,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "admin-portail-usagers-menu.component.html:44, 57, 70, 84 : [attr.tabindex] = -1 sur les onglets non courants, toujours présent.",
@@ -10636,7 +10970,7 @@
    ],
    "nCommits": 2,
    "deploys": [
-    "v3.5.1",
+    "v3.3.9",
     "v2.288.4"
    ],
    "preuve": "packages/common/src/structure-information/constants/STRUCTURE_INFORMATION_TYPES.const.ts:14, 21 : libellés « ❌ Fermeture », « ⏰ Horaires d'ouverture » affichés tels quels dans le badge (manage-structure-information.component.html:46-50), sans aria-hidden. Fichier inchangé depuis 9f630dfdc (2025).",
@@ -10863,7 +11197,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.284.0",
@@ -11103,7 +11437,7 @@
    "at": "2026-11-07T15:45:01.126Z"
   },
   "D-475030": {
-   "est": "present",
+   "est": "partiel",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/structures/components/structures-edit",
@@ -11137,10 +11471,14 @@
     "v2.284.0",
     "v2.281.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; pas d'aria-disabled",
+   "preuve": "Relu sur v3.5.10 : le texte du bouton désactivé est maintenant contrasté (styles.scss:336-339, commit 3c8457bff), mais le bouton passe toujours en disabled pendant l'enregistrement (shared/components/button/button.component.html:4) au lieu de aria-disabled=\"true\" comme demandé.",
    "confiance": "haute",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "partiel",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-474028": {
    "est": "present",
@@ -11967,7 +12305,7 @@
    "at": "2026-11-07T16:20:57.098Z"
   },
   "D-496263": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-dossier/components/step-decision",
@@ -12017,10 +12355,14 @@
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : usager-dossier/components/step-decision (4 boutons app-button/[disabled])",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-464529": {
    "est": "present",
@@ -14743,7 +15085,7 @@
    "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503420": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-dossier/components/step-entretien",
@@ -14752,10 +15094,14 @@
    "commits": [],
    "nCommits": 0,
    "deploys": [],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : usager-shared/components/entretien-form/entretien-form.component.html:544 (app-button)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-464471": {
    "est": "present",
@@ -15441,7 +15787,7 @@
    "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503422": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-dossier/components/step-etat-civil",
@@ -15463,10 +15809,14 @@
    "deploys": [
     "v2.284.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : usager-dossier/components/step-etat-civil (app-button)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-483033": {
    "est": "present",
@@ -16831,7 +17181,7 @@
    "at": "2026-11-07T15:45:01.126Z"
   },
   "D-496261": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-dossier/components/step-documents",
@@ -16848,10 +17198,14 @@
    "deploys": [
     "v2.284.0"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : usager-dossier/components/step-documents (app-button)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-464498": {
    "est": "present",
@@ -17717,7 +18071,7 @@
    "at": "2026-12-21T22:59:19.629Z"
   },
   "D-503421": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/usager-dossier/components/step-rdv",
@@ -17757,10 +18111,14 @@
     "v2.281.0",
     "v2.269.2"
    ],
-   "preuve": "packages/frontend/src/app/modules/shared/components/button/button.component.html:4 [disabled]=\"disabled || loading\", « Veuillez patienter » l.12 ; style .fr-btn:disabled du DSFR non surchargé (aucune règle disabled dans styles.scss) ; composant inchangé depuis cd3a59208 (2026-04-30) ; boutons désactivables présents sur la page : usager-dossier/components/step-rdv (2 boutons)",
+   "preuve": "Relu sur v3.5.10 : packages/frontend/src/styles.scss:336-339 pose color: var(--text-mention-grey) sur tout .fr-btn:disabled, après l'import du DSFR (#666, ratio calculé d'environ 4,6:1 sur #e5e5e5, plus sur fond blanc). Commit 3c8457bff (DOM-3.2). Le verdict précédent disait à tort que ce style n'était pas surchargé. Contraste calculé, à confirmer au rendu.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-11-07T15:18:56.328Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.1.0",
+   "auteurs": [
+    "Abdelaziz SAKHI"
+   ]
   },
   "D-483034": {
    "est": "present",
@@ -19840,6 +20198,7 @@
    "nCommits": 18,
    "deploys": [
     "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19852,7 +20211,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19907,7 +20266,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -19919,7 +20278,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -19975,7 +20334,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20043,7 +20402,8 @@
    ],
    "nCommits": 33,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.0",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -20059,7 +20419,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.9",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -20114,7 +20474,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20179,7 +20539,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20246,7 +20606,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20309,7 +20669,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20372,7 +20732,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20435,7 +20795,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20502,7 +20862,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20565,7 +20925,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20630,7 +20990,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20695,7 +21055,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20760,7 +21120,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20825,7 +21185,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20888,7 +21248,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -20951,7 +21311,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21014,7 +21374,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21028,7 +21388,7 @@
    "at": "2026-12-21T14:45:23.546Z"
   },
   "D-498099": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/manage-usagers/components/manage-usagers-page"
@@ -21077,7 +21437,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21085,13 +21445,17 @@
     "v2.281.0",
     "v2.257.9"
    ],
-   "preuve": "Aucune correction de reflow sur le tableau. manage-usagers-table.scss:57-61 force overflow: visible !important sur .fr-table__wrapper/__container/__content, ce qui empêche le défilement horizontal limité au tableau. Le rendu reste à confirmer.",
-   "confiance": "basse",
-   "revue": "present",
-   "at": "2026-12-21T14:45:23.546Z"
+   "preuve": "manage-usagers-table.scss:57-62 : les overflow: visible !important sont retirés, le conteneur du tableau retrouve le défilement du DSFR (.fr-table__container en overflow: auto), donc l'ascenseur horizontal reste dans le tableau. Commit e3644e832. À confirmer au rendu en zoom 200 %.",
+   "confiance": "moyenne",
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.5.3",
+   "auteurs": [
+    "Azizoou"
+   ]
   },
   "D-498103": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/manage-usagers/components/manage-usagers-page"
@@ -21140,7 +21504,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21148,13 +21512,17 @@
     "v2.281.0",
     "v2.257.9"
    ],
-   "preuve": "Même cause : overflow: visible !important sur les conteneurs du tableau (manage-usagers-table.scss:57-61). Le tableau déborde donc du container au lieu de défiler dans son wrapper. Aucun commit DOM-10.11 (les correctifs 10.11 ne concernent que portail-usagers, 3b69656bf).",
+   "preuve": "manage-usagers-table.scss:57-62 : les overflow: visible !important sont retirés, le conteneur du tableau retrouve le défilement du DSFR (.fr-table__container en overflow: auto), donc l'ascenseur horizontal reste dans le tableau. Commit e3644e832. À confirmer au rendu à 320 px.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-12-21T14:45:23.546Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.5.3",
+   "auteurs": [
+    "Azizoou"
+   ]
   },
   "D-498105": {
-   "est": "present",
+   "est": "corrige",
    "src": "ia",
    "files": [
     "packages/frontend/src/app/modules/manage-usagers/components/manage-usagers-page"
@@ -21203,7 +21571,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21211,10 +21579,14 @@
     "v2.281.0",
     "v2.257.9"
    ],
-   "preuve": "packages/frontend/src/app/modules/manage-usagers/components/manage-download-docs/manage-download-docs.component.scss:19-45 : menu .dropdown-list en position absolute, min-width: 420px, boutons en white-space: nowrap ; le texte ne peut pas revenir à la ligne si l'espacement est redéfini. Règles inchangées depuis 7e43c2a7c (seul f2f1bc2a4 a touché justify-content).",
+   "preuve": "manage-download-docs.component.scss:19-52 : les libellés du menu passent à la ligne (white-space: normal) et le menu s'élargit au contenu, plafonné à la fenêtre (width: max-content, max-width: calc(100vw - 8rem)). Commit e3644e832. À confirmer au rendu avec les espacements redéfinis.",
    "confiance": "moyenne",
-   "revue": "present",
-   "at": "2026-12-21T14:45:23.546Z"
+   "revue": "corrige",
+   "at": "2026-12-26T19:52:14.683Z",
+   "fixedIn": "v3.5.3",
+   "auteurs": [
+    "Azizoou"
+   ]
   },
   "D-501864": {
    "est": "present",
@@ -21267,7 +21639,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -21331,7 +21703,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21394,7 +21766,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21461,7 +21833,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21525,7 +21897,7 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v3.1.0",
     "v2.290.6",
     "v2.290.1",
@@ -21589,7 +21961,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21652,7 +22024,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21715,7 +22087,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21778,7 +22150,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21841,7 +22213,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21900,7 +22272,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -21963,7 +22335,7 @@
    ],
    "nCommits": 16,
    "deploys": [
-    "v3.5.1",
+    "v3.3.0",
     "v2.290.6",
     "v2.290.1",
     "v2.288.4",
@@ -22061,7 +22433,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22124,7 +22496,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22187,7 +22559,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22250,7 +22622,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22313,7 +22685,7 @@
    ],
    "nCommits": 15,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.288.4",
     "v2.281.0",
@@ -22377,7 +22749,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22438,7 +22813,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22500,7 +22878,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22565,7 +22946,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22574,7 +22958,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22630,7 +23014,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22695,7 +23082,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22704,7 +23094,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22760,7 +23150,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -22769,7 +23162,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -22824,7 +23217,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22885,7 +23280,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -22945,7 +23342,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23009,7 +23408,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23073,7 +23474,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23137,7 +23540,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23201,7 +23606,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23265,7 +23672,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23329,7 +23738,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23390,7 +23801,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23454,7 +23867,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23518,7 +23933,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23527,7 +23944,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23582,7 +23999,9 @@
    ],
    "nCommits": 18,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.281.0"
@@ -23651,7 +24070,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23711,7 +24130,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23771,7 +24190,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23890,7 +24309,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -23904,7 +24323,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -23964,7 +24383,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T16:41:49.196Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Yassine R."
    ]
@@ -24080,7 +24499,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24140,7 +24559,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24200,7 +24619,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24261,7 +24680,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24383,7 +24802,7 @@
    "at": "2026-12-22T00:04:10.297Z",
    "fixedIn": "v3.5.1",
    "auteurs": [
-    "Abdelaziz SAKHI"
+    "Yassine R."
    ]
   },
   "M-465478": {
@@ -24443,7 +24862,7 @@
    "at": "2026-12-22T00:04:10.297Z",
    "fixedIn": "v3.5.1",
    "auteurs": [
-    "Abdelaziz SAKHI"
+    "Yassine R."
    ]
   },
   "M-465397": {
@@ -24684,7 +25103,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24740,7 +25159,7 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
     "v3.1.0",
     "v2.295.0",
     "v2.290.1",
@@ -24754,7 +25173,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -24814,7 +25233,11 @@
    "preuve": "19a7758d4 (v3.5.1) : contact-mon-domifa.component.html:391-398 le bouton d’envoi passe en aria-disabled (plus de disabled) et garde donc le focus ; contact-mon-domifa.component.ts:143-145 bloque un second envoi pendant le chargement ; message de succès en role=status (html:42). Contraste du texte « Envoi en cours… » à confirmer au rendu.",
    "confiance": "moyenne",
    "revue": "corrige",
-   "at": "2026-12-22T00:04:10.297Z"
+   "at": "2026-12-22T00:04:10.297Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Yassine R."
+   ]
   },
   "M-449323": {
    "est": "present",
@@ -24868,7 +25291,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24929,7 +25353,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -24994,7 +25419,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25002,7 +25428,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.3",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25059,7 +25485,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25120,7 +25547,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25128,7 +25556,7 @@
    "confiance": "moyenne",
    "revue": "partiel",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25185,7 +25613,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -25251,6 +25680,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25259,7 +25693,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.8",
    "auteurs": [
     "Abdelaziz SAKHI",
     "Yassine R."
@@ -25318,6 +25752,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25384,6 +25823,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25450,6 +25894,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25516,6 +25965,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25582,6 +26036,11 @@
    "nCommits": 32,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0",
     "v2.257.2"
@@ -25590,7 +26049,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25662,7 +26121,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-03T13:36:09.581Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -25720,6 +26179,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25781,6 +26245,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25842,6 +26311,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25903,6 +26377,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -25968,6 +26447,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26033,6 +26517,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26040,7 +26529,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.8",
    "auteurs": [
     "Yassine R.",
     "Abdelaziz SAKHI"
@@ -26099,6 +26588,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26164,6 +26658,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26229,6 +26728,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26292,7 +26796,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26355,7 +26861,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26419,7 +26927,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26482,7 +26992,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26490,7 +27002,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26548,6 +27060,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26555,7 +27072,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -26613,6 +27130,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26676,7 +27198,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26742,6 +27266,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -26805,6 +27334,9 @@
    "nCommits": 17,
    "deploys": [
     "v3.5.1",
+    "v3.3.5",
+    "v3.3.2",
+    "v3.3.0",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26869,6 +27401,9 @@
    "nCommits": 17,
    "deploys": [
     "v3.5.1",
+    "v3.3.5",
+    "v3.3.2",
+    "v3.3.0",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26933,6 +27468,9 @@
    "nCommits": 17,
    "deploys": [
     "v3.5.1",
+    "v3.3.5",
+    "v3.3.2",
+    "v3.3.0",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -26998,7 +27536,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27058,7 +27597,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27121,7 +27662,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27185,7 +27728,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27251,6 +27796,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27316,6 +27866,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27380,7 +27935,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -27445,7 +28001,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27454,7 +28013,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -27511,7 +28070,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27577,7 +28139,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27639,7 +28204,10 @@
    ],
    "nCommits": 23,
    "deploys": [
-    "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -27703,7 +28271,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27769,6 +28339,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27828,6 +28403,9 @@
    "nCommits": 17,
    "deploys": [
     "v3.5.1",
+    "v3.3.5",
+    "v3.3.2",
+    "v3.3.0",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27888,6 +28466,9 @@
    "nCommits": 17,
    "deploys": [
     "v3.5.1",
+    "v3.3.5",
+    "v3.3.2",
+    "v3.3.0",
     "v3.0.1",
     "v2.295.0",
     "v2.291.2"
@@ -27947,7 +28528,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -27955,7 +28538,7 @@
    "confiance": "moyenne",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28012,7 +28595,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -28020,7 +28604,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28077,7 +28661,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -28085,7 +28670,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28143,6 +28728,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28150,7 +28740,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28206,7 +28796,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28270,7 +28862,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28336,6 +28930,10 @@
    "nCommits": 28,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v3.0.1",
     "v2.295.0"
@@ -28343,7 +28941,12 @@
    "preuve": "usager-accept-cgu.component.html:13-37 : cases désormais en fr-checkbox-group avec required, et mention « Tous les champs sont obligatoires. » en tête du formulaire (5871bdb02), mais toujours aucune indication dans les labels (l.35-37) ; constat 11.10 maintenu à l'audit du 2/12 avec cette mention déjà présente. — Relu sur v3.5.1 : a904e6562 ajoute seulement une région role=status pour l’enregistrement ; les cases restent sans indication visible d’obligation.",
    "confiance": "moyenne",
    "revue": "partiel",
-   "at": "2026-12-22T00:04:10.297Z"
+   "at": "2026-12-22T00:04:10.297Z",
+   "fixedIn": "v3.5.1",
+   "auteurs": [
+    "Abdelaziz SAKHI",
+    "Yassine R."
+   ]
   },
   "U-43": {
    "est": "corrige",
@@ -28396,7 +28999,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28460,7 +29065,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28524,7 +29131,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28588,7 +29197,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28652,7 +29263,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28716,7 +29329,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28778,6 +29393,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28785,7 +29405,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28843,6 +29463,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28850,7 +29475,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28908,6 +29533,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -28915,7 +29545,7 @@
    "confiance": "haute",
    "revue": "corrige",
    "at": "2026-12-21T14:45:23.546Z",
-   "fixedIn": "v3.5.1",
+   "fixedIn": "v3.3.0",
    "auteurs": [
     "Abdelaziz SAKHI"
    ]
@@ -28973,6 +29603,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29033,7 +29668,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -29099,7 +29735,8 @@
    ],
    "nCommits": 11,
    "deploys": [
-    "v3.5.1",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.1"
    ],
@@ -29159,7 +29796,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29219,7 +29858,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29279,7 +29920,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29341,6 +29984,11 @@
    "nCommits": 41,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29400,7 +30048,9 @@
    ],
    "nCommits": 17,
    "deploys": [
-    "v3.5.1",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29463,6 +30113,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29525,6 +30180,11 @@
    "nCommits": 30,
    "deploys": [
     "v3.5.1",
+    "v3.3.8",
+    "v3.3.7",
+    "v3.3.5",
+    "v3.3.3",
+    "v3.3.0",
     "v3.1.0",
     "v2.295.0"
    ],
@@ -29533,6 +30193,5 @@
    "revue": "present",
    "at": "2026-12-21T16:05:27.336Z"
   }
- },
- "revue": "2026-12-22T00:04:10.297Z"
+ }
 }
